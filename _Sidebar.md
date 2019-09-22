@@ -1,0 +1,1 @@
+my custom sidebar gives additional info
