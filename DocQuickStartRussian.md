@@ -3,7 +3,7 @@ Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | () Next
 
 # Быстрый старт
 
-[my link](#Загрузка-файлов-из-Интернета)
+[my link](DocQuickStartRussian#Загрузка-файлов-из-Интернета)
 
 ___(Краткое резюме для пользователей Windows)___
 
