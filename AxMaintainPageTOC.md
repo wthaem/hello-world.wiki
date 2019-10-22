@@ -13,9 +13,10 @@ Prev () | [Home](Home) | [Manual](DocMain) | [Index](AxAdvIndex) | () Next
             * [The _Markdown_ Language](#the-markdown-language)
             * [The `markdown` language in action](#the-markdown-language-in-action)
             * [View / Edit Details](#-view--edit-details)
-            * [Spanish characters: áÄäéíñóöúü should work too](#user-content-spanish-characters-áÄäéíñóöúü-should-work-too)
-            * [Загрузка файлов из Интернета    ](#user-content-Загрузка-файлов-из-Интернета)
-            * [Cyrillic text: Загрузка файлов из Интернета](#user-content-cyrillic-text-Загрузка-файлов-из-Интернета)
+            * [Only lowercase German non-ASCII: Lüdenscheid](#only-lowercase-german-non-ascii-lüdenscheid)
+            * [Spanish and German characters: Äáäéíñóöúü should work in GH, not with Chrome](#user-content-spanish-and-german-characters-Äáäéíñóöúü-should-work-in-gh-not-with-chrome)
+            * [Загрузка файлов из Интернета - doesn't work with Chrome](#user-content-Загрузка-файлов-из-Интернета---doesnt-work-with-chrome)
+            * [Cyrillic text Mixed with Other text: Загрузка файлов из Интернета - doesn't work with Chrome](#user-content-cyrillic-text-mixed-with-other-text-Загрузка-файлов-из-Интернета---doesnt-work-with-chrome)
         * [Used anchor building (slugify) method](#used-anchor-building-slugify-method)
     * [Differences in rendering TOC's ](#differences-in-rendering-tocs)
 
@@ -82,14 +83,17 @@ The following limitations hold true for the script and the handled MD files:
 
 #### The `markdown` language in action
 
-
 #### ![EditDetails](images/DocGisItemsWpt/EditDetails.png) View / Edit Details
 
-#### Spanish characters: áÄäéíñóöúü should work too
+*Remark:* If `EditDetails` appears in front of `View / Edit Details`, then referenced image file is not found and instead of the image there appears the supplied image title.
 
-#### Загрузка файлов из Интернета    
+#### Only lowercase German non-ASCII: Lüdenscheid
 
-#### Cyrillic text: Загрузка файлов из Интернета
+#### Spanish and German characters: Äáäéíñóöúü should work in GH, not with Chrome
+
+#### Загрузка файлов из Интернета - doesn't work with Chrome
+
+#### Cyrillic text Mixed with Other text: Загрузка файлов из Интернета - doesn't work with Chrome
 
 
 
