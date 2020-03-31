@@ -4,6 +4,7 @@
 ***Table of contents***
 
 * [Test of strangely formatted headers](#test-of-strangely-formatted-headers)
+    * [View / Edit Details](#-view--edit-details)
     * [German umlauts in heasder: äöüß should work](#german-umlauts-in-heasder-äöüß-should-work)
     * [Spanish characters: áÄäéíñóöúü should work too](#user-content-spanish-characters-áÄäéíñóöúü-should-work-too)
     * [Загрузка файлов из Интернета    ](#user-content-Загрузка-файлов-из-Интернета)
@@ -17,6 +18,17 @@
  
 
 # Test of strangely formatted headers
+
+## ![EditDetails](images/DocGisItemsWpt/EditDetails.png) View / Edit Details
+
+
+https://github.com/Maproom/qmapshack/wiki/DocGisItemsWpt#-view--edit-details  anchor on server
+
+file:///D:/Temp/GitWikiCopy/DocGisItemsWpt.md#editdetails-view--edit-details  local anchor 
+
+QMS supports online search of coordinates for geographical locations or addresses using different services.
+
+
 
 QMS supports online search of coordinates for geographical locations or addresses using different services.
 
