@@ -5,14 +5,15 @@
 
 * [Test of strangely formatted headers](#test-of-strangely-formatted-headers)
     * [View / Edit Details](#-view--edit-details)
-    * [German umlauts in heasder: äöüß should work](#german-umlauts-in-heasder-äöüß-should-work)
+    * [German umlauts in header: äöüß should work](#german-umlauts-in-heasder-äöüß-should-work)
+    * [German umlauts in header: äöüß should work](#user-content-german-umlauts-in-heasder-äöüß-should-work)    
     * [Spanish characters: áÄäéíñóöúü should work too](#user-content-spanish-characters-áÄäéíñóöúü-should-work-too)
     * [Загрузка файлов из Интернета - working](#user-content-Загрузка-файлов-из-Интернета)
-    * [Загрузка файлов из Интернета - working?](#загрузка-файлов-из-интернета)
+    * [Загрузка файлов из Интернета - not working](#загрузка-файлов-из-интернета)
     
     * [Cyrillic text: Загрузка файлов из Интернета](#user-content-cyrillic-text-Загрузка-файлов-из-Интернета)
     * [Armenian - not working](#armenian--erevan--%D5%A5%D6%80%D6%87%D5%A1%D5%B6---%D5%A5%D6%80%D5%A5%D6%82%D5%A1%D5%B6)
-    * [Armenian1](#user-content-armenian--erevan--Երևան---Երեւան)
+    * [Armenian1 working](#user-content-armenian--erevan--Երևան---Երեւան)
     * [Armenian2 - not working](#armenian--erevan--Երևան---Երեւան)    
     * [View / Edit Details](#-view--edit-details)
         * [C1.) Compile the GDAL library, http://www.gdal.org/](#c1-compile-the-gdal-library-httpwwwgdalorg)
