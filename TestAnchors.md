@@ -11,7 +11,7 @@
     * [Загрузка файлов из Интернета - working](#user-content-Загрузка-файлов-из-Интернета)
     * [Загрузка файлов из Интернета - not working](#загрузка-файлов-из-интернета)
     
-    * [Cyrillic text: Загрузка файлов из Интернета](#user-content-cyrillic-text-Загрузка-файлов-из-Интернета)
+    * [Cyrillic text: Загрузка файлов из Интернета - working](#user-content-cyrillic-text-Загрузка-файлов-из-Интернета)
     * [Armenian - not working](#armenian--erevan--%D5%A5%D6%80%D6%87%D5%A1%D5%B6---%D5%A5%D6%80%D5%A5%D6%82%D5%A1%D5%B6)
     * [Armenian1 working](#user-content-armenian--erevan--Երևան---Երեւան)
     * [Armenian2 - not working](#armenian--erevan--Երևան---Երեւան)    
@@ -106,7 +106,7 @@ Geosearch requires some initial setup.
 <a id="user-content-Загрузка-файлов-из-Интернета" class="anchor" href="#%D0%97%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B0-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2-%D0%B8%D0%B7-%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82%D0%B0" aria-hidden="true"></a>Загрузка файлов из Интернета
 ~~~
 
-## Cyrillic text: Загрузка файлов из Интернета
+## Cyrillic_text: Загрузка файлов из Интернета
 
 QMS supports online search of coordinates for geographical locations or addresses using different services.
 
@@ -217,3 +217,8 @@ Geosearch requires some initial setup.
 ( ![No accumulation](images/DocSearchGoogle/GeosearchIcon1.jpg "No accumulation") vs. ![Accumulation](images/DocSearchGoogle/GeosearchIcon2.jpg "Accumulation")).
 * Using the menu entry `Reset results` you can clean the list of search results.
 * Some of the services need additional setup information. To supply this information click the menu entry `Configure services` and insert the requested information into the edit fields. This setup window provides also links to the usage and license conditions of the services. The setup information is saved in the QMS configuration for further use.
+
+Compare Markdown versions:
+
+
+https://johnmacfarlane.net/babelmark2/faq.html#what-are-some-examples-of-interesting-divergences-between-implementations
