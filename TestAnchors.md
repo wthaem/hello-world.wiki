@@ -9,6 +9,7 @@
     * [Spanish characters: áÄäéíñóöúü should work too](#user-content-spanish-characters-áÄäéíñóöúü-should-work-too)
     * [Загрузка файлов из Интернета    ](#user-content-Загрузка-файлов-из-Интернета)
     * [Cyrillic text: Загрузка файлов из Интернета](#user-content-cyrillic-text-Загрузка-файлов-из-Интернета)
+    * [Armenian](#armenian--erevan--%D5%A5%D6%80%D6%87%D5%A1%D5%B6---%D5%A5%D6%80%D5%A5%D6%82%D5%A1%D5%B6)
     * [View / Edit Details](#-view--edit-details)
         * [C1.) Compile the GDAL library, http://www.gdal.org/](#c1-compile-the-gdal-library-httpwwwgdalorg)
     * [The _Markdown_ Language](#the-markdown-language)
@@ -109,6 +110,8 @@ Geosearch requires some initial setup.
 ( ![No accumulation](images/DocSearchGoogle/GeosearchIcon1.jpg "No accumulation") vs. ![Accumulation](images/DocSearchGoogle/GeosearchIcon2.jpg "Accumulation")).
 * Using the menu entry `Reset results` you can clean the list of search results.
 * Some of the services need additional setup information. To supply this information click the menu entry `Configure services` and insert the requested information into the edit fields. This setup window provides also links to the usage and license conditions of the services. The setup information is saved in the QMS configuration for further use.
+
+## Armenian:  Erevan : Երևան - Երեւան
 
 ## ![EditDetails](images/DocGisItemsWpt/EditDetails.png) View / Edit Details
 
