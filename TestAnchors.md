@@ -10,6 +10,8 @@
     * [Загрузка файлов из Интернета    ](#user-content-Загрузка-файлов-из-Интернета)
     * [Cyrillic text: Загрузка файлов из Интернета](#user-content-cyrillic-text-Загрузка-файлов-из-Интернета)
     * [Armenian](#armenian--erevan--%D5%A5%D6%80%D6%87%D5%A1%D5%B6---%D5%A5%D6%80%D5%A5%D6%82%D5%A1%D5%B6)
+    * [Armenian1](#user-content-armenian--erevan--Երևան---Երեւան)
+    * [Armenian2](#armenian--erevan--Երևան---Երեւան)    
     * [View / Edit Details](#-view--edit-details)
         * [C1.) Compile the GDAL library, http://www.gdal.org/](#c1-compile-the-gdal-library-httpwwwgdalorg)
     * [The _Markdown_ Language](#the-markdown-language)
