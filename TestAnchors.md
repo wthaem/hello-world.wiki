@@ -5,7 +5,7 @@
 
 * [Test of strangely formatted headers](#test-of-strangely-formatted-headers)
     * [View / Edit Details](#-view--edit-details)
-    * [German umlauts in header: äöüß should work](#german-umlauts-in-heasder-äöüß-should-work)
+    * [German umlauts in header: äöüß should work](#german-umlauts-in-heasder-äöüäöüß-should-work)
     * [German umlauts in header: äöüß should work](#user-content-german-umlauts-in-heasder-äöüß-should-work)    
     * [Spanish characters: áÄäéíñóöúü should work too](#user-content-spanish-characters-áÄäéíñóöúü-should-work-too)
     * [Загрузка файлов из Интернета - working](#user-content-Загрузка-файлов-из-Интернета)
@@ -24,6 +24,8 @@
  
 
 # Test of strangely formatted headers
+
+## Header with several spaces and characters to delete: #&%  # end
 
 ## ![EditDetails](images/DocGisItemsWpt/EditDetails.png) View / Edit Details
 
@@ -54,7 +56,7 @@ Geosearch requires some initial setup.
 * Using the menu entry `Reset results` you can clean the list of search results.
 * Some of the services need additional setup information. To supply this information click the menu entry `Configure services` and insert the requested information into the edit fields. This setup window provides also links to the usage and license conditions of the services. The setup information is saved in the QMS configuration for further use.
     
-## German umlauts in heasder: äöüß should work
+## German umlauts in header: ÄÖÜäöüß should work
 
 
 ~~~
@@ -98,6 +100,8 @@ Geosearch requires some initial setup.
 ( ![No accumulation](images/DocSearchGoogle/GeosearchIcon1.jpg "No accumulation") vs. ![Accumulation](images/DocSearchGoogle/GeosearchIcon2.jpg "Accumulation")).
 * Using the menu entry `Reset results` you can clean the list of search results.
 * Some of the services need additional setup information. To supply this information click the menu entry `Configure services` and insert the requested information into the edit fields. This setup window provides also links to the usage and license conditions of the services. The setup information is saved in the QMS configuration for further use.
+
+## Czech and Polish: Łódź-Počasí-Paměť národa
 
 ## Загрузка файлов из Интернета    
 
