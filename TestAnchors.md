@@ -5,7 +5,7 @@
 
 * [Test of strangely formatted headers](#test-of-strangely-formatted-headers)
     * [View / Edit Details](#-view--edit-details)
-    * [German umlauts in header: äöüß should work](#german-umlauts-in-header-äöüäöüß-should-work)
+    * [German umlauts in header: äöüß should work](#german-umlauts-in-header-ÄÖÜäöüß-should-work)
     * [German umlauts in header: äöüß should work](#user-content-german-umlauts-in-header-ÄÖÜäöüß-should-work)    
     * [Spanish characters: áÄäéíñóöúü should work too](#user-content-spanish-characters-áÄäéíñóöúü-should-work-too)
     * [Загрузка файлов из Интернета - working](#user-content-Загрузка-файлов-из-Интернета)
