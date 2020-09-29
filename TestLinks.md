@@ -31,7 +31,7 @@
     * [Chrome: 12: ![EditDetails](images/DocGisItemsWpt/EditDetails.png) View / Edit Details](#12-editdetails-view--edit-details)
     * [Wiki:   13: C1.) Compile the GDAL library, http://www.gdal.org/](#13-c1-compile-the-gdal-library-httpwwwgdalorg)
     * [Chrome: 13: C1.) Compile the GDAL library, http://www.gdal.org/](#13-c1-compile-the-gdal-library-httpwwwgdalorg)
-    * [Wiki:   14: The _Markdown Language_](#14-the-_markdown-language_)
+    * [Wiki:   14: The _Markdown Language_](#14-the-markdown-language)
     * [Chrome: 14: The _Markdown Language_](#14-the-markdown-language)
     * [Wiki:   15: The `markdown` language in action](#15-the-markdown-language-in-action)
     * [Chrome: 15: The `markdown` language in action](#15-the-markdown-language-in-action)
@@ -745,7 +745,7 @@ xxx
 Header:
 14: The _Markdown Language_
  Wiki link:
-14-the-_markdown-language_
+14-the-markdown-language
  Chrome link:
 14-the-markdown-language
  ~~~
