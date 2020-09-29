@@ -5,44 +5,44 @@
 ***Table of contents***
     
 * [Test of strangely formatted headers](#test-of-strangely-formatted-headers)
-    * [Wiki:   0001ASCII--header  with-several__spaces_and characters to delete: #&%  _-# end](#0001ascii--header--with-severalspacesand-characters-to-delete-----end)
-    * [Chrome: 0001ASCII--header  with-several__spaces_and characters to delete: #&%  _-# end](#0001ascii--header--with-severalspacesand-characters-to-delete-----end)
-    * [Wiki:   0102German umlauts in header: ÄÖÜäöüß should work](#user-content-0102german-umlauts-in-header-ÄÖÜäöüß-should-work)
-    * [Chrome: 0102German umlauts in header: ÄÖÜäöüß should work](#0102german-umlauts-in-header-ÄÖÜäöüß-should-work)
-    * [Wiki:   0203Spanish characters: áÄäéíñóöúü should work too](#user-content-0203spanish-characters-áÄäéíñóöúü-should-work-too)
-    * [Chrome: 0203Spanish characters: áÄäéíñóöúü should work too](#0203spanish-characters-áÄäéíñóöúü-should-work-too)
-    * [Wiki:   0304Czech and Polish: Łódź-Počasí-Paměť národa](#user-content-0304czech-and-polish-Łódź-počasí-paměť-národa)
-    * [Chrome: 0304Czech and Polish: Łódź-Počasí-Paměť národa](#0304czech-and-polish-Łódź-počasí-paměť-národa)
-    * [Wiki:   0405Загрузка файлов из Интернета](#user-content-0405Загрузка-файлов-из-Интернета)
-    * [Chrome: 0405Загрузка файлов из Интернета](#0405Загрузка-файлов-из-Интернета)
-    * [Wiki:   0506Cyrillic_text: Загрузка файлов из Интернета](#user-content-0506cyrillictext-Загрузка-файлов-из-Интернета)
-    * [Chrome: 0506Cyrillic_text: Загрузка файлов из Интернета](#0506cyrillictext-Загрузка-файлов-из-Интернета)
-    * [Wiki:   0607Armenian:  Erevan : Երևան - Երեւան](#user-content-0607armenian--erevan--Երևան---Երեւան)
-    * [Chrome: 0607Armenian:  Erevan : Երևան - Երեւան](#0607armenian--erevan--Երևան---Երեւան)
-    * [Wiki:   0708²³º](#0708º)
-    * [Chrome: 0708²³º](#0708²³º)
-    * [Wiki:   08090-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё](#08090-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё)
-    * [Chrome: 08090-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё](#08090-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё)
-    * [Wiki:   0910А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ](#user-content-0910А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ)
-    * [Chrome: 0910А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ](#0910А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ)
-    * [Wiki:   1011xxx  А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#user-content-1011xxx--А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx)
-    * [Chrome: 1011xxx  А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#1011xxx--А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx)
-    * [Wiki:   1112![EditDetails](images/DocGisItemsWpt/EditDetails.png) View / Edit Details](#1112-view--edit-details)
-    * [Chrome: 1112![EditDetails](images/DocGisItemsWpt/EditDetails.png) View / Edit Details](#1112editdetails-view--edit-details)
-    * [Wiki:   1213C1.) Compile the GDAL library, http://www.gdal.org/](#1213c1-compile-the-gdal-library-httpwwwgdalorg)
-    * [Chrome: 1213C1.) Compile the GDAL library, http://www.gdal.org/](#1213c1-compile-the-gdal-library-httpwwwgdalorg)
-    * [Wiki:   1314The _Markdown_ Language](#1314the-markdown-language)
-    * [Chrome: 1314The _Markdown_ Language](#1314the-markdown-language)
-    * [Wiki:   1415The `markdown` language in action](#1415the-markdown-language-in-action)
-    * [Chrome: 1415The `markdown` language in action](#1415the-markdown-language-in-action)
-    * [Wiki:   1516xxx lowercase links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#user-content-1516xxx-lowercase-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx)
-    * [Chrome: 1516xxx lowercase links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#1516xxx-lowercase-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx)
-    * [Wiki:   1617xxx encoded links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#user-content-1617xxx-encoded-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx)
-    * [Chrome: 1617xxx encoded links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#1617xxx-encoded-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx)
-    * [Wiki:   1718onlyalpha²³º](#1718onlyalphaº)
-    * [Chrome: 1718onlyalpha²³º](#1718onlyalpha²³º)
-    * [Wiki:   1819onlyalphaencoded²³º](#1819onlyalphaencodedº)
-    * [Chrome: 1819onlyalphaencoded²³º](#1819onlyalphaencoded²³º)
+    * [Wiki:   01: ASCII--header  with-several__spaces_and characters to delete: #&%  _-# end](#01-ascii--header--with-severalspacesand-characters-to-delete-----end)
+    * [Chrome: 01: ASCII--header  with-several__spaces_and characters to delete: #&%  _-# end](#01-ascii--header--with-several_spacesand-characters-to-delete---_--end)
+    * [Wiki:   02: German umlauts in header: ÄÖÜäöüß should work](#user-content-02-german-umlauts-in-header-ÄÖÜäöüß-should-work)
+    * [Chrome: 02: German umlauts in header: ÄÖÜäöüß should work](#02-german-umlauts-in-header-ÄÖÜäöüß-should-work)
+    * [Wiki:   03: Spanish characters: áÄäéíñóöúü should work too](#user-content-03-spanish-characters-áÄäéíñóöúü-should-work-too)
+    * [Chrome: 03: Spanish characters: áÄäéíñóöúü should work too](#03-spanish-characters-áÄäéíñóöúü-should-work-too)
+    * [Wiki:   04: Czech and Polish: Łódź-Počasí-Paměť národa](#user-content-04-czech-and-polish-Łódź-počasí-paměť-národa)
+    * [Chrome: 04: Czech and Polish: Łódź-Počasí-Paměť národa](#04-czech-and-polish-Łódź-počasí-paměť-národa)
+    * [Wiki:   05: Загрузка файлов из Интернета](#user-content-05-Загрузка-файлов-из-Интернета)
+    * [Chrome: 05: Загрузка файлов из Интернета](#05-Загрузка-файлов-из-Интернета)
+    * [Wiki:   06: Cyrillic_text: Загрузка файлов из Интернета](#user-content-06-cyrillictext-Загрузка-файлов-из-Интернета)
+    * [Chrome: 06: Cyrillic_text: Загрузка файлов из Интернета](#06-cyrillic_text-Загрузка-файлов-из-Интернета)
+    * [Wiki:   07: Armenian:  Erevan : Երևան - Երեւան](#user-content-07-armenian--erevan--Երևան---Երեւան)
+    * [Chrome: 07: Armenian:  Erevan : Երևան - Երեւան](#07-armenian--erevan--Երևան---Երեւան)
+    * [Wiki:   08: ²³º](#08-º)
+    * [Chrome: 08: ²³º](#08-²³º)
+    * [Wiki:   09: 0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё](#09-0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё)
+    * [Chrome: 09: 0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё](#09-0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё)
+    * [Wiki:   10: А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ](#user-content-10-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ)
+    * [Chrome: 10: А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ](#10-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ)
+    * [Wiki:   11: xxx  А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#user-content-11-xxx--А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx)
+    * [Chrome: 11: xxx  А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#11-xxx--А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx)
+    * [Wiki:   12: ![EditDetails](images/DocGisItemsWpt/EditDetails.png) View / Edit Details](#12--view--edit-details)
+    * [Chrome: 12: ![EditDetails](images/DocGisItemsWpt/EditDetails.png) View / Edit Details](#12-editdetails-view--edit-details)
+    * [Wiki:   13: C1.) Compile the GDAL library, http://www.gdal.org/](#13-c1-compile-the-gdal-library-httpwwwgdalorg)
+    * [Chrome: 13: C1.) Compile the GDAL library, http://www.gdal.org/](#13-c1-compile-the-gdal-library-httpwwwgdalorg)
+    * [Wiki:   14: The _Markdown Language_](#14-the-markdown-language)
+    * [Chrome: 14: The _Markdown Language_](#14-the-markdown-language)
+    * [Wiki:   15: The `markdown` language in action](#15-the-markdown-language-in-action)
+    * [Chrome: 15: The `markdown` language in action](#15-the-markdown-language-in-action)
+    * [Wiki:   16: xxx lowercase links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#user-content-16-xxx-lowercase-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx)
+    * [Chrome: 16: xxx lowercase links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#16-xxx-lowercase-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx)
+    * [Wiki:   17: xxx encoded links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#user-content-17-xxx-encoded-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx)
+    * [Chrome: 17: xxx encoded links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#17-xxx-encoded-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx)
+    * [Wiki:   18: onlyalpha²³º](#18-onlyalphaº)
+    * [Chrome: 18: onlyalpha²³º](#18-onlyalpha²³º)
+    * [Wiki:   19: onlyalphaencoded²³º](#19-onlyalphaencodedº)
+    * [Chrome: 19: onlyalphaencoded²³º](#19-onlyalphaencoded²³º)
 
 
 * * * * * * * * * *
@@ -89,15 +89,15 @@ xxx
 xxx
 
 xxx
-## 0001ASCII--header  with-several__spaces_and characters to delete: #&%  _-# end
+## 01: ASCII--header  with-several__spaces_and characters to delete: #&%  _-# end
 
 ~~~
 Header:
-01ASCII--header  with-several__spaces_and characters to delete: #&%  _-# end
+01: ASCII--header  with-several__spaces_and characters to delete: #&%  _-# end
  Wiki link:
-0001ascii--header--with-severalspacesand-characters-to-delete-----end
+01-ascii--header--with-severalspacesand-characters-to-delete-----end
  Chrome link:
-0001ascii--header--with-severalspacesand-characters-to-delete-----end
+01-ascii--header--with-several_spacesand-characters-to-delete---_--end
  ~~~
 
 xxx
@@ -139,15 +139,15 @@ xxx
 xxx
 
 xxx
-## 0102German umlauts in header: ÄÖÜäöüß should work
+## 02: German umlauts in header: ÄÖÜäöüß should work
 
 ~~~
 Header:
-02German umlauts in header: ÄÖÜäöüß should work
+02: German umlauts in header: ÄÖÜäöüß should work
  Wiki link:
-user-content-0102german-umlauts-in-header-ÄÖÜäöüß-should-work
+user-content-02-german-umlauts-in-header-ÄÖÜäöüß-should-work
  Chrome link:
-0102german-umlauts-in-header-ÄÖÜäöüß-should-work
+02-german-umlauts-in-header-ÄÖÜäöüß-should-work
  ~~~
 
 xxx
@@ -189,15 +189,15 @@ xxx
 xxx
 
 xxx
-## 0203Spanish characters: áÄäéíñóöúü should work too
+## 03: Spanish characters: áÄäéíñóöúü should work too
 
 ~~~
 Header:
-03Spanish characters: áÄäéíñóöúü should work too
+03: Spanish characters: áÄäéíñóöúü should work too
  Wiki link:
-user-content-0203spanish-characters-áÄäéíñóöúü-should-work-too
+user-content-03-spanish-characters-áÄäéíñóöúü-should-work-too
  Chrome link:
-0203spanish-characters-áÄäéíñóöúü-should-work-too
+03-spanish-characters-áÄäéíñóöúü-should-work-too
  ~~~
 
 xxx
@@ -239,15 +239,15 @@ xxx
 xxx
 
 xxx
-## 0304Czech and Polish: Łódź-Počasí-Paměť národa
+## 04: Czech and Polish: Łódź-Počasí-Paměť národa
 
 ~~~
 Header:
-04Czech and Polish: Łódź-Počasí-Paměť národa
+04: Czech and Polish: Łódź-Počasí-Paměť národa
  Wiki link:
-user-content-0304czech-and-polish-Łódź-počasí-paměť-národa
+user-content-04-czech-and-polish-Łódź-počasí-paměť-národa
  Chrome link:
-0304czech-and-polish-Łódź-počasí-paměť-národa
+04-czech-and-polish-Łódź-počasí-paměť-národa
  ~~~
 
 xxx
@@ -289,15 +289,15 @@ xxx
 xxx
 
 xxx
-## 0405Загрузка файлов из Интернета
+## 05: Загрузка файлов из Интернета
 
 ~~~
 Header:
-05Загрузка файлов из Интернета
+05: Загрузка файлов из Интернета
  Wiki link:
-user-content-0405Загрузка-файлов-из-Интернета
+user-content-05-Загрузка-файлов-из-Интернета
  Chrome link:
-0405Загрузка-файлов-из-Интернета
+05-Загрузка-файлов-из-Интернета
  ~~~
 
 xxx
@@ -339,15 +339,15 @@ xxx
 xxx
 
 xxx
-## 0506Cyrillic_text: Загрузка файлов из Интернета
+## 06: Cyrillic_text: Загрузка файлов из Интернета
 
 ~~~
 Header:
-06Cyrillic_text: Загрузка файлов из Интернета
+06: Cyrillic_text: Загрузка файлов из Интернета
  Wiki link:
-user-content-0506cyrillictext-Загрузка-файлов-из-Интернета
+user-content-06-cyrillictext-Загрузка-файлов-из-Интернета
  Chrome link:
-0506cyrillictext-Загрузка-файлов-из-Интернета
+06-cyrillic_text-Загрузка-файлов-из-Интернета
  ~~~
 
 xxx
@@ -389,15 +389,15 @@ xxx
 xxx
 
 xxx
-## 0607Armenian:  Erevan : Երևան - Երեւան
+## 07: Armenian:  Erevan : Երևան - Երեւան
 
 ~~~
 Header:
-07Armenian:  Erevan : Երևան - Երեւան
+07: Armenian:  Erevan : Երևան - Երեւան
  Wiki link:
-user-content-0607armenian--erevan--Երևան---Երեւան
+user-content-07-armenian--erevan--Երևան---Երեւան
  Chrome link:
-0607armenian--erevan--Երևան---Երեւան
+07-armenian--erevan--Երևան---Երեւան
  ~~~
 
 xxx
@@ -439,15 +439,15 @@ xxx
 xxx
 
 xxx
-## 0708²³º
+## 08: ²³º
 
 ~~~
 Header:
-08²³º
+08: ²³º
  Wiki link:
-0708º
+08-º
  Chrome link:
-0708²³º
+08-²³º
  ~~~
 
 xxx
@@ -489,15 +489,15 @@ xxx
 xxx
 
 xxx
-## 08090-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё
+## 09: 0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё
 
 ~~~
 Header:
-090-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё
+09: 0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё
  Wiki link:
-08090-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё
+09-0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё
  Chrome link:
-08090-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё
+09-0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё
  ~~~
 
 xxx
@@ -539,15 +539,15 @@ xxx
 xxx
 
 xxx
-## 0910А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ
+## 10: А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ
 
 ~~~
 Header:
-10А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ
+10: А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ
  Wiki link:
-user-content-0910А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ
+user-content-10-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ
  Chrome link:
-0910А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ
+10-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ
  ~~~
 
 xxx
@@ -589,15 +589,15 @@ xxx
 xxx
 
 xxx
-## 1011xxx  А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx
+## 11: xxx  А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx
 
 ~~~
 Header:
-11xxx  А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx
+11: xxx  А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx
  Wiki link:
-user-content-1011xxx--А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx
+user-content-11-xxx--А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx
  Chrome link:
-1011xxx--А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx
+11-xxx--А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx
  ~~~
 
 xxx
@@ -639,15 +639,15 @@ xxx
 xxx
 
 xxx
-## 1112![EditDetails](images/DocGisItemsWpt/EditDetails.png) View / Edit Details
+## 12: ![EditDetails](images/DocGisItemsWpt/EditDetails.png) View / Edit Details
 
 ~~~
 Header:
-12![EditDetails](images/DocGisItemsWpt/EditDetails.png) View / Edit Details
+12: ![EditDetails](images/DocGisItemsWpt/EditDetails.png) View / Edit Details
  Wiki link:
-1112-view--edit-details
+12--view--edit-details
  Chrome link:
-1112editdetails-view--edit-details
+12-editdetails-view--edit-details
  ~~~
 
 xxx
@@ -689,15 +689,15 @@ xxx
 xxx
 
 xxx
-## 1213C1.) Compile the GDAL library, http://www.gdal.org/
+## 13: C1.) Compile the GDAL library, http://www.gdal.org/
 
 ~~~
 Header:
-13C1.) Compile the GDAL library, http://www.gdal.org/
+13: C1.) Compile the GDAL library, http://www.gdal.org/
  Wiki link:
-1213c1-compile-the-gdal-library-httpwwwgdalorg
+13-c1-compile-the-gdal-library-httpwwwgdalorg
  Chrome link:
-1213c1-compile-the-gdal-library-httpwwwgdalorg
+13-c1-compile-the-gdal-library-httpwwwgdalorg
  ~~~
 
 xxx
@@ -739,15 +739,15 @@ xxx
 xxx
 
 xxx
-## 1314The _Markdown_ Language
+## 14: The _Markdown Language_
 
 ~~~
 Header:
-14The _Markdown_ Language
+14: The _Markdown Language_
  Wiki link:
-1314the-markdown-language
+14-the-markdown-language
  Chrome link:
-1314the-markdown-language
+14-the-markdown-language
  ~~~
 
 xxx
@@ -789,15 +789,15 @@ xxx
 xxx
 
 xxx
-## 1415The `markdown` language in action
+## 15: The `markdown` language in action
 
 ~~~
 Header:
-15The `markdown` language in action
+15: The `markdown` language in action
  Wiki link:
-1415the-markdown-language-in-action
+15-the-markdown-language-in-action
  Chrome link:
-1415the-markdown-language-in-action
+15-the-markdown-language-in-action
  ~~~
 
 xxx
@@ -839,15 +839,15 @@ xxx
 xxx
 
 xxx
-## 1516xxx lowercase links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx
+## 16: xxx lowercase links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx
 
 ~~~
 Header:
-16xxx lowercase links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx
+16: xxx lowercase links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx
  Wiki link:
-user-content-1516xxx-lowercase-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx
+user-content-16-xxx-lowercase-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx
  Chrome link:
-1516xxx-lowercase-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx
+16-xxx-lowercase-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx
  ~~~
 
 xxx
@@ -889,15 +889,15 @@ xxx
 xxx
 
 xxx
-## 1617xxx encoded links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx
+## 17: xxx encoded links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx
 
 ~~~
 Header:
-17xxx encoded links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx
+17: xxx encoded links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx
  Wiki link:
-user-content-1617xxx-encoded-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx
+user-content-17-xxx-encoded-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx
  Chrome link:
-1617xxx-encoded-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx
+17-xxx-encoded-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx
  ~~~
 
 xxx
@@ -939,15 +939,15 @@ xxx
 xxx
 
 xxx
-## 1718onlyalpha²³º
+## 18: onlyalpha²³º
 
 ~~~
 Header:
-18onlyalpha²³º
+18: onlyalpha²³º
  Wiki link:
-1718onlyalphaº
+18-onlyalphaº
  Chrome link:
-1718onlyalpha²³º
+18-onlyalpha²³º
  ~~~
 
 xxx
@@ -989,15 +989,15 @@ xxx
 xxx
 
 xxx
-## 1819onlyalphaencoded²³º
+## 19: onlyalphaencoded²³º
 
 ~~~
 Header:
-19onlyalphaencoded²³º
+19: onlyalphaencoded²³º
  Wiki link:
-1819onlyalphaencodedº
+19-onlyalphaencodedº
  Chrome link:
-1819onlyalphaencoded²³º
+19-onlyalphaencoded²³º
  ~~~
 
 xxx
