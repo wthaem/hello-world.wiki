@@ -35,22 +35,18 @@
     * [Chrome: 14: The _Markdown Language_](#14-the-markdown-language)
     * [Wiki:   15: The `markdown` language in action](#15-the-markdown-language-in-action)
     * [Chrome: 15: The `markdown` language in action](#15-the-markdown-language-in-action)
-    * [Wiki:   16: xxx lowercase links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#user-content-16-xxx-lowercase-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx)
-    * [Chrome: 16: xxx lowercase links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#16-xxx-lowercase-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx)
-    * [Wiki:   17: xxx encoded links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#user-content-17-xxx-encoded-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx)
-    * [Chrome: 17: xxx encoded links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#17-xxx-encoded-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx)
-    * [Wiki:   18: onlyalpha:{KNOWNOTHERS}](#18-onlyalphaknownothers)
-    * [Chrome: 18: onlyalpha:{KNOWNOTHERS}](#18-onlyalphaknownothers)
+    * [Wiki:   18: onlyalpha:²³º](#18-onlyalphaº)
+    * [Chrome: 18: onlyalpha:²³º](#18-onlyalpha²³º)
     * [Wiki:   19: Créer une trace (route) à l'aide de waypoints](#19-créer-une-trace-route-à-laide-de-waypoints)
     * [Chrome: 19: Créer une trace (route) à l'aide de waypoints](#19-créer-une-trace-route-à-laide-de-waypoints)
     * [Wiki:   20: Étapes après le premier démarrage](#user-content-20-Étapes-après-le-premier-démarrage)
     * [Chrome: 20: Étapes après le premier démarrage](#20-Étapes-après-le-premier-démarrage)
     * [Wiki:   21: x)¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"x](#21-x-x)
-    * [Chrome: 21: x)¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"x](#21-x-x)
+    * [Chrome: 21: x)¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"x](#21-x¡¿¨»«©→-x)
     * [Wiki:   22: xxx¡¿¨»«©→xxx](#22-xxxxxx)
-    * [Chrome: 22: xxx¡¿¨»«©→xxx](#22-xxxxxx)
-    * [Wiki:   23-xxx)#¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"°-xxx](#23-xxx--xxx)
-    * [Chrome: 23-xxx)#¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"°-xxx](#23-xxx--xxx)
+    * [Chrome: 22: xxx¡¿¨»«©→xxx](#22-xxx¡¿¨»«©→xxx)
+    * [Wiki:   23-xxx)#¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"²³º-xxx](#23-xxx-º-xxx)
+    * [Chrome: 23-xxx)#¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"²³º-xxx](#23-xxx¡¿¨»«©→-²³º-xxx)
 
 
 * * * * * * * * * *
@@ -156,6 +152,8 @@ Header:
 user-content-02-german-umlauts-in-header-ÄÖÜäöüß
  Chrome link:
 02-german-umlauts-in-header-ÄÖÜäöüß
+
+*** Difference!
 ~~~
 
 xxx
@@ -206,6 +204,8 @@ Header:
 user-content-03-spanish-characters-áÄäéíñóöúü
  Chrome link:
 03-spanish-characters-áÄäéíñóöúü
+
+*** Difference!
 ~~~
 
 xxx
@@ -256,6 +256,8 @@ Header:
 user-content-04-czech-and-polish-Łódź-počasí-paměť-národa
  Chrome link:
 04-czech-and-polish-Łódź-počasí-paměť-národa
+
+*** Difference!
 ~~~
 
 xxx
@@ -306,6 +308,8 @@ Header:
 user-content-05-Загрузка-файлов-из-Интернета
  Chrome link:
 05-Загрузка-файлов-из-Интернета
+
+*** Difference!
 ~~~
 
 xxx
@@ -356,6 +360,8 @@ Header:
 user-content-06-cyrillic_text-Загрузка-файлов-из-Интернета
  Chrome link:
 06-cyrillic_text-Загрузка-файлов-из-Интернета
+
+*** Difference!
 ~~~
 
 xxx
@@ -406,6 +412,8 @@ Header:
 user-content-07-armenian-upper-and-lower--erevan--Երևան---Երեւան
  Chrome link:
 07-armenian-upper-and-lower--erevan--Երևան---Երեւան
+
+*** Difference!
 ~~~
 
 xxx
@@ -456,6 +464,8 @@ Header:
 08-º
  Chrome link:
 08-²³º
+
+*** Difference!
 ~~~
 
 xxx
@@ -556,6 +566,8 @@ Header:
 user-content-10-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ
  Chrome link:
 10-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ
+
+*** Difference!
 ~~~
 
 xxx
@@ -606,6 +618,8 @@ Header:
 user-content-11-xxx--А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx
  Chrome link:
 11-xxx--А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx
+
+*** Difference!
 ~~~
 
 xxx
@@ -656,6 +670,8 @@ Header:
 12--view--edit-details
  Chrome link:
 12-editdetails-view--edit-details
+
+*** Difference!
 ~~~
 
 xxx
@@ -847,115 +863,17 @@ xxx
 xxx
 
 
-## 16: xxx lowercase links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx
+## 18: onlyalpha:²³º
 
 ~~~
 Header:
-16: xxx lowercase links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx
+18: onlyalpha:²³º
  Wiki link:
-user-content-16-xxx-lowercase-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx
+18-onlyalphaº
  Chrome link:
-16-xxx-lowercase-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx
-~~~
+18-onlyalpha²³º
 
-xxx
-
-
-
-xxx
-
-
-
-xxx
-
-
-
-xxx
-
-
-
-xxx
-
-
-
-xxx
-
-
-
-xxx
-
-
-
-xxx
-
-
-
-xxx
-
-
-
-xxx
-
-
-## 17: xxx encoded links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx
-
-~~~
-Header:
-17: xxx encoded links А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx
- Wiki link:
-user-content-17-xxx-encoded-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx
- Chrome link:
-17-xxx-encoded-links-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx
-~~~
-
-xxx
-
-
-
-xxx
-
-
-
-xxx
-
-
-
-xxx
-
-
-
-xxx
-
-
-
-xxx
-
-
-
-xxx
-
-
-
-xxx
-
-
-
-xxx
-
-
-
-xxx
-
-
-## 18: onlyalpha:{KNOWNOTHERS}
-
-~~~
-Header:
-18: onlyalpha:{KNOWNOTHERS}
- Wiki link:
-18-onlyalphaknownothers
- Chrome link:
-18-onlyalphaknownothers
+*** Difference!
 ~~~
 
 xxx
@@ -1056,6 +974,8 @@ Header:
 user-content-20-Étapes-après-le-premier-démarrage
  Chrome link:
 20-Étapes-après-le-premier-démarrage
+
+*** Difference!
 ~~~
 
 xxx
@@ -1105,7 +1025,9 @@ Header:
  Wiki link:
 21-x-x
  Chrome link:
-21-x-x
+21-x¡¿¨»«©→-x
+
+*** Difference!
 ~~~
 
 xxx
@@ -1155,7 +1077,9 @@ Header:
  Wiki link:
 22-xxxxxx
  Chrome link:
-22-xxxxxx
+22-xxx¡¿¨»«©→xxx
+
+*** Difference!
 ~~~
 
 xxx
@@ -1197,15 +1121,17 @@ xxx
 xxx
 
 
-## 23-xxx)#¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"°-xxx
+## 23-xxx)#¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"²³º-xxx
 
 ~~~
 Header:
-23-xxx)#¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"°-xxx
+23-xxx)#¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"²³º-xxx
  Wiki link:
-23-xxx--xxx
+23-xxx-º-xxx
  Chrome link:
-23-xxx--xxx
+23-xxx¡¿¨»«©→-²³º-xxx
+
+*** Difference!
 ~~~
 
 xxx
