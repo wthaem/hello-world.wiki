@@ -7,26 +7,26 @@
 * [Test of strangely formatted headers](#test-of-strangely-formatted-headers)
     * [Wiki:   01: ASCII--header  with-several__spaces_and ASCII characters to delete: #&%  _-# end](#user-content-01-ascii--header--with-several__spaces_and-ascii-characters-to-delete---_--end)
     * [Chrome: 01: ASCII--header  with-several__spaces_and ASCII characters to delete: #&%  _-# end](#01-ascii--header--with-several__spaces_and-ascii-characters-to-delete---_--end)
-    * [Wiki:   02: German umlauts in header: ÄÖÜäöüß](#user-content-02-german-umlauts-in-header-äöüäöüß)
-    * [Chrome: 02: German umlauts in header: ÄÖÜäöüß](#02-german-umlauts-in-header-äöüäöüß)
-    * [Wiki:   03: Spanish characters: áÄäéíñóöúü](#user-content-03-spanish-characters-áääéíñóöúü)
-    * [Chrome: 03: Spanish characters: áÄäéíñóöúü](#03-spanish-characters-áääéíñóöúü)
-    * [Wiki:   04: Czech and Polish: Łódź-Počasí-Paměť národa](#user-content-04-czech-and-polish-łódź-počasí-paměť-národa)
-    * [Chrome: 04: Czech and Polish: Łódź-Počasí-Paměť národa](#04-czech-and-polish-łódź-počasí-paměť-národa)
-    * [Wiki:   05: Загрузка файлов из Интернета](#user-content-05-загрузка-файлов-из-интернета)
-    * [Chrome: 05: Загрузка файлов из Интернета](#05-загрузка-файлов-из-интернета)
-    * [Wiki:   06: Cyrillic_text: Загрузка файлов из Интернета](#user-content-06-cyrillic_text-загрузка-файлов-из-интернета)
-    * [Chrome: 06: Cyrillic_text: Загрузка файлов из Интернета](#06-cyrillic_text-загрузка-файлов-из-интернета)
-    * [Wiki:   07: Armenian upper and lower:  Erevan : Երևան - Երեւան](#user-content-07-armenian-upper-and-lower--erevan--երևան---երեւան)
-    * [Chrome: 07: Armenian upper and lower:  Erevan : Երևան - Երեւան](#07-armenian-upper-and-lower--erevan--երևան---երեւան)
+    * [Wiki:   02: German umlauts in header: ÄÖÜäöüß](#user-content-02-german-umlauts-in-header-ÄÖÜäöüß)
+    * [Chrome: 02: German umlauts in header: ÄÖÜäöüß](#02-german-umlauts-in-header-ÄÖÜäöüß)
+    * [Wiki:   03: Spanish characters: áÄäéíñóöúü](#user-content-03-spanish-characters-áÄäéíñóöúü)
+    * [Chrome: 03: Spanish characters: áÄäéíñóöúü](#03-spanish-characters-áÄäéíñóöúü)
+    * [Wiki:   04: Czech and Polish: Łódź-Počasí-Paměť národa](#user-content-04-czech-and-polish-Łódź-počasí-paměť-národa)
+    * [Chrome: 04: Czech and Polish: Łódź-Počasí-Paměť národa](#04-czech-and-polish-Łódź-počasí-paměť-národa)
+    * [Wiki:   05: Загрузка файлов из Интернета](#user-content-05-Загрузка-файлов-из-Интернета)
+    * [Chrome: 05: Загрузка файлов из Интернета](#05-Загрузка-файлов-из-Интернета)
+    * [Wiki:   06: Cyrillic_text: Загрузка файлов из Интернета](#user-content-06-cyrillic_text-Загрузка-файлов-из-Интернета)
+    * [Chrome: 06: Cyrillic_text: Загрузка файлов из Интернета](#06-cyrillic_text-Загрузка-файлов-из-Интернета)
+    * [Wiki:   07: Armenian upper and lower:  Erevan : Երևան - Երեւան](#user-content-07-armenian-upper-and-lower--erevan--Երևան---Երեւան)
+    * [Chrome: 07: Armenian upper and lower:  Erevan : Երևան - Երեւան](#07-armenian-upper-and-lower--erevan--Երևան---Երեւան)
     * [Wiki:   08: ²³º](#user-content-08-º)
     * [Chrome: 08: ²³º](#08-²³º)
     * [Wiki:   09: 0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё](#user-content-09-0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё)
     * [Chrome: 09: 0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё](#09-0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё)
-    * [Wiki:   10: А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ](#user-content-10-а-яàáäçèéêíñóöúüýąćčďęěłńňřśšťůźżž)
-    * [Chrome: 10: А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ](#10-а-яàáäçèéêíñóöúüýąćčďęěłńňřśšťůźżž)
-    * [Wiki:   11: xxx  А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#user-content-11-xxx--а-яàáäçèéêíñóöúüýąćčďęěłńňřśšťůźżž__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx)
-    * [Chrome: 11: xxx  А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#11-xxx--а-яàáäçèéêíñóöúüýąćčďęěłńňřśšťůźżž__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx)
+    * [Wiki:   10: А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ](#user-content-10-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ)
+    * [Chrome: 10: А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ](#10-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ)
+    * [Wiki:   11: xxx  А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#user-content-11-xxx--А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx)
+    * [Chrome: 11: xxx  А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx](#11-xxx--А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx)
     * [Wiki:   12: ![EditDetails](images/DocGisItemsWpt/EditDetails.png) View / Edit Details](#user-content-12--view--edit-details)
     * [Chrome: 12: ![EditDetails](images/DocGisItemsWpt/EditDetails.png) View / Edit Details](#12-editdetails-view--edit-details)
     * [Wiki:   13: C1.) Compile the GDAL library, http://www.gdal.org/](#user-content-13-c1-compile-the-gdal-library-httpwwwgdalorg)
@@ -45,8 +45,8 @@
     * [Chrome: 19: onlyalpha:²³º](#19-onlyalpha²³º)
     * [Wiki:   20: Créer une trace (route) à l'aide de waypoints](#user-content-20-créer-une-trace-route-à-laide-de-waypoints)
     * [Chrome: 20: Créer une trace (route) à l'aide de waypoints](#20-créer-une-trace-route-à-laide-de-waypoints)
-    * [Wiki:   21: Étapes après le premier démarrage](#user-content-21-étapes-après-le-premier-démarrage)
-    * [Chrome: 21: Étapes après le premier démarrage](#21-étapes-après-le-premier-démarrage)
+    * [Wiki:   21: Étapes après le premier démarrage](#user-content-21-Étapes-après-le-premier-démarrage)
+    * [Chrome: 21: Étapes après le premier démarrage](#21-Étapes-après-le-premier-démarrage)
     * [Wiki:   22: x)¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"x](#user-content-22-x-x)
     * [Chrome: 22: x)¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"x](#22-x¡¿¨»«©→-x)
     * [Wiki:   23: xxx¡¿¨»«©→xxx](#user-content-23-xxxxxx)
@@ -125,10 +125,10 @@ Header:
     02: German umlauts in header: ÄÖÜäöüß
     
   Wiki link:
-    user-content-02-german-umlauts-in-header-äöüäöüß
+    user-content-02-german-umlauts-in-header-ÄÖÜäöüß
     
   Chrome link:
-    02-german-umlauts-in-header-äöüäöüß
+    02-german-umlauts-in-header-ÄÖÜäöüß
   
   \w characters:
     02GermanumlautsinheaderÄÖÜäöüß
@@ -164,10 +164,10 @@ Header:
     03: Spanish characters: áÄäéíñóöúü
     
   Wiki link:
-    user-content-03-spanish-characters-áääéíñóöúü
+    user-content-03-spanish-characters-áÄäéíñóöúü
     
   Chrome link:
-    03-spanish-characters-áääéíñóöúü
+    03-spanish-characters-áÄäéíñóöúü
   
   \w characters:
     03SpanishcharactersáÄäéíñóöúü
@@ -203,10 +203,10 @@ Header:
     04: Czech and Polish: Łódź-Počasí-Paměť národa
     
   Wiki link:
-    user-content-04-czech-and-polish-łódź-počasí-paměť-národa
+    user-content-04-czech-and-polish-Łódź-počasí-paměť-národa
     
   Chrome link:
-    04-czech-and-polish-łódź-počasí-paměť-národa
+    04-czech-and-polish-Łódź-počasí-paměť-národa
   
   \w characters:
     04CzechandPolishŁódźPočasíPaměťnároda
@@ -242,10 +242,10 @@ Header:
     05: Загрузка файлов из Интернета
     
   Wiki link:
-    user-content-05-загрузка-файлов-из-интернета
+    user-content-05-Загрузка-файлов-из-Интернета
     
   Chrome link:
-    05-загрузка-файлов-из-интернета
+    05-Загрузка-файлов-из-Интернета
   
   \w characters:
     05ЗагрузкафайловизИнтернета
@@ -281,10 +281,10 @@ Header:
     06: Cyrillic_text: Загрузка файлов из Интернета
     
   Wiki link:
-    user-content-06-cyrillic_text-загрузка-файлов-из-интернета
+    user-content-06-cyrillic_text-Загрузка-файлов-из-Интернета
     
   Chrome link:
-    06-cyrillic_text-загрузка-файлов-из-интернета
+    06-cyrillic_text-Загрузка-файлов-из-Интернета
   
   \w characters:
     06Cyrillic_textЗагрузкафайловизИнтернета
@@ -320,10 +320,10 @@ Header:
     07: Armenian upper and lower:  Erevan : Երևան - Երեւան
     
   Wiki link:
-    user-content-07-armenian-upper-and-lower--erevan--երևան---երեւան
+    user-content-07-armenian-upper-and-lower--erevan--Երևան---Երեւան
     
   Chrome link:
-    07-armenian-upper-and-lower--erevan--երևան---երեւան
+    07-armenian-upper-and-lower--erevan--Երևան---Երեւան
   
   \w characters:
     07ArmenianupperandlowerErevanԵրևանԵրեւան
@@ -439,10 +439,10 @@ Header:
     10: А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ
     
   Wiki link:
-    user-content-10-а-яàáäçèéêíñóöúüýąćčďęěłńňřśšťůźżž
+    user-content-10-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ
     
   Chrome link:
-    10-а-яàáäçèéêíñóöúüýąćčďęěłńňřśšťůźżž
+    10-А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ
   
   \w characters:
     10АЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ
@@ -478,10 +478,10 @@ Header:
     11: xxx  А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё&²³º--xxx
     
   Wiki link:
-    user-content-11-xxx--а-яàáäçèéêíñóöúüýąćčďęěłńňřśšťůźżž__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx
+    user-content-11-xxx--А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžёº--xxx
     
   Chrome link:
-    11-xxx--а-яàáäçèéêíñóöúüýąćčďęěłńňřśšťůźżž__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx
+    11-xxx--А-ЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__0-9a-zа-яßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³º--xxx
   
   \w characters:
     11xxxАЯÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽ__09azаяßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžё²³ºxxx
@@ -874,10 +874,10 @@ Header:
     21: Étapes après le premier démarrage
     
   Wiki link:
-    user-content-21-étapes-après-le-premier-démarrage
+    user-content-21-Étapes-après-le-premier-démarrage
     
   Chrome link:
-    21-étapes-après-le-premier-démarrage
+    21-Étapes-après-le-premier-démarrage
   
   \w characters:
     21Étapesaprèslepremierdémarrage
