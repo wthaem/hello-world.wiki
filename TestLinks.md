@@ -5,8 +5,8 @@
 ***Table of contents***
     
 * [Test of strangely formatted headers](#test-of-strangely-formatted-headers)
-    * [Wiki:   01: ASCII--header  with-several__spaces_and ASCII characters to delete: #&%  _-# end](#user-content-01-ascii--header--with-several_spacesand-ascii-characters-to-delete---_--end)
-    * [Chrome: 01: ASCII--header  with-several__spaces_and ASCII characters to delete: #&%  _-# end](#01-ascii--header--with-several_spacesand-ascii-characters-to-delete---_--end)
+    * [Wiki:   01: ASCII--header  with-several__spaces_and ASCII characters to delete: #&%  _-# end](#user-content-01-ascii--header--with-several__spaces_and-ascii-characters-to-delete---_--end)
+    * [Chrome: 01: ASCII--header  with-several__spaces_and ASCII characters to delete: #&%  _-# end](#01-ascii--header--with-several__spaces_and-ascii-characters-to-delete---_--end)
     * [Wiki:   02: German umlauts in header: ÄÖÜäöüß](#user-content-02-german-umlauts-in-header-äöüäöüß)
     * [Chrome: 02: German umlauts in header: ÄÖÜäöüß](#02-german-umlauts-in-header-äöüäöüß)
     * [Wiki:   03: Spanish characters: áÄäéíñóöúü](#user-content-03-spanish-characters-áääéíñóöúü)
@@ -86,10 +86,10 @@ Header:
     01: ASCII--header  with-several__spaces_and ASCII characters to delete: #&%  _-# end
     
   Wiki link:
-    user-content-01-ascii--header--with-several_spacesand-ascii-characters-to-delete---_--end
+    user-content-01-ascii--header--with-several__spaces_and-ascii-characters-to-delete---_--end
     
   Chrome link:
-    01-ascii--header--with-several_spacesand-ascii-characters-to-delete---_--end
+    01-ascii--header--with-several__spaces_and-ascii-characters-to-delete---_--end
   
   \w characters:
     01ASCIIheaderwithseveral__spaces_andASCIIcharacterstodelete_end
