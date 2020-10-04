@@ -81,6 +81,9 @@
 * [Wiki:   24: xxx)#¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"²³º-xxx](#user-content-24-xxx-º-xxx)
 * [Grip:   24: xxx)#¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"²³º-xxx](#user-content-24-xxx-º-xxx)
 * [Chrome: 24: xxx)#¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"²³º-xxx](#24-xxx¡¿¨»«©→-²³º-xxx)
+* [Wiki:   25: or the tip 👍 ccc](#user-content-25-or-the-tip--ccc)
+* [Grip:   25: or the tip 👍 ccc](#user-content-25-or-the-tip--ccc)
+* [Chrome: 25: or the tip 👍 ccc](#25-or-the-tip--ccc)
 # Test of strangely formatted headers
 
 
@@ -1104,6 +1107,48 @@ Header:
   
 *** Difference!
 
+~~~
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+## 25: or the tip 👍 ccc
+
+~~~
+Header:
+    25: or the tip 👍 ccc
+
+  Wiki link:
+    user-content-25-or-the-tip--ccc
+
+  Grip link:
+    user-content-25-or-the-tip--ccc
+
+  Chrome link:
+    25-or-the-tip--ccc
+  
+  \w characters:
+    25orthetipccc
+
+  \W characters:
+    :    👍 
+  
 ~~~
 
 xxx
