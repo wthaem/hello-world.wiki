@@ -83,7 +83,10 @@
 * [Chrome: 24: xxx)#¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"²³º-xxx](#24-xxx¡¿¨»«©→-²³º-xxx)
 * [Wiki:   25: or the tip 👍 ccc](#user-content-25-or-the-tip--ccc)
 * [Grip:   25: or the tip 👍 ccc](#user-content-25-or-the-tip--ccc)
-* [Chrome: 25: or the tip 👍 ccc](#25-or-the-tip--ccc)
+* [Chrome: 25: or the tip 👍 ccc](#25-or-the-tip-👍-ccc)
+* [Wiki:   26: object types | ✔ | ✘ | ✘ aa](#user-content-26-object-types-------aa)
+* [Grip:   26: object types | ✔ | ✘ | ✘ aa](#user-content-26-object-types-------aa)
+* [Chrome: 26: object types | ✔ | ✘ | ✘ aa](#26-object-types--✔--✘--✘-aa)
 # Test of strangely formatted headers
 
 
@@ -1141,7 +1144,7 @@ Header:
     user-content-25-or-the-tip--ccc
 
   Chrome link:
-    25-or-the-tip--ccc
+    25-or-the-tip-👍-ccc
   
   \w characters:
     25orthetipccc
@@ -1149,6 +1152,52 @@ Header:
   \W characters:
     :    👍 
   
+*** Difference!
+
+~~~
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+## 26: object types | ✔ | ✘ | ✘ aa
+
+~~~
+Header:
+    26: object types | ✔ | ✘ | ✘ aa
+
+  Wiki link:
+    user-content-26-object-types-------aa
+
+  Grip link:
+    user-content-26-object-types-------aa
+
+  Chrome link:
+    26-object-types--✔--✘--✘-aa
+  
+  \w characters:
+    26objecttypesaa
+
+  \W characters:
+    :   | ✔ | ✘ | ✘ 
+  
+*** Difference!
+
 ~~~
 
 xxx
