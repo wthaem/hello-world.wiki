@@ -87,8 +87,8 @@
 * [Wiki:   26: object types | ✔ | ✘ | ✘ aa](#user-content-26-object-types-------aa)
 * [Grip:   26: object types | ✔ | ✘ | ✘ aa](#user-content-26-object-types-------aa)
 * [Chrome: 26: object types | ✔ | ✘ | ✘ aa](#26-object-types--✔--✘--✘-aa)
-* [Wiki:   27: x⇔∈⑥£Ⅷ🚚x](#user-content-27-xx)
-* [Grip:   27: x⇔∈⑥£Ⅷ🚚x](#user-content-27-xx)
+* [Wiki:   27: x⇔∈⑥£Ⅷ🚚x](#user-content-27-xⅧx)
+* [Grip:   27: x⇔∈⑥£Ⅷ🚚x](#user-content-27-xⅷx)
 * [Chrome: 27: x⇔∈⑥£Ⅷ🚚x](#27-x⇔∈⑥£Ⅷ🚚x)
 # Test of strangely formatted headers
 
@@ -1229,10 +1229,10 @@ Header:
     27: x⇔∈⑥£Ⅷ🚚x
 
   Wiki link:
-    user-content-27-xx
+    user-content-27-xⅧx
 
   Grip link:
-    user-content-27-xx
+    user-content-27-xⅷx
 
   Chrome link:
     27-x⇔∈⑥£Ⅷ🚚x
