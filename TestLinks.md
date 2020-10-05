@@ -74,22 +74,25 @@
 * [Chrome: 21: Étapes après le premier démarrage](#21-Étapes-après-le-premier-démarrage)
 * [Wiki:   22: x)¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"x](#user-content-22-x-x)
 * [Grip:   22: x)¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"x](#user-content-22-x-x)
-* [Chrome: 22: x)¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"x](#22-x¡¿¨»​«©→-x)
+* [Chrome: 22: x)¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"x](#22-x¡¿¨»«©→-x)
 * [Wiki:   23: xxx¡¿¨»«©→xxx](#user-content-23-xxxxxx)
 * [Grip:   23: xxx¡¿¨»«©→xxx](#user-content-23-xxxxxx)
 * [Chrome: 23: xxx¡¿¨»«©→xxx](#23-xxx¡¿¨»«©→xxx)
 * [Wiki:   24: xxx)#¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"²³º-xxx](#user-content-24-xxx-º-xxx)
 * [Grip:   24: xxx)#¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"²³º-xxx](#user-content-24-xxx-º-xxx)
-* [Chrome: 24: xxx)#¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"²³º-xxx](#24-xxx¡¿¨»​«©→-²³º-xxx)
+* [Chrome: 24: xxx)#¡.%|¿(¨?»'*​[>/«=©→<! ,+`:;\@]&"²³º-xxx](#24-xxx¡¿¨»«©→-²³º-xxx)
 * [Wiki:   25: or the tip 👍 ccc](#user-content-25-or-the-tip--ccc)
 * [Grip:   25: or the tip 👍 ccc](#user-content-25-or-the-tip--ccc)
 * [Chrome: 25: or the tip 👍 ccc](#25-or-the-tip-👍-ccc)
 * [Wiki:   26: object types | ✔ | ✘ | ✘ aa](#user-content-26-object-types-------aa)
 * [Grip:   26: object types | ✔ | ✘ | ✘ aa](#user-content-26-object-types-------aa)
 * [Chrome: 26: object types | ✔ | ✘ | ✘ aa](#26-object-types--✔--✘--✘-aa)
-* [Wiki:   27: x⇔∈⑥£Ⅷ🚚x](#user-content-27-xⅧx)
-* [Grip:   27: x⇔∈⑥£Ⅷ🚚x](#user-content-27-xⅷx)
-* [Chrome: 27: x⇔∈⑥£Ⅷ🚚x](#27-x⇔∈⑥£Ⅷ🚚x)
+* [Wiki:   27: x⇔∈⑥£Ⅷ🚚😁😩x](#user-content-27-xⅧx)
+* [Grip:   27: x⇔∈⑥£Ⅷ🚚😁😩x](#user-content-27-xⅷx)
+* [Chrome: 27: x⇔∈⑥£Ⅷ🚚😁😩x](#27-x⇔∈⑥£Ⅷ🚚😁😩x)
+* [Wiki:   28: x»y'z*a​bc>d/e«x](#user-content-28-xyzabcdex)
+* [Grip:   28: x»y'z*a​bc>d/e«x](#user-content-28-xyzabcdex)
+* [Chrome: 28: x»y'z*a​bc>d/e«x](#28-x»yzabcde«x)
 # Test of strangely formatted headers
 
 
@@ -1015,7 +1018,7 @@ Header:
     user-content-22-x-x
 
   Chrome link:
-    22-x¡¿¨»​«©→-x
+    22-x¡¿¨»«©→-x
   
   \w characters:
     22xx
@@ -1103,7 +1106,7 @@ Header:
     user-content-24-xxx-º-xxx
 
   Chrome link:
-    24-xxx¡¿¨»​«©→-²³º-xxx
+    24-xxx¡¿¨»«©→-²³º-xxx
   
   \w characters:
     24xxx²³ºxxx
@@ -1222,11 +1225,11 @@ xxx
 xxx
 
 
-## 27: x⇔∈⑥£Ⅷ🚚x
+## 27: x⇔∈⑥£Ⅷ🚚😁😩x
 
 ~~~
 Header:
-    27: x⇔∈⑥£Ⅷ🚚x
+    27: x⇔∈⑥£Ⅷ🚚😁😩x
 
   Wiki link:
     user-content-27-xⅧx
@@ -1235,13 +1238,57 @@ Header:
     user-content-27-xⅷx
 
   Chrome link:
-    27-x⇔∈⑥£Ⅷ🚚x
+    27-x⇔∈⑥£Ⅷ🚚😁😩x
   
   \w characters:
     27x⑥Ⅷx
 
   \W characters:
-    : ⇔∈£🚚
+    : ⇔∈£🚚😁😩
+  
+*** Difference!
+
+~~~
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+## 28: x»y'z*a​bc>d/e«x
+
+~~~
+Header:
+    28: x»y'z*a​bc>d/e«x
+
+  Wiki link:
+    user-content-28-xyzabcdex
+
+  Grip link:
+    user-content-28-xyzabcdex
+
+  Chrome link:
+    28-x»yzabcde«x
+  
+  \w characters:
+    28xyzabcdex
+
+  \W characters:
+    : »'*​>/«
   
 *** Difference!
 
