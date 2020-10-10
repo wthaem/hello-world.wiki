@@ -93,6 +93,21 @@
 * [Wiki:   28: x»y'z*a​bc>d/e«x](#user-content-28-xyzabcdex)
 * [Grip:   28: x»y'z*a​bc>d/e«x](#user-content-28-xyzabcdex)
 * [Chrome: 28: x»y'z*a​bc>d/e«x](#28-x»yzabcde«x)
+* [Wiki:   29: More Nd: x𝟓𝟘x](#user-content-29-more-nd-xx)
+* [Grip:   29: More Nd: x𝟓𝟘x](#user-content-29-more-nd-xx)
+* [Chrome: 29: More Nd: x𝟓𝟘x](#29-more-nd-x𝟓𝟘x)
+* [Wiki:   30: More Nl: xⅲx](#user-content-30-more-nl-xⅲx)
+* [Grip:   30: More Nl: xⅲx](#user-content-30-more-nl-xⅲx)
+* [Chrome: 30: More Nl: xⅲx](#30-more-nl-xⅲx)
+* [Wiki:   31: More No: x¾፲₄⑵x](#user-content-31-more-no-x¾፲x)
+* [Grip:   31: More No: x¾፲₄⑵x](#user-content-31-more-no-x¾፲x)
+* [Chrome: 31: More No: x¾፲₄⑵x](#31-more-no-x¾፲₄⑵x)
+* [Wiki:   32: More Sc: x￥€₽₤x](#user-content-32-more-sc-xx)
+* [Grip:   32: More Sc: x￥€₽₤x](#user-content-32-more-sc-xx)
+* [Chrome: 32: More Sc: x￥€₽₤x](#32-more-sc-x￥€₽₤x)
+* [Wiki:   33: More So: x™⇨⏻↘►𝄞x](#user-content-33-more-so-xx)
+* [Grip:   33: More So: x™⇨⏻↘►𝄞x](#user-content-33-more-so-xx)
+* [Chrome: 33: More So: x™⇨⏻↘►𝄞x](#33-more-so-x™⇨⏻↘►𝄞x)
 # Test of strangely formatted headers
 
 
@@ -1289,6 +1304,224 @@ Header:
 
   \W characters:
     : »'*​>/«
+  
+*** Difference!
+
+~~~
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+## 29: More Nd: x𝟓𝟘x
+
+~~~
+Header:
+    29: More Nd: x𝟓𝟘x
+
+  Wiki link:
+    user-content-29-more-nd-xx
+
+  Grip link:
+    user-content-29-more-nd-xx
+
+  Chrome link:
+    29-more-nd-x𝟓𝟘x
+  
+  \w characters:
+    29MoreNdx𝟓𝟘x
+
+  \W characters:
+    :  : 
+  
+*** Difference!
+
+~~~
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+## 30: More Nl: xⅲx
+
+~~~
+Header:
+    30: More Nl: xⅲx
+
+  Wiki link:
+    user-content-30-more-nl-xⅲx
+
+  Grip link:
+    user-content-30-more-nl-xⅲx
+
+  Chrome link:
+    30-more-nl-xⅲx
+  
+  \w characters:
+    30MoreNlxⅲx
+
+  \W characters:
+    :  : 
+  
+~~~
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+## 31: More No: x¾፲₄⑵x
+
+~~~
+Header:
+    31: More No: x¾፲₄⑵x
+
+  Wiki link:
+    user-content-31-more-no-x¾፲x
+
+  Grip link:
+    user-content-31-more-no-x¾፲x
+
+  Chrome link:
+    31-more-no-x¾፲₄⑵x
+  
+  \w characters:
+    31MoreNox¾፲₄⑵x
+
+  \W characters:
+    :  : 
+  
+*** Difference!
+
+~~~
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+## 32: More Sc: x￥€₽₤x
+
+~~~
+Header:
+    32: More Sc: x￥€₽₤x
+
+  Wiki link:
+    user-content-32-more-sc-xx
+
+  Grip link:
+    user-content-32-more-sc-xx
+
+  Chrome link:
+    32-more-sc-x￥€₽₤x
+  
+  \w characters:
+    32MoreScxx
+
+  \W characters:
+    :  : ￥€₽₤
+  
+*** Difference!
+
+~~~
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+
+xxx
+
+
+## 33: More So: x™⇨⏻↘►𝄞x
+
+~~~
+Header:
+    33: More So: x™⇨⏻↘►𝄞x
+
+  Wiki link:
+    user-content-33-more-so-xx
+
+  Grip link:
+    user-content-33-more-so-xx
+
+  Chrome link:
+    33-more-so-x™⇨⏻↘►𝄞x
+  
+  \w characters:
+    33MoreSoxx
+
+  \W characters:
+    :  : ™⇨⏻↘►𝄞
   
 *** Difference!
 
