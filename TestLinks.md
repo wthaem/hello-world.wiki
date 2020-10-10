@@ -87,20 +87,20 @@
 * [Wiki:   26: object types | ✔ | ✘ | ✘ aa](#user-content-26-object-types-------aa)
 * [Grip:   26: object types | ✔ | ✘ | ✘ aa](#user-content-26-object-types-------aa)
 * [Chrome: 26: object types | ✔ | ✘ | ✘ aa](#26-object-types--✔--✘--✘-aa)
-* [Wiki:   27: x⇔∈⑥£Ⅷ🚚😁😩x](#user-content-27-xⅧx)
-* [Grip:   27: x⇔∈⑥£Ⅷ🚚😁😩x](#user-content-27-xⅷx)
+* [Wiki:   27: x⇔∈⑥£Ⅷ🚚😁😩x](#user-content-27-xx)
+* [Grip:   27: x⇔∈⑥£Ⅷ🚚😁😩x](#user-content-27-xx)
 * [Chrome: 27: x⇔∈⑥£Ⅷ🚚😁😩x](#27-x⇔∈⑥£Ⅷ🚚😁😩x)
 * [Wiki:   28: x»y'z*a​bc>d/e«x](#user-content-28-xyzabcdex)
 * [Grip:   28: x»y'z*a​bc>d/e«x](#user-content-28-xyzabcdex)
 * [Chrome: 28: x»y'z*a​bc>d/e«x](#28-x»yzabcde«x)
-* [Wiki:   29: More Nd: x𝟓𝟘x](#user-content-29-more-nd-xx)
-* [Grip:   29: More Nd: x𝟓𝟘x](#user-content-29-more-nd-xx)
+* [Wiki:   29: More Nd: x𝟓𝟘x](#user-content-29-more-nd-x𝟓𝟘x)
+* [Grip:   29: More Nd: x𝟓𝟘x](#user-content-29-more-nd-x𝟓𝟘x)
 * [Chrome: 29: More Nd: x𝟓𝟘x](#29-more-nd-x𝟓𝟘x)
-* [Wiki:   30: More Nl: xⅲx](#user-content-30-more-nl-xⅲx)
-* [Grip:   30: More Nl: xⅲx](#user-content-30-more-nl-xⅲx)
+* [Wiki:   30: More Nl: xⅲx](#user-content-30-more-nl-xx)
+* [Grip:   30: More Nl: xⅲx](#user-content-30-more-nl-xx)
 * [Chrome: 30: More Nl: xⅲx](#30-more-nl-xⅲx)
-* [Wiki:   31: More No: x¾፲₄⑵x](#user-content-31-more-no-x¾፲x)
-* [Grip:   31: More No: x¾፲₄⑵x](#user-content-31-more-no-x¾፲x)
+* [Wiki:   31: More No: x¾፲₄⑵x](#user-content-31-more-no-xx)
+* [Grip:   31: More No: x¾፲₄⑵x](#user-content-31-more-no-xx)
 * [Chrome: 31: More No: x¾፲₄⑵x](#31-more-no-x¾፲₄⑵x)
 * [Wiki:   32: More Sc: x￥€₽₤x](#user-content-32-more-sc-xx)
 * [Grip:   32: More Sc: x￥€₽₤x](#user-content-32-more-sc-xx)
@@ -1247,10 +1247,10 @@ Header:
     27: x⇔∈⑥£Ⅷ🚚😁😩x
 
   Wiki link:
-    user-content-27-xⅧx
+    user-content-27-xx
 
   Grip link:
-    user-content-27-xⅷx
+    user-content-27-xx
 
   Chrome link:
     27-x⇔∈⑥£Ⅷ🚚😁😩x
@@ -1335,10 +1335,10 @@ Header:
     29: More Nd: x𝟓𝟘x
 
   Wiki link:
-    user-content-29-more-nd-xx
+    user-content-29-more-nd-x𝟓𝟘x
 
   Grip link:
-    user-content-29-more-nd-xx
+    user-content-29-more-nd-x𝟓𝟘x
 
   Chrome link:
     29-more-nd-x𝟓𝟘x
@@ -1349,8 +1349,6 @@ Header:
   \W characters:
     :  : 
   
-*** Difference!
-
 ~~~
 
 xxx
@@ -1379,10 +1377,10 @@ Header:
     30: More Nl: xⅲx
 
   Wiki link:
-    user-content-30-more-nl-xⅲx
+    user-content-30-more-nl-xx
 
   Grip link:
-    user-content-30-more-nl-xⅲx
+    user-content-30-more-nl-xx
 
   Chrome link:
     30-more-nl-xⅲx
@@ -1393,6 +1391,8 @@ Header:
   \W characters:
     :  : 
   
+*** Difference!
+
 ~~~
 
 xxx
@@ -1421,10 +1421,10 @@ Header:
     31: More No: x¾፲₄⑵x
 
   Wiki link:
-    user-content-31-more-no-x¾፲x
+    user-content-31-more-no-xx
 
   Grip link:
-    user-content-31-more-no-x¾፲x
+    user-content-31-more-no-xx
 
   Chrome link:
     31-more-no-x¾፲₄⑵x
