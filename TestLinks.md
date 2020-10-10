@@ -87,8 +87,8 @@
 * [Wiki:   26: object types | ✔ | ✘ | ✘ aa](#user-content-26-object-types-------aa)
 * [Grip:   26: object types | ✔ | ✘ | ✘ aa](#user-content-26-object-types-------aa)
 * [Chrome: 26: object types | ✔ | ✘ | ✘ aa](#26-object-types--✔--✘--✘-aa)
-* [Wiki:   27: x⇔∈⑥£Ⅷ🚚😁😩x](#user-content-27-xx)
-* [Grip:   27: x⇔∈⑥£Ⅷ🚚😁😩x](#user-content-27-xx)
+* [Wiki:   27: x⇔∈⑥£Ⅷ🚚😁😩x](#user-content-27-xⅧx)
+* [Grip:   27: x⇔∈⑥£Ⅷ🚚😁😩x](#user-content-27-xⅷx)
 * [Chrome: 27: x⇔∈⑥£Ⅷ🚚😁😩x](#27-x⇔∈⑥£Ⅷ🚚😁😩x)
 * [Wiki:   28: x»y'z*a​bc>d/e«x](#user-content-28-xyzabcdex)
 * [Grip:   28: x»y'z*a​bc>d/e«x](#user-content-28-xyzabcdex)
@@ -96,8 +96,8 @@
 * [Wiki:   29: More Nd: x𝟓𝟘x](#user-content-29-more-nd-x𝟓𝟘x)
 * [Grip:   29: More Nd: x𝟓𝟘x](#user-content-29-more-nd-x𝟓𝟘x)
 * [Chrome: 29: More Nd: x𝟓𝟘x](#29-more-nd-x𝟓𝟘x)
-* [Wiki:   30: More Nl: xⅲx](#user-content-30-more-nl-xx)
-* [Grip:   30: More Nl: xⅲx](#user-content-30-more-nl-xx)
+* [Wiki:   30: More Nl: xⅲx](#user-content-30-more-nl-xⅲx)
+* [Grip:   30: More Nl: xⅲx](#user-content-30-more-nl-xⅲx)
 * [Chrome: 30: More Nl: xⅲx](#30-more-nl-xⅲx)
 * [Wiki:   31: More No: x¾፲₄⑵x](#user-content-31-more-no-xx)
 * [Grip:   31: More No: x¾፲₄⑵x](#user-content-31-more-no-xx)
@@ -1247,10 +1247,10 @@ Header:
     27: x⇔∈⑥£Ⅷ🚚😁😩x
 
   Wiki link:
-    user-content-27-xx
+    user-content-27-xⅧx
 
   Grip link:
-    user-content-27-xx
+    user-content-27-xⅷx
 
   Chrome link:
     27-x⇔∈⑥£Ⅷ🚚😁😩x
@@ -1377,10 +1377,10 @@ Header:
     30: More Nl: xⅲx
 
   Wiki link:
-    user-content-30-more-nl-xx
+    user-content-30-more-nl-xⅲx
 
   Grip link:
-    user-content-30-more-nl-xx
+    user-content-30-more-nl-xⅲx
 
   Chrome link:
     30-more-nl-xⅲx
@@ -1391,8 +1391,6 @@ Header:
   \W characters:
     :  : 
   
-*** Difference!
-
 ~~~
 
 xxx
