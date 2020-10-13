@@ -105,9 +105,9 @@
 * [Wiki:   32: More Sc: x￥€₽₤x](#user-content-32-more-sc-xx)
 * [Grip:   32: More Sc: x￥€₽₤x](#user-content-32-more-sc-xx)
 * [Chrome: 32: More Sc: x￥€₽₤x](#32-more-sc-x￥€₽₤x)
-* [Wiki:   33: More So: x™⇨⏻↘►𝄞x](#user-content-33-more-so-xx)
-* [Grip:   33: More So: x™⇨⏻↘►𝄞x](#user-content-33-more-so-xx)
-* [Chrome: 33: More So: x™⇨⏻↘►𝄞x](#33-more-so-x™⇨⏻↘►𝄞x)
+* [Wiki:   33: More So: x™⇨⏻↘►𝄞x⚙](#user-content-33-more-so-xx)
+* [Grip:   33: More So: x™⇨⏻↘►𝄞x⚙](#user-content-33-more-so-xx)
+* [Chrome: 33: More So: x™⇨⏻↘►𝄞x⚙](#33-more-so-x™⇨⏻↘►𝄞x⚙)
 # Test of strangely formatted headers
 
 
@@ -1500,11 +1500,11 @@ xxx
 xxx
 
 
-## 33: More So: x™⇨⏻↘►𝄞x
+## 33: More So: x™⇨⏻↘►𝄞x⚙
 
 ~~~
 Header:
-    33: More So: x™⇨⏻↘►𝄞x
+    33: More So: x™⇨⏻↘►𝄞x⚙
 
   Wiki link:
     user-content-33-more-so-xx
@@ -1513,13 +1513,13 @@ Header:
     user-content-33-more-so-xx
 
   Chrome link:
-    33-more-so-x™⇨⏻↘►𝄞x
+    33-more-so-x™⇨⏻↘►𝄞x⚙
   
   \w characters:
     33MoreSoxx
 
   \W characters:
-    :  : ™⇨⏻↘►𝄞
+    :  : ™⇨⏻↘►𝄞⚙
   
 *** Difference!
 
