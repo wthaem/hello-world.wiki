@@ -113,6 +113,9 @@ Header:
   Chrome link:
     01-cf-xx
 ~~~
+
+[Wiki(Ref.): 01 Cf: x​x][01]
+
 ## 02 Ll: xabcdeghijklmnoprstuvwxyzßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžавгезийклнортуфяёաենրւևx
 
 ~~~
@@ -128,6 +131,9 @@ Header:
   Chrome link:
     02-ll-xabcdeghijklmnoprstuvwxyzßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžавгезийклнортуфяёաենրւևx
 ~~~
+
+[Wiki(Ref.): 02 Ll: xabcdeghijklmnoprstuvwxyzßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžавгезийклнортуфяёաենրւևx][02]
+
 ## 03 Lo: xºx
 
 ~~~
@@ -143,6 +149,9 @@ Header:
   Chrome link:
     03-lo-xºx
 ~~~
+
+[Wiki(Ref.): 03 Lo: xºx][03]
+
 ## 04 Lt: xᾏx
 
 ~~~
@@ -158,6 +167,9 @@ Header:
   Chrome link:
     04-lt-xx
 ~~~
+
+[Wiki(Ref.): 04 Lt: xᾏx][04]
+
 ## 05 Lu: xACDEGILMNOPSTVWÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽАЗИЯԵx
 
 ~~~
@@ -173,6 +185,9 @@ Header:
   Chrome link:
     05-lu-xacdegilmnopstvwÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽАЗИЯԵx
 ~~~
+
+[Wiki(Ref.): 05 Lu: xACDEGILMNOPSTVWÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽАЗИЯԵx][05]
+
 ## 06 Nd: x019𝟓𝟘x
 
 ~~~
@@ -188,6 +203,9 @@ Header:
   Chrome link:
     06-nd-x019𝟓𝟘x
 ~~~
+
+[Wiki(Ref.): 06 Nd: x019𝟓𝟘x][06]
+
 ## 07 Nl: xⅧⅲx
 
 ~~~
@@ -203,6 +221,9 @@ Header:
   Chrome link:
     07-nl-xⅧⅲx
 ~~~
+
+[Wiki(Ref.): 07 Nl: xⅧⅲx][07]
+
 ## 08 No: x²³¾፲₄⑥⑵x
 
 ~~~
@@ -218,6 +239,9 @@ Header:
   Chrome link:
     08-no-x²³¾፲₄⑥⑵x
 ~~~
+
+[Wiki(Ref.): 08 No: x²³¾፲₄⑥⑵x][08]
+
 ## 09 Pc: x_x
 
 ~~~
@@ -233,6 +257,9 @@ Header:
   Chrome link:
     09-pc-x_x
 ~~~
+
+[Wiki(Ref.): 09 Pc: x_x][09]
+
 ## 10 Pd: x-x
 
 ~~~
@@ -248,6 +275,9 @@ Header:
   Chrome link:
     10-pd-x-x
 ~~~
+
+[Wiki(Ref.): 10 Pd: x-x][10]
+
 ## 11 Pe: x)]x
 
 ~~~
@@ -263,6 +293,9 @@ Header:
   Chrome link:
     11-pe-xx
 ~~~
+
+[Wiki(Ref.): 11 Pe: x\)\]x][11]
+
 ## 12 Pf: x»x
 
 ~~~
@@ -278,6 +311,9 @@ Header:
   Chrome link:
     12-pf-x»x
 ~~~
+
+[Wiki(Ref.): 12 Pf: x»x][12]
+
 ## 13 Pi: x«x
 
 ~~~
@@ -293,6 +329,9 @@ Header:
   Chrome link:
     13-pi-x«x
 ~~~
+
+[Wiki(Ref.): 13 Pi: x«x][13]
+
 ## 14 Po: x!"#%&'*,./:;?@\¡¿x
 
 ~~~
@@ -308,6 +347,9 @@ Header:
   Chrome link:
     14-po-x¡¿x
 ~~~
+
+[Wiki(Ref.): 14 Po: x!"#%&'*,./:;?@\¡¿x][14]
+
 ## 15 Ps: x([x
 
 ~~~
@@ -323,6 +365,9 @@ Header:
   Chrome link:
     15-ps-xx
 ~~~
+
+[Wiki(Ref.): 15 Ps: x\(\[x][15]
+
 ## 16 Sc: x£₤€₽￥x
 
 ~~~
@@ -338,6 +383,9 @@ Header:
   Chrome link:
     16-sc-x£₤€₽￥x
 ~~~
+
+[Wiki(Ref.): 16 Sc: x£₤€₽￥x][16]
+
 ## 17 Sk: x`¨x
 
 ~~~
@@ -353,6 +401,9 @@ Header:
   Chrome link:
     17-sk-x¨x
 ~~~
+
+[Wiki(Ref.): 17 Sk: x\`¨x][17]
+
 ## 18 Sm: x+<=>|→⇔∈x
 
 ~~~
@@ -368,6 +419,9 @@ Header:
   Chrome link:
     18-sm-x→⇔∈x
 ~~~
+
+[Wiki(Ref.): 18 Sm: x+<=>|→⇔∈x][18]
+
 ## 19 So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚x
 
 ~~~
@@ -383,6 +437,9 @@ Header:
   Chrome link:
     19-so-x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚x
 ~~~
+
+[Wiki(Ref.): 19 So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚x][19]
+
 ## 20 Zs: x x
 
 ~~~
@@ -398,6 +455,9 @@ Header:
   Chrome link:
     20-zs-x-x
 ~~~
+
+[Wiki(Ref.): 20 Zs: x x][20]
+
 
 
 [01]: #user-content-01-cf-xx "01 Cat.: Cf"
