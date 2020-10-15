@@ -3,7 +3,7 @@
 * [Grip:   01 Cf: x​x](#user-content-01-cf-xx)
 * [Chrome: 01 Cf: x​x](#01-cf-xx)
 
-* [Wiki:       02 Ll: xabcdeghijklmnoprstuvwxyzßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžавгезийклнортуфяёաենրւևx](#02-ll-xabcdeghijklmnoprstuvwxyzßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžавгезийклнортуфяёաենրւևx "02 Cat.: Ll")
+* [Wiki:       02 Ll: xabcdeghijklmnoprstuvwxyzßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžавгезийклнортуфяёաենրւևx](#2-ll-xabcdeghijklmnoprstuvwxyzßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžавгезийклнортуфяёաենրւևx "02 Cat.: Ll")
 * [Wiki(Ref.): 02 Ll: xabcdeghijklmnoprstuvwxyzßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžавгезийклнортуфяёաենրւևx][02]
 * [Grip:   02 Ll: xabcdeghijklmnoprstuvwxyzßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžавгезийклнортуфяёաենրւևx](#user-content-02-ll-xabcdeghijklmnoprstuvwxyzßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžавгезийклнортуфяёաենրւևx)
 * [Chrome: 02 Ll: xabcdeghijklmnoprstuvwxyzßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžавгезийклнортуфяёաենրւևx](#02-ll-xabcdeghijklmnoprstuvwxyzßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžавгезийклнортуфяёաենրւևx)
