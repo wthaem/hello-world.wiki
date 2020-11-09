@@ -18,13 +18,16 @@ Normal image (reference-style)
 
 ![alttext][ImgRef]
 
-Link to image (inline-style, opens in separate window, works in Chrome):
+Link to image (inline-style, opens in separate window, works in Chrome, Wiki, HTML, QtHelp displays binary file):
 
 [click to see the image](images/DocGisItemsWpt/EditDetails.png "Image title/hover text")
 
-Link to image (reference-style, opens in separate window, works in Chrome):
+Link to image (reference-style, opens in separate window, works in Chrome, Wiki, HTML, QtHelp displays binary file):
 
 [click to see the image][ImgRef]
 
 [ImgRef]: images/DocGisItemsWpt/EditDetails.png "Image title/hover text"
 
+JPG file:
+
+[click to see the jpg image](images/CutTools.jpg "Image title/hover text")
