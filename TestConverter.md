@@ -26,4 +26,13 @@ doesn't work in GitHub Wiki
         ```
         also intended and otherwise fenced - everywhere fine
         ```
-
+ 
+            again indented but without fences
+            
+            
+ **Result:** 
+ 
+ * Once strike-through doesn't work in GitHub Wiki, 
+     * it can't be used in QMS Wiki Markdown,
+     * Strike Markdown extension is obsolete and can be removed from code,
+     * if possible, handling of intended fenced code blocks should be improved with a new Markdown extension.
