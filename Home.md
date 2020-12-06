@@ -14,3 +14,7 @@ edited locally
 edited locally
 
 10.05.20 edited locally
+
+this tool visit its [documentation page][QMTHelp].
+
+[QMTHelp]: https://github.com/Maproom/qmapshack/wiki/QMTDocMain  "QMapTool documentation"

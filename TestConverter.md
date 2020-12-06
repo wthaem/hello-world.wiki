@@ -12,7 +12,7 @@ backtick-fenced code at start of line ===> code
 ```
 
   ~~~
-  tilde-fenced intended code (2 spaces) ===> Chrome: code, HTML: normal text
+  tilde-fenced intended code (2 spaces) ===> Chrome, GitHub: code, HTML: normal text
   ~~~
 
 
@@ -31,7 +31,7 @@ backtick-fenced code at start of line ===> code
 ~~
 strike through, 
 but only with Strike extension
-doesn't work in GitHub Wiki
+works in Chrome, HTML, doesn't work in GitHub Wiki
 ~~
 
 ~~strike through - ok in GitHub, behavior like emphasize: no space after delimiter!~~
@@ -48,8 +48,7 @@ doesn't work in GitHub Wiki
         ```
      
         ~~~
-        indented tilde-fenced code ===> Chrome: ok, HTML: strike-through even with low priority for extension, 
-        GitHub Wiki: ok
+        indented tilde-fenced code ===> Chrome, GitHub: ok, HTML: text only, 
         without Strike extension: indented normal text
         ~~~
         
