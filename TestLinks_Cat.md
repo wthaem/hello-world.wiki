@@ -19,13 +19,11 @@
 * [17 Sk: x`¨^`¨¯´¸˂˃˄˅˒˓˔˕˖˗˘˙x][17]
 * [18 Sm: x+<=>|~→⇔∈+<=>|~¬±×÷϶x][18]
 * [19 So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚¦©®°҂֍x][19]
-* [20 Xa: x Markdown _Italic_ in header x][20]
-* [21 Xb: x Markdown `inline code` in header x][21]
-* [22 Xc: x Image !\[Image\](images/DocGisItemsWpt/EditDetails.png "header image") in header x][22]
-* [23 Xd: x URL in header http://www.gdal.org/ x][23]
-* [24 Xe: x Link in header: \[GDAL\](http://www.gdal.org/ "GDAL link") x][24]
-* [25 Xf: x Markdown __Bold__ in header x][25]
-* [26 Zs: x x][26]
+* [20 Xa: x Markdown highlighting: _Italic_ and **bold** and `code` in header x][20]
+* [21 Xb: x Markwn image link in header: !\[Image text\](images/DocGisItemsWpt/EditDetails.png "header image")  x][21]
+* [22 Xc: x URL in header: http://www.gdal.org/ x][22]
+* [23 Xd: x Markdown link in header: \[Link text\](http://www.gdal.org/ "GDAL link") x][23]
+* [24 Zs: x x][24]
 
 
 ## 01 Cf: x​x
@@ -104,33 +102,25 @@
 
 * Header: 19 So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚¦©®°҂֍x
 
-## 20 Xa: x Markdown _Italic_ in header x
+## 20 Xa: x Markdown highlighting: _Italic_ and **bold** and `code` in header x
 
-* Header: 20 Xa: x Markdown _Italic_ in header x
+* Header: 20 Xa: x Markdown highlighting: _Italic_ and **bold** and `code` in header x
 
-## 21 Xb: x Markdown `inline code` in header x
+## 21 Xb: x Markwn image link in header: ![Image text](images/DocGisItemsWpt/EditDetails.png "header image")  x
 
-* Header: 21 Xb: x Markdown `inline code` in header x
+* Header: 21 Xb: x Markwn image link in header: ![Image text](images/DocGisItemsWpt/EditDetails.png "header image")  x
 
-## 22 Xc: x Image ![Image](images/DocGisItemsWpt/EditDetails.png "header image") in header x
+## 22 Xc: x URL in header: http://www.gdal.org/ x
 
-* Header: 22 Xc: x Image ![Image](images/DocGisItemsWpt/EditDetails.png "header image") in header x
+* Header: 22 Xc: x URL in header: http://www.gdal.org/ x
 
-## 23 Xd: x URL in header http://www.gdal.org/ x
+## 23 Xd: x Markdown link in header: [Link text](http://www.gdal.org/ "GDAL link") x
 
-* Header: 23 Xd: x URL in header http://www.gdal.org/ x
+* Header: 23 Xd: x Markdown link in header: [Link text](http://www.gdal.org/ "GDAL link") x
 
-## 24 Xe: x Link in header: [GDAL](http://www.gdal.org/ "GDAL link") x
+## 24 Zs: x x
 
-* Header: 24 Xe: x Link in header: [GDAL](http://www.gdal.org/ "GDAL link") x
-
-## 25 Xf: x Markdown __Bold__ in header x
-
-* Header: 25 Xf: x Markdown __Bold__ in header x
-
-## 26 Zs: x x
-
-* Header: 26 Zs: x x
+* Header: 24 Zs: x x
 
 
 
@@ -153,13 +143,11 @@
 [17]: #user-content-17-sk-xx
 [18]: #user-content-18-sm-xx
 [19]: #user-content-19-so-xx
-[20]: #user-content-20-xa-x-markdown-_italic_-in-header-x
-[21]: #user-content-21-xb-x-markdown-inline-code-in-header-x
-[22]: #user-content-22-xc-x-image-imageimagesdocgisitemswpteditdetailspng-header-image-in-header-x
-[23]: #user-content-23-xd-x-url-in-header-httpwwwgdalorg-x
-[24]: #user-content-24-xe-x-link-in-header-gdalhttpwwwgdalorg-gdal-link-x
-[25]: #user-content-25-xf-x-markdown-__bold__-in-header-x
-[26]: #user-content-26-zs-x-x
+[20]: #user-content-20-xa-x-markdown-highlighting-italic-and-bold-and-code-in-header-x
+[21]: #user-content-21-xb-x-markwn-image-link-in-header---x
+[22]: #user-content-22-xc-x-url-in-header-httpwwwgdalorg-x
+[23]: #user-content-23-xd-x-markdown-link-in-header-link-text-x
+[24]: #user-content-24-zs-x-x
 **filler text**
 
 **filler text**
