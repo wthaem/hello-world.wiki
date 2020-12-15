@@ -21,7 +21,7 @@
 * [19 So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚¦©®°҂֍x][19]
 * [20 Xa: x Markdown _Italic_ in header x][20]
 * [21 Xb: x Markdown `inline code` in header x][21]
-* [22 Xc: x !\[Image\](images/DocGisItemsWpt/EditDetails.png "header image") in header x][22]
+* [22 Xc: x Image !\[Image\](images/DocGisItemsWpt/EditDetails.png "header image") in header x][22]
 * [23 Xd: x URL in header http://www.gdal.org/ x][23]
 * [24 Xe: x Link in header: \[GDAL\](http://www.gdal.org/ "GDAL link") x][24]
 * [25 Zs: x x][25]
@@ -111,9 +111,9 @@
 
 * Header: 21 Xb: x Markdown `inline code` in header x
 
-## 22 Xc: x ![Image](images/DocGisItemsWpt/EditDetails.png "header image") in header x
+## 22 Xc: x Image ![Image](images/DocGisItemsWpt/EditDetails.png "header image") in header x
 
-* Header: 22 Xc: x ![Image](images/DocGisItemsWpt/EditDetails.png "header image") in header x
+* Header: 22 Xc: x Image ![Image](images/DocGisItemsWpt/EditDetails.png "header image") in header x
 
 ## 23 Xd: x URL in header http://www.gdal.org/ x
 
@@ -150,7 +150,7 @@
 [19]: #user-content-19-so-xx
 [20]: #user-content-20-xa-x-markdown-_italic_-in-header-x
 [21]: #user-content-21-xb-x-markdown-inline-code-in-header-x
-[22]: #user-content-22-xc-x-imageimagesdocgisitemswpteditdetailspng-header-image-in-header-x
+[22]: #user-content-22-xc-x-image-imageimagesdocgisitemswpteditdetailspng-header-image-in-header-x
 [23]: #user-content-23-xd-x-url-in-header-httpwwwgdalorg-x
 [24]: #user-content-24-xe-x-link-in-header-gdalhttpwwwgdalorg-gdal-link-x
 [25]: #user-content-25-zs-x-x
