@@ -20,7 +20,7 @@
 * [18 Sm: x+<=>|~→⇔∈+<=>|~¬±×÷϶x][18]
 * [19 So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚¦©®°҂֍x][19]
 * [20 Xa: x Markdown highlighting: _Italic_ and **bold** and `code` in header x][20]
-* [21 Xb: x Markwn image link in header: !\[Image text\](images/DocGisItemsWpt/EditDetails.png "header image")  x][21]
+* [21 Xb: x Markdown image link in header: !\[Image text\](images/DocGisItemsWpt/EditDetails.png "header image")  x][21]
 * [22 Xc: x URL in header: http://www.gdal.org/ x][22]
 * [23 Xd: x Markdown link in header: \[Link text\](http://www.gdal.org/ "GDAL link") x][23]
 * [24 Zs: x x][24]
@@ -106,9 +106,9 @@
 
 * Header: 20 Xa: x Markdown highlighting: _Italic_ and **bold** and `code` in header x
 
-## 21 Xb: x Markwn image link in header: ![Image text](images/DocGisItemsWpt/EditDetails.png "header image")  x
+## 21 Xb: x Markdown image link in header: ![Image text](images/DocGisItemsWpt/EditDetails.png "header image")  x
 
-* Header: 21 Xb: x Markwn image link in header: ![Image text](images/DocGisItemsWpt/EditDetails.png "header image")  x
+* Header: 21 Xb: x Markdown image link in header: ![Image text](images/DocGisItemsWpt/EditDetails.png "header image")  x
 
 ## 22 Xc: x URL in header: http://www.gdal.org/ x
 
@@ -144,7 +144,7 @@
 [18]: #user-content-18-sm-xx
 [19]: #user-content-19-so-xx
 [20]: #user-content-20-xa-x-markdown-highlighting-italic-and-bold-and-code-in-header-x
-[21]: #user-content-21-xb-x-markwn-image-link-in-header---x
+[21]: #user-content-21-xb-x-markdown-image-link-in-header---x
 [22]: #user-content-22-xc-x-url-in-header-httpwwwgdalorg-x
 [23]: #user-content-23-xd-x-markdown-link-in-header-link-text-x
 [24]: #user-content-24-zs-x-x
