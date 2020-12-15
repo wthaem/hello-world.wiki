@@ -19,7 +19,12 @@
 * [17 Sk: x`¨^`¨¯´¸˂˃˄˅˒˓˔˕˖˗˘˙x][17]
 * [18 Sm: x+<=>|~→⇔∈+<=>|~¬±×÷϶x][18]
 * [19 So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚¦©®°҂֍x][19]
-* [20 Zs: x x][20]
+* [20 Xa: xMarkdown _Italic_ in headerx][20]
+* [21 Xb: xMarkdown `inline code` in headerx][21]
+* [22 Xc: x!\[Image\](images/DocGisItemsWpt/EditDetails.png "header image") in headerx][22]
+* [23 Xd: xURL in header http://www.gdal.org/x][23]
+* [24 Xe: xLink in header: \[GDAL\](http://www.gdal.org/ "GDAL link")x][24]
+* [25 Zs: x x][25]
 
 
 ## 01 Cf: x​x
@@ -98,9 +103,29 @@
 
 * Header: 19 So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚¦©®°҂֍x
 
-## 20 Zs: x x
+## 20 Xa: xMarkdown _Italic_ in headerx
 
-* Header: 20 Zs: x x
+* Header: 20 Xa: xMarkdown _Italic_ in headerx
+
+## 21 Xb: xMarkdown `inline code` in headerx
+
+* Header: 21 Xb: xMarkdown `inline code` in headerx
+
+## 22 Xc: x![Image](images/DocGisItemsWpt/EditDetails.png "header image") in headerx
+
+* Header: 22 Xc: x![Image](images/DocGisItemsWpt/EditDetails.png "header image") in headerx
+
+## 23 Xd: xURL in header http://www.gdal.org/x
+
+* Header: 23 Xd: xURL in header http://www.gdal.org/x
+
+## 24 Xe: xLink in header: [GDAL](http://www.gdal.org/ "GDAL link")x
+
+* Header: 24 Xe: xLink in header: [GDAL](http://www.gdal.org/ "GDAL link")x
+
+## 25 Zs: x x
+
+* Header: 25 Zs: x x
 
 
 
@@ -123,7 +148,12 @@
 [17]: #user-content-17-sk-xx
 [18]: #user-content-18-sm-xx
 [19]: #user-content-19-so-xx
-[20]: #user-content-20-zs-x-x
+[20]: #user-content-20-xa-xmarkdown-_italic_-in-headerx
+[21]: #user-content-21-xb-xmarkdown-inline-code-in-headerx
+[22]: #user-content-22-xc-ximageimagesdocgisitemswpteditdetailspng-header-image-in-headerx
+[23]: #user-content-23-xd-xurl-in-header-httpwwwgdalorgx
+[24]: #user-content-24-xe-xlink-in-header-gdalhttpwwwgdalorg-gdal-linkx
+[25]: #user-content-25-zs-x-x
 **filler text**
 
 **filler text**
