@@ -143,10 +143,10 @@
 [17]: #user-content-17-sk-xx
 [18]: #user-content-18-sm-xx
 [19]: #user-content-19-so-xx
-[20]: #user-content-20-xa-x-markdown-highlighting-italic-and-bold-and-code-in-header-x
-[21]: #user-content-21-xb-x-markdown-image-link-in-header---x
+[20]: #user-content-20-xa-x-markdown-highlighting-_italic_-and-bold-and-code-in-header-x
+[21]: #user-content-21-xb-x-markdown-image-link-in-header-image-textimagesdocgisitemswpteditdetailspng-header-image--x
 [22]: #user-content-22-xc-x-url-in-header-httpwwwgdalorg-x
-[23]: #user-content-23-xd-x-markdown-link-in-header-link-text-x
+[23]: #user-content-23-xd-x-markdown-link-in-header-link-texthttpwwwgdalorg-gdal-link-x
 [24]: #user-content-24-zs-x-x
 **filler text**
 
