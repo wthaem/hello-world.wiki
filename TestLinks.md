@@ -130,6 +130,8 @@ xxx
 xxx
 
 
+## 00: x🏳️‍🌈🇪🇹🇩🇪🇰🇬🧲🕿🤦🏼‍♂️x
+
 ## 01: ASCII--header  with-several__spaces_and ASCII characters to delete: #&%  _-# end
 
 ~~~
