@@ -112,6 +112,8 @@
 
 [test](#user-content-00-x️️x)
 
+[test1](#user-content-00-xx)
+
 # Test of strangely formatted headers
 
 
