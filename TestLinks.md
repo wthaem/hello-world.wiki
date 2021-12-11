@@ -108,6 +108,10 @@
 * [Wiki:   33: More So: x™⇨⏻↘►𝄞x⚙](#user-content-33-more-so-xx)
 * [Grip:   33: More So: x™⇨⏻↘►𝄞x⚙](#user-content-33-more-so-xx)
 * [Chrome: 33: More So: x™⇨⏻↘►𝄞x⚙](#33-more-so-x™⇨⏻↘►𝄞x⚙)
+
+
+[test](#user-content-00-x️️x)
+
 # Test of strangely formatted headers
 
 
@@ -131,6 +135,11 @@ xxx
 
 
 ## 00: x🏳️‍🌈🇪🇹🇩🇪🇰🇬🧲🕿🤦🏼‍♂️x
+
+https://github.com/wthaem/hello-world/wiki/TestLinks#00-x%EF%B8%8F%EF%B8%8Fx
+
+id="user-content-00-x️️x"
+
 
 ## 01: ASCII--header  with-several__spaces_and ASCII characters to delete: #&%  _-# end
 
