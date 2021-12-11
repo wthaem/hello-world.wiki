@@ -1,153 +1,159 @@
 # Slugify test data
 
-* [01 Cf: x​x][01]
+* [01 Cf: x​‍x][01]
 * [02 Ll: xxabcdefghijklmnoprstuvwxyzßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžавгезийклнортуфяёաենրւևxx][02]
-* [03 Lo: xºªºƻǀǁǂǃʔאבגדהוזחטיךx][03]
+* [03 Lo: xºשׂאַשׂאשªºƻǀǁǂǃʔאבגדהוx][03]
 * [04 Lt: xᾏǅǈǋǲᾈᾉᾊᾋᾌᾍᾎᾏᾘᾙᾚᾛᾜᾝᾞx][04]
-* [05 Lu: xACDEGHILMNOPRSTVWZÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽАЗИЯԵx][05]
-* [06 Nd: x0123456789𝟓𝟘01234567x][06]
-* [07 Nl: xⅧⅲⅷᛮᛯᛰⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩⅪⅫⅬⅭx][07]
-* [08 No: x²³¾፲₄⑥⑵²³¹¼½¾৴৵৶৷৸৹୲x][08]
-* [09 Pc: x__‿⁀⁔︳︴﹍﹎﹏＿x][09]
-* [10 Pd: x--֊־᐀᠆‐‑‒–—―⸗⸚⸺⸻⹀〜〰゠x][10]
-* [11 Pe: x)\])\]}༻༽᚜⁆⁾₎⌉⌋〉❩❫❭❯❱❳x][11]
-* [12 Pf: x»»’”›⸃⸅⸊⸍⸝⸡x][12]
-* [13 Pi: x««‘‛“‟‹⸂⸄⸉⸌⸜⸠x][13]
-* [14 Po: x!"#%&'*,./:;?@\¡¿!"#x][14]
-* [15 Ps: x(\[(\[{༺༼᚛‚„⁅⁽₍⌈⌊〈❨❪❬❮x][15]
-* [16 Sc: x£₤€₽￥$¢£¤¥֏؋߾߿৲৳৻૱௹฿x][16]
-* [17 Sk: x`¨^`¨¯´¸˂˃˄˅˒˓˔˕˖˗˘˙x][17]
-* [18 Sm: x+<=>|~→⇔∈+<=>|~¬±×÷϶x][18]
-* [19 So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚¦©®°҂֍x][19]
-* [20 Xa: x Markdown highlighting: _Italic_ and **bold** and `code` in header x][20]
-* [21 Xb: x Markdown image link in header: !\[Image text\](images/DocGisItemsWpt/EditDetails.png "header image")  x][21]
-* [22 Xc: x URL in header: http://www.gdal.org/ x][22]
-* [23 Xd: x Markdown link in header: \[Link text\](http://www.gdal.org/ "GDAL link") x][23]
-* [24 Zs: x x][24]
+* [05 Lu: xACDEGHILMNOPRSTVWZÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽАЗИЯԵÅÅKKΩΩx][05]
+* [06 Mn: xַׂ️̀́̂̃̄̅̆̇̈̉̊̋̌̍̎̏̐x][06]
+* [07 Nd: x0123456789𝟓𝟘01234567x][07]
+* [08 Nl: xⅧⅲⅷᛮᛯᛰⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩⅪⅫⅬⅭx][08]
+* [09 No: x²³¾፲₄⑥⑵²³¹¼½¾৴৵৶৷৸৹୲x][09]
+* [10 Pc: x__‿⁀⁔︳︴﹍﹎﹏＿x][10]
+* [11 Pd: x--֊־᐀᠆‐‑‒–—―⸗⸚⸺⸻⹀〜〰゠x][11]
+* [12 Pe: x)\])\]}༻༽᚜⁆⁾₎⌉⌋〉❩❫❭❯❱❳x][12]
+* [13 Pf: x»»’”›⸃⸅⸊⸍⸝⸡x][13]
+* [14 Pi: x««‘‛“‟‹⸂⸄⸉⸌⸜⸠x][14]
+* [15 Po: x!"#%&'*,./:;?@\¡¿***x][15]
+* [16 Ps: x(\[(\[{༺༼᚛‚„⁅⁽₍⌈⌊〈❨❪❬❮x][16]
+* [17 Sc: x£₤€₽￥$¢£¤¥֏؋߾߿৲৳৻૱௹฿x][17]
+* [18 Sk: x`¨🏼^`¨¯´¸˂˃˄˅˒˓˔˕˖˗˘x][18]
+* [19 Sm: x+<=>|~→⇔∈+<=>|~¬±×÷϶x][19]
+* [20 So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚🌈🇪🇹🇩🇪🇰🇬🧲🕿🤦♂x][20]
+* [21 Xa: x Markdown highlighting: _Italic_ and **bold** and `code` in header x][21]
+* [22 Xb: x Markdown image link in header: !\[Image text\](images/DocGisItemsWpt/EditDetails.png "header image")  x][22]
+* [23 Xc: x URL in header: http://www.gdal.org/ x][23]
+* [24 Xd: x Markdown link in header: \[Link text\](http://www.gdal.org/ "GDAL link") x][24]
+* [25 Zs: x x][25]
 
 
-## 01 Cf: x​x
+## 01 Cf: x​‍x
 
-* Header: 01 Cf: x​x
+* Header: 01 Cf: x​‍x
 
 ## 02 Ll: xxabcdefghijklmnoprstuvwxyzßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžавгезийклнортуфяёաենրւևxx
 
 * Header: 02 Ll: xxabcdefghijklmnoprstuvwxyzßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžавгезийклнортуфяёաենրւևxx
 
-## 03 Lo: xºªºƻǀǁǂǃʔאבגדהוזחטיךx
+## 03 Lo: xºשׂאַשׂאשªºƻǀǁǂǃʔאבגדהוx
 
-* Header: 03 Lo: xºªºƻǀǁǂǃʔאבגדהוזחטיךx
+* Header: 03 Lo: xºשׂאַשׂאשªºƻǀǁǂǃʔאבגדהוx
 
 ## 04 Lt: xᾏǅǈǋǲᾈᾉᾊᾋᾌᾍᾎᾏᾘᾙᾚᾛᾜᾝᾞx
 
 * Header: 04 Lt: xᾏǅǈǋǲᾈᾉᾊᾋᾌᾍᾎᾏᾘᾙᾚᾛᾜᾝᾞx
 
-## 05 Lu: xACDEGHILMNOPRSTVWZÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽАЗИЯԵx
+## 05 Lu: xACDEGHILMNOPRSTVWZÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽАЗИЯԵÅÅKKΩΩx
 
-* Header: 05 Lu: xACDEGHILMNOPRSTVWZÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽАЗИЯԵx
+* Header: 05 Lu: xACDEGHILMNOPRSTVWZÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽАЗИЯԵÅÅKKΩΩx
 
-## 06 Nd: x0123456789𝟓𝟘01234567x
+## 06 Mn: xַׂ️̀́̂̃̄̅̆̇̈̉̊̋̌̍̎̏̐x
 
-* Header: 06 Nd: x0123456789𝟓𝟘01234567x
+* Header: 06 Mn: xַׂ️̀́̂̃̄̅̆̇̈̉̊̋̌̍̎̏̐x
 
-## 07 Nl: xⅧⅲⅷᛮᛯᛰⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩⅪⅫⅬⅭx
+## 07 Nd: x0123456789𝟓𝟘01234567x
 
-* Header: 07 Nl: xⅧⅲⅷᛮᛯᛰⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩⅪⅫⅬⅭx
+* Header: 07 Nd: x0123456789𝟓𝟘01234567x
 
-## 08 No: x²³¾፲₄⑥⑵²³¹¼½¾৴৵৶৷৸৹୲x
+## 08 Nl: xⅧⅲⅷᛮᛯᛰⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩⅪⅫⅬⅭx
 
-* Header: 08 No: x²³¾፲₄⑥⑵²³¹¼½¾৴৵৶৷৸৹୲x
+* Header: 08 Nl: xⅧⅲⅷᛮᛯᛰⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩⅪⅫⅬⅭx
 
-## 09 Pc: x__‿⁀⁔︳︴﹍﹎﹏＿x
+## 09 No: x²³¾፲₄⑥⑵²³¹¼½¾৴৵৶৷৸৹୲x
 
-* Header: 09 Pc: x__‿⁀⁔︳︴﹍﹎﹏＿x
+* Header: 09 No: x²³¾፲₄⑥⑵²³¹¼½¾৴৵৶৷৸৹୲x
 
-## 10 Pd: x--֊־᐀᠆‐‑‒–—―⸗⸚⸺⸻⹀〜〰゠x
+## 10 Pc: x__‿⁀⁔︳︴﹍﹎﹏＿x
 
-* Header: 10 Pd: x--֊־᐀᠆‐‑‒–—―⸗⸚⸺⸻⹀〜〰゠x
+* Header: 10 Pc: x__‿⁀⁔︳︴﹍﹎﹏＿x
 
-## 11 Pe: x)])]}༻༽᚜⁆⁾₎⌉⌋〉❩❫❭❯❱❳x
+## 11 Pd: x--֊־᐀᠆‐‑‒–—―⸗⸚⸺⸻⹀〜〰゠x
 
-* Header: 11 Pe: x)])]}༻༽᚜⁆⁾₎⌉⌋〉❩❫❭❯❱❳x
+* Header: 11 Pd: x--֊־᐀᠆‐‑‒–—―⸗⸚⸺⸻⹀〜〰゠x
 
-## 12 Pf: x»»’”›⸃⸅⸊⸍⸝⸡x
+## 12 Pe: x)])]}༻༽᚜⁆⁾₎⌉⌋〉❩❫❭❯❱❳x
 
-* Header: 12 Pf: x»»’”›⸃⸅⸊⸍⸝⸡x
+* Header: 12 Pe: x)])]}༻༽᚜⁆⁾₎⌉⌋〉❩❫❭❯❱❳x
 
-## 13 Pi: x««‘‛“‟‹⸂⸄⸉⸌⸜⸠x
+## 13 Pf: x»»’”›⸃⸅⸊⸍⸝⸡x
 
-* Header: 13 Pi: x««‘‛“‟‹⸂⸄⸉⸌⸜⸠x
+* Header: 13 Pf: x»»’”›⸃⸅⸊⸍⸝⸡x
 
-## 14 Po: x!"#%&'*,./:;?@\¡¿!"#x
+## 14 Pi: x««‘‛“‟‹⸂⸄⸉⸌⸜⸠x
 
-* Header: 14 Po: x!"#%&'*,./:;?@\¡¿!"#x
+* Header: 14 Pi: x««‘‛“‟‹⸂⸄⸉⸌⸜⸠x
 
-## 15 Ps: x([([{༺༼᚛‚„⁅⁽₍⌈⌊〈❨❪❬❮x
+## 15 Po: x!"#%&'*,./:;?@\¡¿***x
 
-* Header: 15 Ps: x([([{༺༼᚛‚„⁅⁽₍⌈⌊〈❨❪❬❮x
+* Header: 15 Po: x!"#%&'*,./:;?@\¡¿***x
 
-## 16 Sc: x£₤€₽￥$¢£¤¥֏؋߾߿৲৳৻૱௹฿x
+## 16 Ps: x([([{༺༼᚛‚„⁅⁽₍⌈⌊〈❨❪❬❮x
 
-* Header: 16 Sc: x£₤€₽￥$¢£¤¥֏؋߾߿৲৳৻૱௹฿x
+* Header: 16 Ps: x([([{༺༼᚛‚„⁅⁽₍⌈⌊〈❨❪❬❮x
 
-## 17 Sk: x`¨^`¨¯´¸˂˃˄˅˒˓˔˕˖˗˘˙x
+## 17 Sc: x£₤€₽￥$¢£¤¥֏؋߾߿৲৳৻૱௹฿x
 
-* Header: 17 Sk: x`¨^`¨¯´¸˂˃˄˅˒˓˔˕˖˗˘˙x
+* Header: 17 Sc: x£₤€₽￥$¢£¤¥֏؋߾߿৲৳৻૱௹฿x
 
-## 18 Sm: x+<=>|~→⇔∈+<=>|~¬±×÷϶x
+## 18 Sk: x`¨🏼^`¨¯´¸˂˃˄˅˒˓˔˕˖˗˘x
 
-* Header: 18 Sm: x+<=>|~→⇔∈+<=>|~¬±×÷϶x
+* Header: 18 Sk: x`¨🏼^`¨¯´¸˂˃˄˅˒˓˔˕˖˗˘x
 
-## 19 So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚¦©®°҂֍x
+## 19 Sm: x+<=>|~→⇔∈+<=>|~¬±×÷϶x
 
-* Header: 19 So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚¦©®°҂֍x
+* Header: 19 Sm: x+<=>|~→⇔∈+<=>|~¬±×÷϶x
 
-## 20 Xa: x Markdown highlighting: _Italic_ and **bold** and `code` in header x
+## 20 So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚🌈🇪🇹🇩🇪🇰🇬🧲🕿🤦♂x
 
-* Header: 20 Xa: x Markdown highlighting: _Italic_ and **bold** and `code` in header x
+* Header: 20 So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚🌈🇪🇹🇩🇪🇰🇬🧲🕿🤦♂x
 
-## 21 Xb: x Markdown image link in header: ![Image text](images/DocGisItemsWpt/EditDetails.png "header image")  x
+## 21 Xa: x Markdown highlighting: _Italic_ and **bold** and `code` in header x
 
-* Header: 21 Xb: x Markdown image link in header: ![Image text](images/DocGisItemsWpt/EditDetails.png "header image")  x
+* Header: 21 Xa: x Markdown highlighting: _Italic_ and **bold** and `code` in header x
 
-## 22 Xc: x URL in header: http://www.gdal.org/ x
+## 22 Xb: x Markdown image link in header: ![Image text](images/DocGisItemsWpt/EditDetails.png "header image")  x
 
-* Header: 22 Xc: x URL in header: http://www.gdal.org/ x
+* Header: 22 Xb: x Markdown image link in header: ![Image text](images/DocGisItemsWpt/EditDetails.png "header image")  x
 
-## 23 Xd: x Markdown link in header: [Link text](http://www.gdal.org/ "GDAL link") x
+## 23 Xc: x URL in header: http://www.gdal.org/ x
 
-* Header: 23 Xd: x Markdown link in header: [Link text](http://www.gdal.org/ "GDAL link") x
+* Header: 23 Xc: x URL in header: http://www.gdal.org/ x
 
-## 24 Zs: x x
+## 24 Xd: x Markdown link in header: [Link text](http://www.gdal.org/ "GDAL link") x
 
-* Header: 24 Zs: x x
+* Header: 24 Xd: x Markdown link in header: [Link text](http://www.gdal.org/ "GDAL link") x
+
+## 25 Zs: x x
+
+* Header: 25 Zs: x x
 
 
 
 [01]: #user-content-01-cf-xx
 [02]: #user-content-02-ll-xxabcdefghijklmnoprstuvwxyzßàáâäçèéêëìíîïñòóôöùúûüýąćčďęěłńňœŕřśšťůźżžавгезийклнортуфяёաենրւևxx
-[03]: #user-content-03-lo-xºªºƻǀǁǂǃʔאבגדהוזחטיךx
+[03]: #user-content-03-lo-xºשׂאַשׂאשªºƻǀǁǂǃʔאבגדהוx
 [04]: #user-content-04-lt-xᾏǅǈǋǲᾈᾉᾊᾋᾌᾍᾎᾏᾘᾙᾚᾛᾜᾝᾞx
-[05]: #user-content-05-lu-xacdeghilmnoprstvwzÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽАЗИЯԵx
-[06]: #user-content-06-nd-x0123456789𝟓𝟘01234567x
-[07]: #user-content-07-nl-xⅧⅲⅷᛮᛯᛰⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩⅪⅫⅬⅭx
-[08]: #user-content-08-no-xx
-[09]: #user-content-09-pc-x__‿⁀⁔︳︴﹍﹎﹏＿x
-[10]: #user-content-10-pd-x--x
-[11]: #user-content-11-pe-xx
-[12]: #user-content-12-pf-xx
-[13]: #user-content-13-pi-xx
-[14]: #user-content-14-po-xx
-[15]: #user-content-15-ps-xx
-[16]: #user-content-16-sc-xx
-[17]: #user-content-17-sk-xx
-[18]: #user-content-18-sm-xx
-[19]: #user-content-19-so-xx
-[20]: #user-content-20-xa-x-markdown-highlighting-italic-and-bold-and-code-in-header-x
-[21]: #user-content-21-xb-x-markdown-image-link-in-header---x
-[22]: #user-content-22-xc-x-url-in-header-httpwwwgdalorg-x
-[23]: #user-content-23-xd-x-markdown-link-in-header-link-text-x
-[24]: #user-content-24-zs-x-x
+[05]: #user-content-05-lu-xacdeghilmnoprstvwzÀÁÄÇÈÉÊÍÑÓÖÚÜÝĄĆČĎĘĚŁŃŇŘŚŠŤŮŹŻŽАЗИЯԵÅÅKkΩΩx
+[06]: #user-content-06-mn-xַׂ️̀́̂̃̄̅̆̇̈̉̊̋̌̍̎̏̐x
+[07]: #user-content-07-nd-x0123456789𝟓𝟘01234567x
+[08]: #user-content-08-nl-xⅧⅲⅷᛮᛯᛰⅠⅡⅢⅣⅤⅥⅦⅧⅨⅩⅪⅫⅬⅭx
+[09]: #user-content-09-no-xx
+[10]: #user-content-10-pc-x__‿⁀⁔︳︴﹍﹎﹏＿x
+[11]: #user-content-11-pd-x--x
+[12]: #user-content-12-pe-xx
+[13]: #user-content-13-pf-xx
+[14]: #user-content-14-pi-xx
+[15]: #user-content-15-po-xx
+[16]: #user-content-16-ps-xx
+[17]: #user-content-17-sc-xx
+[18]: #user-content-18-sk-xx
+[19]: #user-content-19-sm-xx
+[20]: #user-content-20-so-xx
+[21]: #user-content-21-xa-x-markdown-highlighting-italic-and-bold-and-code-in-header-x
+[22]: #user-content-22-xb-x-markdown-image-link-in-header---x
+[23]: #user-content-23-xc-x-url-in-header-httpwwwgdalorg-x
+[24]: #user-content-24-xd-x-markdown-link-in-header-link-text-x
+[25]: #user-content-25-zs-x-x
 **filler text**
 
 **filler text**
