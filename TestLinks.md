@@ -114,6 +114,8 @@
 
 [test1](#user-content-00-xx)
 
+## Test: aÄ🏳️‍🌈🇩🇪🇰🇬🧲🕿🤦🏼‍♂️ÅÅKKΩ✊🏾Ⅷ
+
 # Test of strangely formatted headers
 
 
