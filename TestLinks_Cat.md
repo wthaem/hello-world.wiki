@@ -24,7 +24,7 @@
 * [22 Xb: x Markdown image link in header: !\[Image text\](images/DocGisItemsWpt/EditDetails.png "header image")  x][22]
 * [23 Xc: x URL in header: http://www.gdal.org/ x][23]
 * [24 Xd: x Markdown link in header: \[Link text\](http://www.gdal.org/ "GDAL link") x][24]
-* [25 Xe: xWrong link text follows:x !"#%&'() *+,-./0123 456789:;<= >?@ACDEGHI LMNOPRSTVW Z\_`abcd efghijklmn oprstuvwxy z|~¡£¨©«²³ º»¾¿ÀÁÄÇÈÉ ÊÍÑÓÖÚÜÝßà áâäçèéêëìí îïñòóôöùúû üýĄąĆćČčĎď ĘęĚěŁłŃńŇň œŕŘřŚśŠšŤť ŮůŹźŻżŽžАЗ ИЯавгезийк лнортуфяёԵ աենրւև፲ᾏ​₄ ₤€₽™Ⅷⅲⅷ→↘⇔ ⇨∈⏻⑥⑵►⚙✔✘￥ 𝄞𝟓𝟘👍😁😩🚚xÅÅ KKΩΩ*שׂאַשׂ*אַ שׂ*ሙሌ𝔊𝔬𝔱𝔥𝔦𝔠 🌈🇪🇹🇩🇪🇰🇬🧲🕿🤦🏼‍♂️x][25]
+* [25 Xe: xIn some MD viewers follows wrong link text:x !"#%&'() *+,-./0123 456789:;<= >?@ACDEGHI LMNOPRSTVW Z\_`abcd efghijklmn oprstuvwxy z|~¡£¨©«²³ º»¾¿ÀÁÄÇÈÉ ÊÍÑÓÖÚÜÝßà áâäçèéêëìí îïñòóôöùúû üýĄąĆćČčĎď ĘęĚěŁłŃńŇň œŕŘřŚśŠšŤť ŮůŹźŻżŽžАЗ ИЯавгезийк лнортуфяёԵ աենրւև፲ᾏ​₄ ₤€₽™Ⅷⅲⅷ→↘⇔ ⇨∈⏻⑥⑵►⚙✔✘￥ 𝄞𝟓𝟘👍😁😩🚚xÅÅ KKΩΩ*שׂאַשׂ*אַ שׂ*ሙሌ𝔊𝔬𝔱𝔥𝔦𝔠 🌈🇪🇹🇩🇪🇰🇬🧲🕿🤦🏼‍♂️x][25]
 * [26 Zs: x x][26]
 
 
@@ -124,9 +124,9 @@
 
 * Header: 24 Xd: x Markdown link in header: [Link text](http://www.gdal.org/ "GDAL link") x
 
-## 25 Xe: xWrong link text follows:x !"#%&'() *+,-./0123 456789:;<= >?@ACDEGHI LMNOPRSTVW Z\_`abcd efghijklmn oprstuvwxy z|~¡£¨©«²³ º»¾¿ÀÁÄÇÈÉ ÊÍÑÓÖÚÜÝßà áâäçèéêëìí îïñòóôöùúû üýĄąĆćČčĎď ĘęĚěŁłŃńŇň œŕŘřŚśŠšŤť ŮůŹźŻżŽžАЗ ИЯавгезийк лнортуфяёԵ աենրւև፲ᾏ​₄ ₤€₽™Ⅷⅲⅷ→↘⇔ ⇨∈⏻⑥⑵►⚙✔✘￥ 𝄞𝟓𝟘👍😁😩🚚xÅÅ KKΩΩ*שׂאַשׂ*אַ שׂ*ሙሌ𝔊𝔬𝔱𝔥𝔦𝔠 🌈🇪🇹🇩🇪🇰🇬🧲🕿🤦🏼‍♂️x
+## 25 Xe: xIn some MD viewers follows wrong link text:x !"#%&'() *+,-./0123 456789:;<= >?@ACDEGHI LMNOPRSTVW Z\_`abcd efghijklmn oprstuvwxy z|~¡£¨©«²³ º»¾¿ÀÁÄÇÈÉ ÊÍÑÓÖÚÜÝßà áâäçèéêëìí îïñòóôöùúû üýĄąĆćČčĎď ĘęĚěŁłŃńŇň œŕŘřŚśŠšŤť ŮůŹźŻżŽžАЗ ИЯавгезийк лнортуфяёԵ աենրւև፲ᾏ​₄ ₤€₽™Ⅷⅲⅷ→↘⇔ ⇨∈⏻⑥⑵►⚙✔✘￥ 𝄞𝟓𝟘👍😁😩🚚xÅÅ KKΩΩ*שׂאַשׂ*אַ שׂ*ሙሌ𝔊𝔬𝔱𝔥𝔦𝔠 🌈🇪🇹🇩🇪🇰🇬🧲🕿🤦🏼‍♂️x
 
-* Header: 25 Xe: xWrong link text follows:x !"#%&'() *+,-./0123 456789:;<= >?@ACDEGHI LMNOPRSTVW Z\_`abcd efghijklmn oprstuvwxy z|~¡£¨©«²³ º»¾¿ÀÁÄÇÈÉ ÊÍÑÓÖÚÜÝßà áâäçèéêëìí îïñòóôöùúû üýĄąĆćČčĎď ĘęĚěŁłŃńŇň œŕŘřŚśŠšŤť ŮůŹźŻżŽžАЗ ИЯавгезийк лнортуфяёԵ աենրւև፲ᾏ​₄ ₤€₽™Ⅷⅲⅷ→↘⇔ ⇨∈⏻⑥⑵►⚙✔✘￥ 𝄞𝟓𝟘👍😁😩🚚xÅÅ KKΩΩ*שׂאַשׂ*אַ שׂ*ሙሌ𝔊𝔬𝔱𝔥𝔦𝔠 🌈🇪🇹🇩🇪🇰🇬🧲🕿🤦🏼‍♂️x
+* Header: 25 Xe: xIn some MD viewers follows wrong link text:x !"#%&'() *+,-./0123 456789:;<= >?@ACDEGHI LMNOPRSTVW Z\_`abcd efghijklmn oprstuvwxy z|~¡£¨©«²³ º»¾¿ÀÁÄÇÈÉ ÊÍÑÓÖÚÜÝßà áâäçèéêëìí îïñòóôöùúû üýĄąĆćČčĎď ĘęĚěŁłŃńŇň œŕŘřŚśŠšŤť ŮůŹźŻżŽžАЗ ИЯавгезийк лнортуфяёԵ աենրւև፲ᾏ​₄ ₤€₽™Ⅷⅲⅷ→↘⇔ ⇨∈⏻⑥⑵►⚙✔✘￥ 𝄞𝟓𝟘👍😁😩🚚xÅÅ KKΩΩ*שׂאַשׂ*אַ שׂ*ሙሌ𝔊𝔬𝔱𝔥𝔦𝔠 🌈🇪🇹🇩🇪🇰🇬🧲🕿🤦🏼‍♂️x
 
 ## 26 Zs: x x
 
@@ -158,7 +158,7 @@
 [22]: #user-content-22-xb-x-markdown-image-link-in-header---x
 [23]: #user-content-23-xc-x-url-in-header-httpwwwgdalorg-x
 [24]: #user-content-24-xd-x-markdown-link-in-header-link-text-x
-[25]: #user-content-25-xe-xwrong-link-text-followsx---0123-456789-acdeghi-lmnoprstvw-z_abcd-efghijklmn-oprstuvwxy-z-ºÀÁÄÇÈÉ-ÊÍÑÓÖÚÜÝßà-áâäçèéêëìí-îïñòóôöùúû-üýĄąĆćČčĎď-ĘęĚěŁłŃńŇň-œŕŘřŚśŠšŤť-ŮůŹźŻżŽžАЗ-ИЯавгезийк-лнортуфяёԵ-աենրւևᾏ-Ⅷⅲⅷ--𝟓𝟘xÅÅ-KkΩΩשׂאַשׂאַ-שׂሙሌ𝔊𝔬𝔱𝔥𝔦𝔠-️x
+[25]: #user-content-25-xe-xin-some-md-viewers-follows-wrong-link-textx---0123-456789-acdeghi-lmnoprstvw-z_abcd-efghijklmn-oprstuvwxy-z-ºÀÁÄÇÈÉ-ÊÍÑÓÖÚÜÝßà-áâäçèéêëìí-îïñòóôöùúû-üýĄąĆćČčĎď-ĘęĚěŁłŃńŇň-œŕŘřŚśŠšŤť-ŮůŹźŻżŽžАЗ-ИЯавгезийк-лнортуфяёԵ-աենրւևᾏ-Ⅷⅲⅷ--𝟓𝟘xÅÅ-KkΩΩשׂאַשׂאַ-שׂሙሌ𝔊𝔬𝔱𝔥𝔦𝔠-️x
 [26]: #user-content-26-zs-x-x
 **filler text**
 
