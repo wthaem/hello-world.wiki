@@ -1,6 +1,6 @@
 
 
-ddd [heading ids](#user-content-heading-ids)
+ddd [heading ids](#MyHeading)
 
 # Building links to Markdown headings
 
@@ -108,6 +108,6 @@ TestLinks_Github.md
 | - | - |
 | ###### test | nnn |
 
-[Heading IDs](user-content-heading-ids) jjjj jjjl  kk 
+<a id="MyHeading"></a>My Heading  jjjj jjjl  kk 
 
 ddd
