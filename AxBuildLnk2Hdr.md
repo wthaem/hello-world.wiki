@@ -54,7 +54,7 @@ As mentioned above, not all QMS Wiki pages comply to these restrictions.
 
 ## Slugify rules for characters
 
-The following table describes how characters belonging to a certain Unicode category are handled (slugified) to get a correct Markdown link for the QMS Github Wiki.
+The following table describes how characters belonging to frequently used Unicode categories are handled (slugified) to get a correct Markdown link for the QMS Github Wiki.
 
 **Remark:** The meaning of the Unicode category abbreviations can be found [here][ucd_classes] and [here][ucd_classes1].
 
@@ -88,6 +88,10 @@ Emoji shortcode lists for Github can be found [here][emojis1] and [here][emojis2
 
 If an emoji shortcode ist part of a heading, then each character of this shortcode is slugified as described in section ["Slugify rules for characters"][rules]
 
+https://github.com/ikatyang/emoji-cheat-sheet#smileys--emotion
+
+https://gist.github.com/rxaviers/7360908
+
 
 Github specific keywords
 Composition
@@ -106,14 +110,68 @@ grapheme vs. character vs. code point
 
 ## Heading examples
 
+
+
+http://www.unicode.org/notes/tn36/#Data
+
+http://www.unicode.org/reports/tr44/#General_Category_Values
+
+https://www.unicode.org/reports/tr44/#UCD_in_XML
+
+https://unicodeplus.com/category  character list per category
+
+https://unicodebook.readthedocs.io/definitions.html
+
 TestLinks_Github.md
 
 
-##### test | nnn |
 
-1. <a id="MyHeading"></a>My Heading  jjjj jjjl  kk 
+    
+**Letter (L):**
 
-    ddd
-1. <a id="MyHeading1"></a>My Heading1  jjjj jhhjhjjjl  kk 
+[Lu] 	Letter, Uppercase|xAÁÄÇČЯԵΩ𝔊x
+[Ll] 	Letter, Lowercase |xaáäçčяեx
+[Lo] 	Letter, Other|xºשׂאשሙሌ度ǂǃٮٯx
+[Lt] 	Letter, Titlecase|xᾏǅǈǋx
 
-    ddd    
+#### Lu xAÁÄÇČЯԵΩ𝔊x
+
+* *category description:* uppercase letter
+* *MD heading:* `Lu xAÁÄÇČЯԵΩ𝔊x`
+* *Slugified:*  `lu`
+
+**Mark (M):**
+
+[Mn] 	Mark, Nonspacing|xàáâãx
+
+**Number (N):**
+
+[Nd] 	Number, Decimal Digit|x123𝟘٣٤٥x
+[Nl] 	Number, Letter|xⅧⅲⅷⅵⅶx
+[No] 	Number, Other|x²³¾፲₄⑥⑵x
+
+**Punctuation (P):**
+
+[Pd] 	Punctuation, Dash|x--־᐀᠆‐‑x
+[Pe] 	Punctuation, Close|x)])]}x
+[Pf] 	Punctuation, Final quote|x»»’”›x
+[Pi] 	Punctuation, Initial quote|x««‘‛“‟‹x
+[Po] 	Punctuation, Other|x!"#%&',./:;?@\¡¿x
+[Ps] 	Punctuation, Open|x([([{x
+
+**Symbol (S):**
+
+[Sc] 	Symbol, Currency|x£₤€₽￥$x
+[Sm] 	Symbol, Math|x+<=>|→⇔∈¬∃∄∅∆∇x
+[So] 	Symbol, Other|x©™↘⇨►⚙✔✘👍😁😩🚚🌈x
+
+**Separator (Z):**
+
+[Zs] 	Separator, Space|x x
+
+**Others:**
+
+
+
+
+   
