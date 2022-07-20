@@ -1,5 +1,7 @@
 
 
+ddd [heading ids](#heading-ids)
+
 # Building links to Markdown headings
 
 ## Purpose
@@ -40,6 +42,7 @@ As mentioned above, not all QMS Wiki pages comply to these restrictions.
 
 * *Bold, italic, code in heading:* Remove Markdown format markers "`**, *, _`".
 * *Multiple spaces in heading:* Replace several consecutive spaces by one.
+* *URL in heading:* Use [slugify rules for characters][rules].
 * *Link in heading:* Replace "`[text1](text2)`" with "`text1`".
 * *Image link in heading:* Remove "`![text1](text2)`".
 
@@ -75,7 +78,7 @@ The following table describes how characters belonging to a certain Unicode cate
 
 ## Emojis
 
-Emojis can be part of a heading. Some of them can be inserted with the help of emoji shortcodes, i.e. text string with a leading and a trailing colon. *Example:* instead of  the  "`😍`" emoji the shortcode `:heart_eyes:` (:heart_eyes:) can be used.
+Emojis can be part of a heading. Some of them can be inserted with the help of emoji shortcodes, i.e. text strings with a leading and a trailing colon. *Example:* instead of  the  "`😍`" emoji the shortcode `:heart_eyes:` (:heart_eyes:) can be used.
 
 Emoji shortcode lists for Github can be found [here][emojis1] and [here][emojis2].
 
@@ -100,3 +103,11 @@ grapheme vs. character vs. code point
 ## Heading examples
 
 TestLinks_Github.md
+
+| h | l |
+| - | - |
+| ###### test | nnn |
+
+[Heading IDs](#heading-ids) jjjj jjjl  kk 
+
+ddd
