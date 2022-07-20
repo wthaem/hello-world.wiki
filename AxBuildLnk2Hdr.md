@@ -28,9 +28,10 @@ In the QMS Wiki the following rules for headings should be observed:
 * There should be exactly one heading on the top level (with exactly one "`#`").
 * Headings should be unique on a Wiki page.
 * There should be a a newline before and after the heading.
+* The first character in a heading should be a "`#`".
 * The "`#`" delimiter should be followed by at least one space.
 * The "`#`" delimiter should not be at the end of a heading.
-* Special formatting, emojis, images, and Unicode characters (graphemes) consisting of several (Python) code points should be avoided in headings.
+* Special formatting, emojis, and images should be avoided in headings.
 
 As mentioned above, not all QMS Wiki pages comply to these restrictions. 
 
@@ -107,9 +108,8 @@ grapheme vs. character vs. code point
 
 TestLinks_Github.md
 
-| h | l |
-| - | - |
-| ###### test | nnn |
+
+##### test | nnn |
 
 1. <a id="MyHeading"></a>My Heading  jjjj jjjl  kk 
 
