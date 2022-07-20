@@ -1,0 +1,102 @@
+
+
+# Building links to Markdown headings
+
+## Purpose
+
+Markdown-formatted Wiki pages consist of sections and subsections. Each section starts with a heading which in the QMS Wiki must be in the [atx format][atx_format], i.e. start with one or several "`#`" characters. 
+
+This page describes rules for building correct Github-compatible links to headings (so-called slugify rules) for QMS Wiki pages. 
+
+Slugify rules found in the Internet are typically formulated for headings consisting of ASCII characters only (English text). Such rules are not sufficient for handling headings in the QMS Wiki. The main reasons for this are non-ASCII characters and special Markdown formatting in headings.
+
+**Attention:** There are various renderers for Markdown pages (Firefox, Chrome, VSCode, Github API, ...). The slugifying rules for these renderers differ considerably as soon as non-ASCII characters are involved!
+
+
+https://markdown-all-in-one.github.io/docs/specs/slugify/azure-devops.html#overview
+
+
+## Recommended restrictions for header lines in QMS Wiki
+
+In the QMS Wiki the following rules for headings should be observed:
+
+* There should be exactly one heading on the top level (with exactly one "`#`").
+* Headings should be unique on a Wiki page.
+* There should be a a newline before and after the heading.
+* The "`#`" delimiter should be followed by at least one space.
+* The "`#`" delimiter should not be at the end of a heading.
+* Special formatting, emojis, images, and Unicode characters (graphemes) consisting of several (Python) code points should be avoided in headings.
+
+As mentioned above, not all QMS Wiki pages comply to these restrictions. 
+
+## General slugify procedure
+
+* Preprocess heading to remove properly special Markdown formatting (including the "`#`" markers).
+* Remove leading and trailing spaces from the cleaned heading.
+* Slugify each character of the cleaned heading. The necessary rules mainly depend on the Unicode category of a character.
+* Postprocess slugified heading by adding a necessary prefix.
+
+## Preprocessing rules
+
+* *Bold, italic, code in heading:* Remove Markdown format markers "`**, *, _`".
+* *Multiple spaces in heading:* Replace several consecutive spaces by one.
+* *Link in heading:* Replace "`[text1](text2)`" with "`text1`".
+* *Image link in heading:* Remove "`![text1](text2)`".
+
+
+
+## Slugify rules for characters
+
+The following table describes how characters belonging to a certain Unicode category are handled (slugified) to get a correct Markdown link for the QMS Github Wiki.
+
+**Remark:** The meaning of the Unicode category abbreviations can be found [here][ucd_classes] and [here][ucd_classes1].
+
+
+| Unicode categories | Rule | Example |
+|---------------|------|---------|
+| Cf, No, Pe, Pf, Pi, Po, Ps, Sc, Sk, Sm, So | drop character | 🚚 ===> , & ===> , |
+| Ll, Lo, Lt, Mn, Nd, Nl, Pc,    | character not changed | a ==> a, 3 ===> 3, ٣ ===> ٣ |
+| Lu            | if ASCII, then to lower else not changed | A ==> a, Ž ===> Ž, Я ===> Я |
+| Pd            | all but hyphen dropped | _ ===> _ |
+| Zs            | convert to hyphen | space ===> - |
+
+
+
+
+## Postprocessing rules
+
+* Add "`#user-content-`" prefix to slugified header line. 
+
+    **Remarks:** 
+    
+    * If the header line consists of ASCII text only, then the prefix could be shortened to "`#`". For uniform formatting the prefix should be always used in the long form.
+    * The given prefix is used in Github Wikis. Other renderers may use different prefixes.
+        
+
+## Emojis
+
+Emojis can be part of a heading. Some of them can be inserted with the help of emoji shortcodes, i.e. text string with a leading and a trailing colon. *Example:* instead of  the  "`😍`" emoji the shortcode `:heart_eyes:` can be used.
+
+Emoji shortcode lists for Github can be found [here][emojis1] and [here][emojis2].
+
+If an emoji shortcode ist part of a heading, then each character of this shortcode is slugified as described in section ["Slugify rules for characters"][rules]
+
+
+Github specific keywords
+Composition
+grapheme vs. character vs. code point
+
+
+[ucd_classes]:  http://www.unicode.org/reports/tr44/#General_Category_Values               "Description of Unicode categories"
+[ucd_classes1]: http://www.unicode.org/notes/tn36/#Data                                    "Description of Unicode categories"
+
+[atx_format]:   https://google.github.io/styleguide/docguide/style.html#atx-style-headings "Atx heading format"
+
+[emojis1]:      https://api.github.com/emojis                                              "Emoji shortcodes"
+[emojis2]:      https://emojipedia.org/github                                              "Emoji shortcodes"
+
+[rules]:        #user-content-slugify-rules-for-characters
+
+## Tested examples
+
+TestLinks_Github.md
