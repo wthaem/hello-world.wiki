@@ -75,7 +75,7 @@ The following table describes how characters belonging to a certain Unicode cate
 
 ## Emojis
 
-Emojis can be part of a heading. Some of them can be inserted with the help of emoji shortcodes, i.e. text string with a leading and a trailing colon. *Example:* instead of  the  "`😍`" emoji the shortcode `:heart_eyes:` can be used.
+Emojis can be part of a heading. Some of them can be inserted with the help of emoji shortcodes, i.e. text string with a leading and a trailing colon. *Example:* instead of  the  "`😍`" emoji the shortcode `:heart_eyes:` (:heart_eyes:) can be used.
 
 Emoji shortcode lists for Github can be found [here][emojis1] and [here][emojis2].
 
@@ -97,6 +97,6 @@ grapheme vs. character vs. code point
 
 [rules]:        #user-content-slugify-rules-for-characters
 
-## Tested examples
+## Heading examples
 
 TestLinks_Github.md
