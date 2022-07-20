@@ -137,7 +137,7 @@ TestLinks_Github.md
 #### Lu xAÁÄÇČЯԵΩ𝔊x
 
 * *category description:* uppercase letter
-* *MD heading:* `Lu xAÁÄÇČЯԵΩ𝔊x`
+* *MD heading (spaced):* `x A Á Ä Ç Č Я Ե Ω 𝔊 x`
 * *Slugified:*  `lu`
 
 **Mark (M):**
