@@ -86,7 +86,7 @@ Emojis can be part of a heading. Some of them can be inserted with the help of e
 
 Emoji shortcode lists for Github can be found [here][emojis1] and [here][emojis2].
 
-If an emoji shortcode ist part of a heading, then each character of this shortcode is slugified as described in section ["Slugify rules for characters"][rules]
+If an emoji shortcode is part of a heading, then each character of this shortcode is slugified as described in section ["Slugify rules for characters"][rules]
 
 https://github.com/ikatyang/emoji-cheat-sheet#smileys--emotion
 
@@ -98,19 +98,16 @@ Composition
 grapheme vs. character vs. code point
 
 
-[ucd_classes]:  http://www.unicode.org/reports/tr44/#General_Category_Values               "Description of Unicode categories"
-[ucd_classes1]: http://www.unicode.org/notes/tn36/#Data                                    "Description of Unicode categories"
-
-[atx_format]:   https://google.github.io/styleguide/docguide/style.html#atx-style-headings "Atx heading format"
-
-[emojis1]:      https://api.github.com/emojis                                              "Emoji shortcodes"
-[emojis2]:      https://emojipedia.org/github                                              "Emoji shortcodes"
-
-[rules]:        #user-content-slugify-rules-for-characters
-
 ## Heading examples
 
+This section is a collection of heading examples where each heading text consists of characters of just one Unicode category. A [list of links][extoc] to these headings can be used to check the links.
 
+Each heading is followed by 
+
+* the original Markdown string of the header where between 2 consecutive characters a space is inserted for easier reading of the heading string and by
+* the slugified form of the heading.
+
+An "`x`" is added as leading and trailing character for better visualisation of the proper example string.
 
 http://www.unicode.org/notes/tn36/#Data
 
@@ -134,11 +131,19 @@ TestLinks_Github.md
 [Lo] 	Letter, Other|xºשׂאשሙሌ度ǂǃٮٯx
 [Lt] 	Letter, Titlecase|xᾏǅǈǋx
 
-#### Lu xAÁÄÇČЯԵΩ𝔊x
+### Lu: xAÁÄÇČЯԵΩ𝔊x
+            
+* category description: lowercase letter
+* MD heading (spaced): `x A Á Ä Ç Č Я Ե Ω 𝔊 x`
+* Slugified: `user-content-lu-xaÁÄÇČЯԵΩ𝔊x`
 
-* *category description:* uppercase letter
-* *MD heading (spaced):* `x A Á Ä Ç Č Я Ե Ω 𝔊 x`
-* *Slugified:*  `lu`
+
+
+* (Lu)[Lu]
+
+
+[Lu]: user-content-lu-xaÁÄÇČЯԵΩ𝔊x
+
 
 **Mark (M):**
 
@@ -172,6 +177,20 @@ TestLinks_Github.md
 **Others:**
 
 
+## Links to heading examples
 
-
+* [Category Lu][catlu]
    
+
+[ucd_classes]:  http://www.unicode.org/reports/tr44/#General_Category_Values               "Description of Unicode categories"
+[ucd_classes1]: http://www.unicode.org/notes/tn36/#Data                                    "Description of Unicode categories"
+
+[atx_format]:   https://google.github.io/styleguide/docguide/style.html#atx-style-headings "Atx heading format"
+
+[emojis1]:      https://api.github.com/emojis                                              "Emoji shortcodes"
+[emojis2]:      https://emojipedia.org/github                                              "Emoji shortcodes"
+
+[rules]:        #user-content-slugify-rules-for-characters
+[extoc]:        #user-content-links-to-heading-examples
+   
+[catlu]:        #user-content-.....   
