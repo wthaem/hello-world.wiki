@@ -177,6 +177,144 @@ TestLinks_Github.md
 **Others:**
 
 
+### Ll: xabcßàäçèìřглнёաենրւևx
+            
+* UCD category: lowercase letters
+* MD heading (spaced): `x a b c ß à ä ç è ì ř г л н ё ա ե ն ր ւ և x`
+* Slugified: `user-content-ll-xabcßàäçèìřглнёաենրւևx`
+
+### Lo: xךכלםמןנסעףפץצקרשx
+            
+* UCD category: other letters
+* MD heading (spaced): `x ך כ ל ם מ ן נ ס ע ף פ ץ צ ק ר ש x`
+* Slugified: `user-content-lo-xךכלםמןנסעףפץצקרשx`
+
+### Lu: xAÁÄÇČЯԵΩ𝔊x
+            
+* UCD category: uppercase letter
+* MD heading (spaced): `x A Á Ä Ç Č Я Ե Ω 𝔊 x`
+* Slugified: `user-content-lu-xaÁÄÇČЯԵΩ𝔊x`
+
+### Nd: x01234𝟓𝟘0٠١٢٣٤٥٦x
+            
+* UCD category: decimal digits
+* MD heading (spaced): `x 0 1 2 3 4 𝟓 𝟘 0 ٠ ١ ٢ ٣ ٤ ٥ ٦ x`
+* Slugified: `user-content-nd-x01234𝟓𝟘0٠١٢٣٤٥٦x`
+
+### Nl: xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx
+            
+* UCD category: Number (letter)
+* MD heading (spaced): `x Ⅷ ⅲ ⅷ Ⅰ Ⅱ Ⅲ Ⅳ Ⅴ Ⅵ Ⅶ x`
+* Slugified: `user-content-nl-xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx`
+
+### No: x²³¾፲₄⑥⑵¼½¾⁰⁴⁵⁶⁷⁸⁹x
+            
+* UCD category: Number (Other)
+* MD heading (spaced): `x ² ³ ¾ ፲ ₄ ⑥ ⑵ ¼ ½ ¾ ⁰ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ x`
+* Slugified: `user-content-no-xx`
+
+### Pe: x)])]}⌉⌋〉❩❫❭❯❱❳❵⟧⟩⟫x
+            
+* UCD category: Punctuation, (Close)
+* MD heading (spaced): `x ) ] ) ] } ⌉ ⌋ 〉 ❩ ❫ ❭ ❯ ❱ ❳ ❵ ⟧ ⟩ ⟫ x`
+* Slugified: `user-content-pe-xx`
+
+### Pf: x»’”⸡x
+            
+* UCD category: Punctuation (Final quote)
+* MD heading (spaced): `x » ’ ” ⸡ x`
+* Slugified: `user-content-pf-xx`
+
+### Pi: x«⸠x
+            
+* UCD category: Punctuation (Initial quote)
+* MD heading (spaced): `x « ⸠ x`
+* Slugified: `user-content-pi-xx`
+
+### Po: x!"#%&',./:;?@\¡¿**!"#%x
+            
+* UCD category: Punctuation (Other)
+* MD heading (spaced): `x ! " # % & ' , . / : ; ? @ \ ¡ ¿ * * ! " # % x`
+* Slugified: `user-content-po-xx`
+
+### Ps: x([([{⌈⌊〈❨❪❬❮❰❲❴⟦⟨⟪⟬⟮⦃⦅x
+            
+* UCD category: Punctuation (Open)
+* MD heading (spaced): `x ( [ ( [ { ⌈ ⌊ 〈 ❨ ❪ ❬ ❮ ❰ ❲ ❴ ⟦ ⟨ ⟪ ⟬ ⟮ ⦃ ⦅ x`
+* Slugified: `user-content-ps-xx`
+
+### Sc: x£₤€₽￥$¢£¤¥֏x
+            
+* UCD category: Symbol (Currency)
+* MD heading (spaced): `x £ ₤ € ₽ ￥ $ ¢ £ ¤ ¥ ֏ x`
+* Slugified: `user-content-sc-xx`
+
+### Sk: x¨🏼^˂˃˄˅x
+            
+* UCD category: Symbol (Modifier)
+* MD heading (spaced): `x ¨ 🏼 ^ ˂ ˃ ˄ ˅ x`
+* Slugified: `user-content-sk-xx`
+
+### Sm: x+<=>|→⇔∈℘⅀∀∃∄∆∇∉x
+            
+* UCD category: Symbol (Math)
+* MD heading (spaced): `x + < = > | → ⇔ ∈ ℘ ⅀ ∀ ∃ ∄ ∆ ∇ ∉ x`
+* Slugified: `user-content-sm-xx`
+
+### So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚🌈🏳x
+            
+* UCD category: Symbol (Other)
+* MD heading (spaced): `x © ™ ↘ ⇨ ⏻ ► ⚙ ✔ ✘ 𝄞 👍 😁 😩 🚚 🌈 🏳 x`
+* Slugified: `user-content-so-xx`
+
+### Zs: x  x
+            
+* UCD category: ???????
+* MD heading (spaced): `x     x`
+* Slugified: `user-content-zs-x--x`
+
+
+
+TOC
+
+* (Ll)[Ll]
+* (Lo)[Lo]
+* (Lu)[Lu]
+* (Nd)[Nd]
+* (Nl)[Nl]
+* (No)[No]
+* (Pe)[Pe]
+* (Pf)[Pf]
+* (Pi)[Pi]
+* (Po)[Po]
+* (Ps)[Ps]
+* (Sc)[Sc]
+* (Sk)[Sk]
+* (Sm)[Sm]
+* (So)[So]
+* (Zs)[Zs]
+
+
+[Ll]: #user-content-ll-xabcßàäçèìřглнёաենրւևx
+[Lo]: #user-content-lo-xךכלםמןנסעףפץצקרשx
+[Lu]: #user-content-lu-xaÁÄÇČЯԵΩ𝔊x
+[Nd]: #user-content-nd-x01234𝟓𝟘0٠١٢٣٤٥٦x
+[Nl]: #user-content-nl-xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx
+[No]: #user-content-no-xx
+[Pe]: #user-content-pe-xx
+[Pf]: #user-content-pf-xx
+[Pi]: #user-content-pi-xx
+[Po]: #user-content-po-xx
+[Ps]: #user-content-ps-xx
+[Sc]: #user-content-sc-xx
+[Sk]: #user-content-sk-xx
+[Sm]: #user-content-sm-xx
+[So]: #user-content-so-xx
+[Zs]: #user-content-zs-x--x
+
+
+
+
 ## Links to heading examples
 
 * [Category Lu][catlu]
