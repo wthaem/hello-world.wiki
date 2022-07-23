@@ -119,170 +119,195 @@ https://unicodeplus.com/category  character list per category
 
 https://unicodebook.readthedocs.io/definitions.html
 
-TestLinks_Github.md
-
-
-
-    
-**Letter (L):**
-
-[Lu] 	Letter, Uppercase|xAÁÄÇČЯԵΩ𝔊x
-[Ll] 	Letter, Lowercase |xaáäçčяեx
-[Lo] 	Letter, Other|xºשׂאשሙሌ度ǂǃٮٯx
-[Lt] 	Letter, Titlecase|xᾏǅǈǋx
-
-### Lu: xAÁÄÇČЯԵΩ𝔊x
-            
-* category description: lowercase letter
-* MD heading (spaced): `x A Á Ä Ç Č Я Ե Ω 𝔊 x`
-* Slugified: `user-content-lu-xaÁÄÇČЯԵΩ𝔊x`
-
-
-
-* (Lu)[Lu]
-
-
-[Lu]: #user-content-lu-xaÁÄÇČЯԵΩ𝔊x
-
-
-**Mark (M):**
-
-[Mn] 	Mark, Nonspacing|xàáâãx
-
-**Number (N):**
-
-[Nd] 	Number, Decimal Digit|x123𝟘٣٤٥x
-[Nl] 	Number, Letter|xⅧⅲⅷⅵⅶx
-[No] 	Number, Other|x²³¾፲₄⑥⑵x
-
-**Punctuation (P):**
-
-[Pd] 	Punctuation, Dash|x--־᐀᠆‐‑x
-[Pe] 	Punctuation, Close|x)])]}x
-[Pf] 	Punctuation, Final quote|x»»’”›x
-[Pi] 	Punctuation, Initial quote|x««‘‛“‟‹x
-[Po] 	Punctuation, Other|x!"#%&',./:;?@\¡¿x
-[Ps] 	Punctuation, Open|x([([{x
-
-**Symbol (S):**
-
-[Sc] 	Symbol, Currency|x£₤€₽￥$x
-[Sm] 	Symbol, Math|x+<=>|→⇔∈¬∃∄∅∆∇x
-[So] 	Symbol, Other|x©™↘⇨►⚙✔✘👍😁😩🚚🌈x
-
-**Separator (Z):**
-
-[Zs] 	Separator, Space|x x
-
-**Others:**
-
-
 ### Ll: xabcßàäçèìřглнёաենրւևx
             
-* UCD category: lowercase letters
+* UCD category: Lowercase letters
 * MD heading (spaced): `x a b c ß à ä ç è ì ř г л н ё ա ե ն ր ւ և x`
+* Slugify rule: no change
 * Slugified: `user-content-ll-xabcßàäçèìřглнёաենրւևx`
 
-### Lo: xךכלםמןנסעףפץצקרשx
+### Lo: xºשׂאשሙሌ度ǂǃٮٯx
             
-* UCD category: other letters
-* MD heading (spaced): `x ך כ ל ם מ ן נ ס ע ף פ ץ צ ק ר ש x`
-* Slugified: `user-content-lo-xךכלםמןנסעףפץצקרשx`
+* UCD category: Other letters
+* MD heading (spaced): `x º שׂ א ש ሙ ሌ 度 ǂ ǃ ٮ ٯ x`
+* Slugify rule: no change
+* Slugified: `user-content-lo-xºשׂאשሙሌ度ǂǃٮٯx`
+
+### Lt: xᾏǅǈǋx
+            
+* UCD category: Titlecase letters
+* MD heading (spaced): `x ᾏ ǅ ǈ ǋ x`
+* Slugify rule: no change
+* Slugified: `user-content-lt-xᾏǅǈǋx`
 
 ### Lu: xAÁÄÇČЯԵΩ𝔊x
             
-* UCD category: uppercase letter
+* UCD category: Uppercase letter
 * MD heading (spaced): `x A Á Ä Ç Č Я Ե Ω 𝔊 x`
+* Slugify rule: ascii to lower
 * Slugified: `user-content-lu-xaÁÄÇČЯԵΩ𝔊x`
+
+### Mn: xàáâãx
+            
+* UCD category: Nonspacing mark
+* MD heading (spaced): `x a ̀ a ́ a ̂ a ̃ x`
+* Slugify rule: no change
+* Slugified: `user-content-mn-xàáâãx`
 
 ### Nd: x01234𝟓𝟘0٠١٢٣٤٥٦x
             
-* UCD category: decimal digits
+* UCD category: Decimal digits
 * MD heading (spaced): `x 0 1 2 3 4 𝟓 𝟘 0 ٠ ١ ٢ ٣ ٤ ٥ ٦ x`
+* Slugify rule: no change
 * Slugified: `user-content-nd-x01234𝟓𝟘0٠١٢٣٤٥٦x`
 
 ### Nl: xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx
             
 * UCD category: Number (letter)
 * MD heading (spaced): `x Ⅷ ⅲ ⅷ Ⅰ Ⅱ Ⅲ Ⅳ Ⅴ Ⅵ Ⅶ x`
+* Slugify rule: no change
 * Slugified: `user-content-nl-xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx`
 
 ### No: x²³¾፲₄⑥⑵¼½¾⁰⁴⁵⁶⁷⁸⁹x
             
 * UCD category: Number (Other)
 * MD heading (spaced): `x ² ³ ¾ ፲ ₄ ⑥ ⑵ ¼ ½ ¾ ⁰ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ x`
+* Slugify rule: all dropped
 * Slugified: `user-content-no-xx`
+
+### Pc: x__x
+            
+* UCD category: Punctuation (connector)
+* MD heading (spaced): `x _ _ x`
+* Slugify rule: no change
+* Slugified: `user-content-pc-x__x`
+
+### Pd: x-־᐀᠆‐‑x
+            
+* UCD category: Punctuation (Dash)
+* MD heading (spaced): `x - ־ ᐀ ᠆ ‐ ‑ x`
+* Slugify rule: all but hyphen dropped
+* Slugified: `user-content-pd-x-x`
 
 ### Pe: x)])]}⌉⌋〉❩❫❭❯❱❳❵⟧⟩⟫x
             
 * UCD category: Punctuation, (Close)
 * MD heading (spaced): `x ) ] ) ] } ⌉ ⌋ 〉 ❩ ❫ ❭ ❯ ❱ ❳ ❵ ⟧ ⟩ ⟫ x`
+* Slugify rule: all dropped
 * Slugified: `user-content-pe-xx`
 
 ### Pf: x»’”⸡x
             
 * UCD category: Punctuation (Final quote)
 * MD heading (spaced): `x » ’ ” ⸡ x`
+* Slugify rule: all dropped
 * Slugified: `user-content-pf-xx`
 
-### Pi: x«⸠x
+### Pi: x««‘‛“‟‹x
             
 * UCD category: Punctuation (Initial quote)
-* MD heading (spaced): `x « ⸠ x`
+* MD heading (spaced): `x « « ‘ ‛ “ ‟ ‹ x`
+* Slugify rule: all dropped
 * Slugified: `user-content-pi-xx`
 
 ### Po: x!"#%&',./:;?@\¡¿**!"#%x
             
 * UCD category: Punctuation (Other)
 * MD heading (spaced): `x ! " # % & ' , . / : ; ? @ \ ¡ ¿ * * ! " # % x`
+* Slugify rule: all dropped
 * Slugified: `user-content-po-xx`
 
 ### Ps: x([([{⌈⌊〈❨❪❬❮❰❲❴⟦⟨⟪⟬⟮⦃⦅x
             
 * UCD category: Punctuation (Open)
 * MD heading (spaced): `x ( [ ( [ { ⌈ ⌊ 〈 ❨ ❪ ❬ ❮ ❰ ❲ ❴ ⟦ ⟨ ⟪ ⟬ ⟮ ⦃ ⦅ x`
+* Slugify rule: all dropped
 * Slugified: `user-content-ps-xx`
 
 ### Sc: x£₤€₽￥$¢£¤¥֏x
             
 * UCD category: Symbol (Currency)
 * MD heading (spaced): `x £ ₤ € ₽ ￥ $ ¢ £ ¤ ¥ ֏ x`
+* Slugify rule: all dropped
 * Slugified: `user-content-sc-xx`
 
 ### Sk: x¨🏼^˂˃˄˅x
             
 * UCD category: Symbol (Modifier)
 * MD heading (spaced): `x ¨ 🏼 ^ ˂ ˃ ˄ ˅ x`
+* Slugify rule: all dropped
 * Slugified: `user-content-sk-xx`
 
 ### Sm: x+<=>|→⇔∈℘⅀∀∃∄∆∇∉x
             
 * UCD category: Symbol (Math)
 * MD heading (spaced): `x + < = > | → ⇔ ∈ ℘ ⅀ ∀ ∃ ∄ ∆ ∇ ∉ x`
+* Slugify rule: all dropped
 * Slugified: `user-content-sm-xx`
 
 ### So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚🌈🏳x
             
 * UCD category: Symbol (Other)
 * MD heading (spaced): `x © ™ ↘ ⇨ ⏻ ► ⚙ ✔ ✘ 𝄞 👍 😁 😩 🚚 🌈 🏳 x`
+* Slugify rule: all dropped
 * Slugified: `user-content-so-xx`
+
+### Xa: xMarkdown highlighting: _Italic_ and **bold** and `code` in headingx
+            
+* UCD category: Markdown highlighting (no UCD cat.)
+* MD heading (spaced): `x M a r k d o w n   h i g h l i g h t i n g :   _ I t a l i c _   a n d   * * b o l d * *   a n d   ` c o d e `   i n   h e a d i n g x`
+* Slugify rule: remove format markers
+* Slugified: `user-content-xa-xmarkdown-highlighting-italic-and-bold-and-code-in-headingx`
+
+### Xb: xMarkdown image link: ![Image text](images/DocGisItemsWpt/EditDetails.png "heading image")x
+            
+* UCD category: Markdown image link (no UCD cat.)
+* MD heading (spaced): `x M a r k d o w n   i m a g e   l i n k :   ! [ I m a g e   t e x t ] ( i m a g e s / D o c G i s I t e m s W p t / E d i t D e t a i l s . p n g   " h e a d i n g   i m a g e " ) x`
+* Slugify rule: preprocess image link
+* Slugified: `user-content-xb-xmarkdown-image-link-x`
+
+### Xc: xURL in heading: http://www.gdal.org/x
+            
+* UCD category: URL in heading (no UCD cat.)
+* MD heading (spaced): `x U R L   i n   h e a d i n g :   h t t p : / / w w w . g d a l . o r g / x`
+* Slugify rule: preprocess URL
+* Slugified: `user-content-xc-xurl-in-heading-httpwwwgdalorgx`
+
+### Xd: xMarkdown link: [Link text](http://www.gdal.org/ "GDAL link")x
+            
+* UCD category: Markdown link (no UCD cat.)
+* MD heading (spaced): `x M a r k d o w n   l i n k :   [ L i n k   t e x t ] ( h t t p : / / w w w . g d a l . o r g /   " G D A L   l i n k " ) x`
+* Slugify rule: preprocess Markdown link
+* Slugified: `user-content-xd-xmarkdown-link-link-textx`
+
+### Xg: x:smile: :heart_eyes: :wink: :expressionless: :scream: :rage: :pensive:x
+            
+* UCD category: Emoji shortcodes (no UCD cat.)
+* MD heading (spaced): `x : s m i l e :   : h e a r t _ e y e s :   : w i n k :   : e x p r e s s i o n l e s s :   : s c r e a m :   : r a g e :   : p e n s i v e : x`
+* Slugify rule: use slugify rules for characters
+* Slugified: `user-content-xg-xsmile-heart_eyes-wink-expressionless-scream-rage-pensivex`
 
 ### Zs: x  x
             
-* UCD category: ???????
+* UCD category: Space, Separator
 * MD heading (spaced): `x     x`
+* Slugify rule: replace by hyphen
 * Slugified: `user-content-zs-x--x`
 
 
 
-TOC
+## Links to heading examples
 
 * (Ll)[Ll]
 * (Lo)[Lo]
+* (Lt)[Lt]
 * (Lu)[Lu]
+* (Mn)[Mn]
 * (Nd)[Nd]
 * (Nl)[Nl]
 * (No)[No]
+* (Pc)[Pc]
+* (Pd)[Pd]
 * (Pe)[Pe]
 * (Pf)[Pf]
 * (Pi)[Pi]
@@ -292,15 +317,24 @@ TOC
 * (Sk)[Sk]
 * (Sm)[Sm]
 * (So)[So]
+* (Xa)[Xa]
+* (Xb)[Xb]
+* (Xc)[Xc]
+* (Xd)[Xd]
+* (Xg)[Xg]
 * (Zs)[Zs]
 
 
 [Ll]: #user-content-ll-xabcßàäçèìřглнёաենրւևx
-[Lo]: #user-content-lo-xךכלםמןנסעףפץצקרשx
+[Lo]: #user-content-lo-xºשׂאשሙሌ度ǂǃٮٯx
+[Lt]: #user-content-lt-xᾏǅǈǋx
 [Lu]: #user-content-lu-xaÁÄÇČЯԵΩ𝔊x
+[Mn]: #user-content-mn-xàáâãx
 [Nd]: #user-content-nd-x01234𝟓𝟘0٠١٢٣٤٥٦x
 [Nl]: #user-content-nl-xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx
 [No]: #user-content-no-xx
+[Pc]: #user-content-pc-x__x
+[Pd]: #user-content-pd-x-x
 [Pe]: #user-content-pe-xx
 [Pf]: #user-content-pf-xx
 [Pi]: #user-content-pi-xx
@@ -310,15 +344,15 @@ TOC
 [Sk]: #user-content-sk-xx
 [Sm]: #user-content-sm-xx
 [So]: #user-content-so-xx
+[Xa]: #user-content-xa-xmarkdown-highlighting-italic-and-bold-and-code-in-headingx
+[Xb]: #user-content-xb-xmarkdown-image-link-x
+[Xc]: #user-content-xc-xurl-in-heading-httpwwwgdalorgx
+[Xd]: #user-content-xd-xmarkdown-link-link-textx
+[Xg]: #user-content-xg-xsmile-heart_eyes-wink-expressionless-scream-rage-pensivex
 [Zs]: #user-content-zs-x--x
 
 
 
-
-## Links to heading examples
-
-* [Category Lu][catlu]
-   
 
 [ucd_classes]:  http://www.unicode.org/reports/tr44/#General_Category_Values               "Description of Unicode categories"
 [ucd_classes1]: http://www.unicode.org/notes/tn36/#Data                                    "Description of Unicode categories"
