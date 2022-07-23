@@ -135,7 +135,7 @@ TestLinks_Github.md
             
 * category description: lowercase letter
 * MD heading (spaced): `x A Á Ä Ç Č Я Ե Ω 𝔊 x`
-* Slugified: `user-content-lu-xaÁÄÇČЯԵΩ𝔊x`
+* Slugified: `#user-content-lu-xaÁÄÇČЯԵΩ𝔊x`
 
 
 
