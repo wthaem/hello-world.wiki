@@ -24,7 +24,7 @@
 
 ## Purpose
 
-Markdown-formatted Wiki pages consist of sections and subsections. Each section starts with a heading which in the QMS Wiki must be in the [atx format][atx_format], i.e. start with one or several "`#`" characters. 
+Markdown-formatted Wiki pages consist of sections and subsections. Each section starts with a heading which in the QMS Wiki must be in the [atx format][atx_format], i.e. start with one or several consecutive "`#`" markers. 
 
 This page describes a set of rules for building correct Github-compatible links to headings (so-called slugify rules) for QMS Wiki pages. Slightly different rule sets may result in correct Github-compatible links, too.
 
@@ -40,10 +40,11 @@ In the QMS Wiki the following rules for headings should be observed:
 
 * There should be exactly one heading on the top level (with exactly one "`#`").
 * Headings should be unique on a Wiki page.
-* There should be a newline before and after the heading.
-* The first character in a heading should be a "`#`".
-* The "`#`" delimiter should be followed by at least one space.
-* The "`#`" delimiter should not be at the end of a heading.
+* There should be a newline before and after the heading line.
+* The first character in a heading line should be a "`#`".
+* The "`#`" markers should not be interrupted by spaces.
+* The "`#`" marker should be followed by at least one space.
+* The "`#`" marker should not be at the end of a heading.
 * Special formatting, emojis, and images should be avoided in headings.
 
 As mentioned above, not all QMS Wiki pages comply to these restrictions. 
@@ -69,16 +70,19 @@ As mentioned above, not all QMS Wiki pages comply to these restrictions.
 
 The following table describes how characters belonging to frequently used Unicode categories are handled (slugified) to get a correct Markdown link for the QMS Github Wiki.
 
-**Remarks:** The meaning of the Unicode category abbreviations can be found [here][ucd_classes] and [here][ucd_classes1].
+**Remarks:** 
+
+* The meaning of the Unicode category abbreviations can be found [here][ucd_classes] and [here][ucd_classes1].
+* *ASCII* in the following table means any character in the range between "`A`" and "`Z`".
 
 
 | Unicode categories | Rule | Example |
 |---------------|------|---------|
-| No, Pe, Pf, Pi, Po, Ps, Sc, Sm, So | drop character | 🚚 ===> , & ===> , |
-| Ll, Lo, Lt, Nd, Nl, Pc,    | character not changed | a ==> a, 3 ===> 3, ٣ ===> ٣ |
-| Lu            | if ASCII, then to lower else not changed | A ==> a, Ž ===> Ž, Я ===> Я |
-| Pd            | all but hyphen dropped | _ ===> _ |
-| Zs            | convert to hyphen | space ===> - |
+| No, Pe, Pf, Pi, Po, Ps, Sc, Sm, So | drop character                           | 🚚 ⟹ , & ⟹ , |
+| Ll, Lo, Lt, Nd, Nl, Pc,            | character not changed                    | a ⟹ a, 3 ⟹ 3, ٣ ⟹ ٣, Ⅷ ⟹ Ⅷ |
+| Lu                                 | if ASCII, then to lower else not changed | A ⟹ a, Ž ⟹ Ž, Я ⟹ Я |
+| Pd                                 | all but hyphen dropped                   | _ ⟹ _ |
+| Zs                                 | convert to hyphen                        | space ⟹ - |
 
 
 
