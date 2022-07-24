@@ -1,8 +1,22 @@
 
 
-ddd [heading ids](#MyHeading)
 
-ddd [heading ikjkjjkds](#MyHeading1)
+
+***Table of contents***
+
+* [Building links to Markdown headings](#user-content-user-content-building-links-to-markdown-headings)
+    * [Purpose](#user-content-user-content-purpose)
+    * [Recommended restrictions for header lines in QMS Wiki](#user-content-user-content-recommended-restrictions-for-header-lines-in-qms-wiki)    
+    * [General slugify procedure](#user-content-user-content-general-slugify-procedure)
+    * [Preprocessing rules](#user-content-user-content-preprocessing-rules)
+    * [Slugify rules for characters](#user-content-user-content-slugify-rules-for-characters)    
+    * [Postprocessing rules](#user-content-user-content-postprocessing-rules)
+    * [Emojis](#user-content-user-content-emojis)
+    * [Heading examples](#user-content-user-content-heading-examples)    
+    
+* * * * * * * * * *
+
+
 
 
 # Building links to Markdown headings
@@ -11,7 +25,7 @@ ddd [heading ikjkjjkds](#MyHeading1)
 
 Markdown-formatted Wiki pages consist of sections and subsections. Each section starts with a heading which in the QMS Wiki must be in the [atx format][atx_format], i.e. start with one or several "`#`" characters. 
 
-This page describes rules for building correct Github-compatible links to headings (so-called slugify rules) for QMS Wiki pages. 
+This page describes a set of rules for building correct Github-compatible links to headings (so-called slugify rules) for QMS Wiki pages. Slightly different rule sets may result in correct Github-compatible links, too.
 
 Slugify rules found in the Internet are typically formulated for headings consisting of ASCII characters only (English text). Such rules are not sufficient for handling headings in the QMS Wiki. The main reasons for this are non-ASCII characters and special Markdown formatting in headings.
 
@@ -48,7 +62,7 @@ As mentioned above, not all QMS Wiki pages comply to these restrictions.
 * *Multiple spaces in heading:* Replace several consecutive spaces by one.
 * *URL in heading:* Use [slugify rules for characters][rules].
 * *Link in heading:* Replace "`[text1](text2)`" with "`text1`".
-* *Image link in heading:* Remove "`![text1](text2)`".
+* *Image link in heading:* Remove '`![text1](text2 "text3")`'.
 
 
 
@@ -56,13 +70,13 @@ As mentioned above, not all QMS Wiki pages comply to these restrictions.
 
 The following table describes how characters belonging to frequently used Unicode categories are handled (slugified) to get a correct Markdown link for the QMS Github Wiki.
 
-**Remark:** The meaning of the Unicode category abbreviations can be found [here][ucd_classes] and [here][ucd_classes1].
+**Remarks:** The meaning of the Unicode category abbreviations can be found [here][ucd_classes] and [here][ucd_classes1].
 
 
 | Unicode categories | Rule | Example |
 |---------------|------|---------|
-| Cf, No, Pe, Pf, Pi, Po, Ps, Sc, Sk, Sm, So | drop character | 🚚 ===> , & ===> , |
-| Ll, Lo, Lt, Mn, Nd, Nl, Pc,    | character not changed | a ==> a, 3 ===> 3, ٣ ===> ٣ |
+| No, Pe, Pf, Pi, Po, Ps, Sc, Sm, So | drop character | 🚚 ===> , & ===> , |
+| Ll, Lo, Lt, Nd, Nl, Pc,    | character not changed | a ==> a, 3 ===> 3, ٣ ===> ٣ |
 | Lu            | if ASCII, then to lower else not changed | A ==> a, Ž ===> Ž, Я ===> Я |
 | Pd            | all but hyphen dropped | _ ===> _ |
 | Zs            | convert to hyphen | space ===> - |
@@ -98,16 +112,33 @@ Composition
 grapheme vs. character vs. code point
 
 
+[ucd_classes]:  http://www.unicode.org/reports/tr44/#General_Category_Values               "Description of Unicode categories"
+[ucd_classes1]: http://www.unicode.org/notes/tn36/#Data                                    "Description of Unicode categories"
+
+[atx_format]:   https://google.github.io/styleguide/docguide/style.html#atx-style-headings "Atx heading format"
+
+[emojis1]:      https://api.github.com/emojis                                              "Emoji shortcodes"
+[emojis2]:      https://emojipedia.org/github                                              "Emoji shortcodes"
+
+[rules]:        #user-content-slugify-rules-for-characters
+[extoc]:        #user-content-links-to-heading-examples
+[purpose]:      #user-content-purpose
+[preprocess]:   #user-content-preprocessing-rules
+
 ## Heading examples
 
-This section is a collection of heading examples where each heading text consists of characters of just one Unicode category. A [list of links][extoc] to these headings can be used to check the links.
+This section is a collection of heading examples where each example text consists of characters of just one Unicode category. A [list of links][extoc] to these headings can be used to check the links (as mentioned [above][purpose], this succeeds only in the Github Wiki or an HTML page obtained from there!). 
 
-Each heading is followed by 
+Each heading consists of the abbreviation of the Unicode category followed by a colon and the proper heading example text enclosed by the character "`x`" for better visibility of the slugified heading.
 
-* the original Markdown string of the header where between 2 consecutive characters a space is inserted for easier reading of the heading string and by
+The heading is followed by 
+
+* a short description of the Unicode category,
+* the original Markdown string of the header where a space is inserted between 2 consecutive characters for easier reading of the heading example text,
+* the slugify rule used for the given category,
 * the slugified form of the heading.
 
-An "`x`" is added as leading and trailing character for better visualisation of the proper example string.
+Examples for Unicode categories starting with "`X`" are added to demonstrate the [preprocessing steps][prprocess].
 
 http://www.unicode.org/notes/tn36/#Data
 
@@ -118,6 +149,7 @@ https://www.unicode.org/reports/tr44/#UCD_in_XML
 https://unicodeplus.com/category  character list per category
 
 https://unicodebook.readthedocs.io/definitions.html
+
 
 ### Ll: xabcßàäçèìřглнёաենրւևx
             
@@ -146,13 +178,6 @@ https://unicodebook.readthedocs.io/definitions.html
 * MD heading (spaced): `x A Á Ä Ç Č Я Ե Ω 𝔊 x`
 * Slugify rule: ascii to lower
 * Slugified: `user-content-lu-xaÁÄÇČЯԵΩ𝔊x`
-
-### Mn: xàáâãx
-            
-* UCD category: Nonspacing mark
-* MD heading (spaced): `x a ̀ a ́ a ̂ a ̃ x`
-* Slugify rule: no change
-* Slugified: `user-content-mn-xàáâãx`
 
 ### Nd: x01234𝟓𝟘0٠١٢٣٤٥٦x
             
@@ -231,13 +256,6 @@ https://unicodebook.readthedocs.io/definitions.html
 * Slugify rule: all dropped
 * Slugified: `user-content-sc-xx`
 
-### Sk: x¨🏼^˂˃˄˅x
-            
-* UCD category: Symbol (Modifier)
-* MD heading (spaced): `x ¨ 🏼 ^ ˂ ˃ ˄ ˅ x`
-* Slugify rule: all dropped
-* Slugified: `user-content-sk-xx`
-
 ### Sm: x+<=>|→⇔∈℘⅀∀∃∄∆∇∉x
             
 * UCD category: Symbol (Math)
@@ -263,21 +281,21 @@ https://unicodebook.readthedocs.io/definitions.html
             
 * UCD category: Markdown image link (no UCD cat.)
 * MD heading (spaced): `x M a r k d o w n   i m a g e   l i n k :   ! [ I m a g e   t e x t ] ( i m a g e s / D o c G i s I t e m s W p t / E d i t D e t a i l s . p n g   " h e a d i n g   i m a g e " ) x`
-* Slugify rule: preprocess image link
+* Slugify rule: drop imagage link completely
 * Slugified: `user-content-xb-xmarkdown-image-link-x`
 
 ### Xc: xURL in heading: http://www.gdal.org/x
             
 * UCD category: URL in heading (no UCD cat.)
 * MD heading (spaced): `x U R L   i n   h e a d i n g :   h t t p : / / w w w . g d a l . o r g / x`
-* Slugify rule: preprocess URL
+* Slugify rule: use slugify rules for characters
 * Slugified: `user-content-xc-xurl-in-heading-httpwwwgdalorgx`
 
 ### Xd: xMarkdown link: [Link text](http://www.gdal.org/ "GDAL link")x
             
 * UCD category: Markdown link (no UCD cat.)
 * MD heading (spaced): `x M a r k d o w n   l i n k :   [ L i n k   t e x t ] ( h t t p : / / w w w . g d a l . o r g /   " G D A L   l i n k " ) x`
-* Slugify rule: preprocess Markdown link
+* Slugify rule: keep link text only
 * Slugified: `user-content-xd-xmarkdown-link-link-textx`
 
 ### Xg: x:smile: :heart_eyes: :wink: :expressionless: :scream: :rage: :pensive:x
@@ -298,38 +316,35 @@ https://unicodebook.readthedocs.io/definitions.html
 
 ## Links to heading examples
 
-* (Ll)[Ll]
-* (Lo)[Lo]
-* (Lt)[Lt]
-* (Lu)[Lu]
-* (Mn)[Mn]
-* (Nd)[Nd]
-* (Nl)[Nl]
-* (No)[No]
-* (Pc)[Pc]
-* (Pd)[Pd]
-* (Pe)[Pe]
-* (Pf)[Pf]
-* (Pi)[Pi]
-* (Po)[Po]
-* (Ps)[Ps]
-* (Sc)[Sc]
-* (Sk)[Sk]
-* (Sm)[Sm]
-* (So)[So]
-* (Xa)[Xa]
-* (Xb)[Xb]
-* (Xc)[Xc]
-* (Xd)[Xd]
-* (Xg)[Xg]
-* (Zs)[Zs]
+* [Ll: Lowercase letters][Ll]
+* [Lo: Other letters][Lo]
+* [Lt: Titlecase letters][Lt]
+* [Lu: Uppercase letter][Lu]
+* [Nd: Decimal digits][Nd]
+* [Nl: Number (letter)][Nl]
+* [No: Number (Other)][No]
+* [Pc: Punctuation (connector)][Pc]
+* [Pd: Punctuation (Dash)][Pd]
+* [Pe: Punctuation, (Close)][Pe]
+* [Pf: Punctuation (Final quote)][Pf]
+* [Pi: Punctuation (Initial quote)][Pi]
+* [Po: Punctuation (Other)][Po]
+* [Ps: Punctuation (Open)][Ps]
+* [Sc: Symbol (Currency)][Sc]
+* [Sm: Symbol (Math)][Sm]
+* [So: Symbol (Other)][So]
+* [Xa: Markdown highlighting (no UCD cat.)][Xa]
+* [Xb: Markdown image link (no UCD cat.)][Xb]
+* [Xc: URL in heading (no UCD cat.)][Xc]
+* [Xd: Markdown link (no UCD cat.)][Xd]
+* [Xg: Emoji shortcodes (no UCD cat.)][Xg]
+* [Zs: Space, Separator][Zs]
 
 
 [Ll]: #user-content-ll-xabcßàäçèìřглнёաենրւևx
 [Lo]: #user-content-lo-xºשׂאשሙሌ度ǂǃٮٯx
 [Lt]: #user-content-lt-xᾏǅǈǋx
 [Lu]: #user-content-lu-xaÁÄÇČЯԵΩ𝔊x
-[Mn]: #user-content-mn-xàáâãx
 [Nd]: #user-content-nd-x01234𝟓𝟘0٠١٢٣٤٥٦x
 [Nl]: #user-content-nl-xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx
 [No]: #user-content-no-xx
@@ -341,7 +356,6 @@ https://unicodebook.readthedocs.io/definitions.html
 [Po]: #user-content-po-xx
 [Ps]: #user-content-ps-xx
 [Sc]: #user-content-sc-xx
-[Sk]: #user-content-sk-xx
 [Sm]: #user-content-sm-xx
 [So]: #user-content-so-xx
 [Xa]: #user-content-xa-xmarkdown-highlighting-italic-and-bold-and-code-in-headingx
@@ -350,19 +364,3 @@ https://unicodebook.readthedocs.io/definitions.html
 [Xd]: #user-content-xd-xmarkdown-link-link-textx
 [Xg]: #user-content-xg-xsmile-heart_eyes-wink-expressionless-scream-rage-pensivex
 [Zs]: #user-content-zs-x--x
-
-
-
-
-[ucd_classes]:  http://www.unicode.org/reports/tr44/#General_Category_Values               "Description of Unicode categories"
-[ucd_classes1]: http://www.unicode.org/notes/tn36/#Data                                    "Description of Unicode categories"
-
-[atx_format]:   https://google.github.io/styleguide/docguide/style.html#atx-style-headings "Atx heading format"
-
-[emojis1]:      https://api.github.com/emojis                                              "Emoji shortcodes"
-[emojis2]:      https://emojipedia.org/github                                              "Emoji shortcodes"
-
-[rules]:        #user-content-slugify-rules-for-characters
-[extoc]:        #user-content-links-to-heading-examples
-   
-[catlu]:        #user-content-.....   
