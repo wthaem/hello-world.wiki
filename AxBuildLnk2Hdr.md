@@ -39,13 +39,14 @@ Slugify rules found on the Internet are typically formulated for headings consis
 In the QMS Wiki the following rules for headings should be observed:
 
 * There should be exactly one heading on the top level (with exactly one "`#`").
-* Headings should be unique on a Wiki page.
+* Headings (and slugified headings) should be unique on a Wiki page.
 * There should be a newline before and after the heading line.
 * The first character in a heading line should be a "`#`".
 * The "`#`" markers should not be interrupted by spaces.
 * The "`#`" marker should be followed by at least one space.
 * The "`#`" marker should not be at the end of a heading.
-* Special formatting, emojis, and images should be avoided in headings.
+* Special formatting, emojis as Unicode characters, and images should be avoided in headings.
+* [Emoji shortcodes][emojis3] are not allowed in QMS Wiki pages and, thus, not in headings. For more information compare section [Emojis][].
 
 **Remark:** Not all QMS Wiki pages comply with these restrictions. 
 
@@ -59,7 +60,7 @@ In the QMS Wiki the following rules for headings should be observed:
 ## Preprocessing rules
 
 * *Bold, italic, code in heading:* Remove Markdown format markers "`**, *, _`".
-* *Multiple spaces in heading:* Replace several consecutive spaces by one.
+* *Multiple spaces in heading:* Replace several consecutive spaces with one.
 * *URL in heading:* Use [slugify rules for characters][rules].
 * *Link in heading:* Replace "`[text1](text2)`" or "`[text1][ref]`" with "`text1`".
 * *Image link in heading:* Remove '`![text1](text2 "text3")`' or '`![text1][ref]`'.
@@ -73,7 +74,7 @@ The following table describes how characters belonging to frequently used Unicod
 **Remarks:** 
 
 * The meaning of the Unicode category abbreviations can be found [here][ucd_classes] and [here][ucd_classes1].
-* In some cases the Unicode name of the character is shown to avoid ambiguity.
+* In some cases, the Unicode name of the character is shown to avoid ambiguity.
 * *ASCII* in the following table means any character in the range between "`A`" and "`Z`".
 
 
@@ -100,16 +101,11 @@ The following table describes how characters belonging to frequently used Unicod
 
 ## Emojis
 
-Emojis can be part of a heading. Some of them can be inserted with the help of emoji shortcodes, i.e. text strings with a leading and a trailing colon. *Example:* instead of the "`😍`" emoji unicode character the shortcode `:heart_eyes:` (:heart_eyes:) can be used.
+Emojis in form of Unicode characters can be part of a heading. Some of them can also be inserted with the help of [emoji shortcodes][emojis1], i.e. text strings with a leading and a trailing colon. *Example:* instead of the "`😍`" emoji Unicode character the shortcode `:heart_eyes:` (:heart_eyes:) can be used. **Such a use of emoji shortcuts is not supported in the QMS Wiki pages**. **Reason:** QMS Wiki pages are used in the QMS offline help, too. The Markdown-to-HTML converter used for the generation of offline HTML pages is not yet capable of handling emoji shortcodes.
 
-Emoji shortcode lists for Github can be found [here][emojis1] and [here][emojis2].
 
-If an emoji shortcode is part of a heading, then each character of this shortcode is slugified as described in section ["Slugify rules for characters"][rules].
-
-Some emoji-related links:
-
-* Github emoji cheat sheet: https://github.com/ikatyang/emoji-cheat-sheet#smileys--emotion
-* Complete list of Github markdown emoji markup: https://gist.github.com/rxaviers/7360908
+[emojicheatsheet]: https://github.com/ikatyang/emoji-cheat-sheet#smileys--emotion
+[emojilist]:       https://gist.github.com/rxaviers/7360908
 
 
 [gdal]:         http://www.gdal.org/ "GDAL referenced link"
@@ -123,11 +119,13 @@ Some emoji-related links:
 
 [emojis1]:      https://api.github.com/emojis                                              "Emoji shortcodes"
 [emojis2]:      https://emojipedia.org/github                                              "Emoji shortcodes"
+[emojis3]:       https://emojipedia.org/shortcodes                                          "Definition of emoji shortcode"
 
 [rules]:        #user-content-slugify-rules-for-characters
 [purpose]:      #user-content-purpose
 [preprocess]:   #user-content-preprocessing-rules
 [headinglinks]: #user-content-links-to-heading-examples
+[emojis]:       #user-content-emojis
 
 ## Heading examples
 
@@ -149,221 +147,8 @@ A [list of links to heading examples][headinglinks] can be used to check the val
 Some information about Unicode can be found in the following links:
 
 * General Unicode information: https://unicodebook.readthedocs.io/unicode.html
-* Categorisation of Unicode characters: http://www.unicode.org/notes/tn36/
+* Categorization of Unicode characters: http://www.unicode.org/notes/tn36/
 * General category values: http://www.unicode.org/reports/tr44/#General_Category_Values
 * Characters in a category: https://unicodeplus.com/category
 
 
-### Ll: xabcßàäçèìřглнёաենրւևx
-            
-* UCD category: Lowercase letter
-* MD heading (spaced): `x a b c ß à ä ç è ì ř г л н ё ա ե ն ր ւ և x`
-* Slugify rule: no change
-* Slugified: `#user-content-ll-xabcßàäçèìřглнёաենրւևx`
-
-### Lo: xºשׂאשሙሌ度ǂǃٮٯx
-            
-* UCD category: Other letter
-* MD heading (spaced): `x º שׂ א ש ሙ ሌ 度 ǂ ǃ ٮ ٯ x`
-* Slugify rule: no change
-* Slugified: `#user-content-lo-xºשׂאשሙሌ度ǂǃٮٯx`
-
-### Lt: xᾏǅǈǋx
-            
-* UCD category: Titlecase letter
-* MD heading (spaced): `x ᾏ ǅ ǈ ǋ x`
-* Slugify rule: no change
-* Slugified: `#user-content-lt-xᾏǅǈǋx`
-
-### Lu: xAÁÄÇČЯԵΩ𝔊x
-            
-* UCD category: Uppercase letter
-* MD heading (spaced): `x A Á Ä Ç Č Я Ե Ω 𝔊 x`
-* Slugify rule: ascii to lower
-* Slugified: `#user-content-lu-xaÁÄÇČЯԵΩ𝔊x`
-
-### Nd: x01234𝟓𝟘0٠١٢٣٤٥٦x
-            
-* UCD category: Decimal digit
-* MD heading (spaced): `x 0 1 2 3 4 𝟓 𝟘 0 ٠ ١ ٢ ٣ ٤ ٥ ٦ x`
-* Slugify rule: no change
-* Slugified: `#user-content-nd-x01234𝟓𝟘0٠١٢٣٤٥٦x`
-
-### Nl: xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx
-            
-* UCD category: Number (letter)
-* MD heading (spaced): `x Ⅷ ⅲ ⅷ Ⅰ Ⅱ Ⅲ Ⅳ Ⅴ Ⅵ Ⅶ x`
-* Slugify rule: no change
-* Slugified: `#user-content-nl-xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx`
-
-### No: x²³¾፲₄⑥⑵¼½¾⁰⁴⁵⁶⁷⁸⁹x
-            
-* UCD category: Number (Other)
-* MD heading (spaced): `x ² ³ ¾ ፲ ₄ ⑥ ⑵ ¼ ½ ¾ ⁰ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ x`
-* Slugify rule: all dropped
-* Slugified: `#user-content-no-xx`
-
-### Pc: x__x
-            
-* UCD category: Punctuation (connector)
-* MD heading (spaced): `x _ _ x`
-* Slugify rule: no change
-* Slugified: `#user-content-pc-x__x`
-
-### Pd: x-־᐀᠆‐‑x
-            
-* UCD category: Punctuation (Dash)
-* MD heading (spaced): `x - ־ ᐀ ᠆ ‐ ‑ x`
-* Slugify rule: all but hyphen dropped
-* Slugified: `#user-content-pd-x-x`
-
-### Pe: x)])]}⌉⌋〉❩❫❭❯❱❳❵⟧⟩⟫x
-            
-* UCD category: Punctuation, (Close)
-* MD heading (spaced): `x ) ] ) ] } ⌉ ⌋ 〉 ❩ ❫ ❭ ❯ ❱ ❳ ❵ ⟧ ⟩ ⟫ x`
-* Slugify rule: all dropped
-* Slugified: `#user-content-pe-xx`
-
-### Pf: x»’”⸡x
-            
-* UCD category: Punctuation (Final quote)
-* MD heading (spaced): `x » ’ ” ⸡ x`
-* Slugify rule: all dropped
-* Slugified: `#user-content-pf-xx`
-
-### Pi: x««‘‛“‟‹x
-            
-* UCD category: Punctuation (Initial quote)
-* MD heading (spaced): `x « « ‘ ‛ “ ‟ ‹ x`
-* Slugify rule: all dropped
-* Slugified: `#user-content-pi-xx`
-
-### Po: x!"#%&',./:;?@\¡¿**!"#%x
-            
-* UCD category: Punctuation (Other)
-* MD heading (spaced): `x ! " # % & ' , . / : ; ? @ \ ¡ ¿ * * ! " # % x`
-* Slugify rule: all dropped
-* Slugified: `#user-content-po-xx`
-
-### Ps: x([([{⌈⌊〈❨❪❬❮❰❲❴⟦⟨⟪⟬⟮⦃⦅x
-            
-* UCD category: Punctuation (Open)
-* MD heading (spaced): `x ( [ ( [ { ⌈ ⌊ 〈 ❨ ❪ ❬ ❮ ❰ ❲ ❴ ⟦ ⟨ ⟪ ⟬ ⟮ ⦃ ⦅ x`
-* Slugify rule: all dropped
-* Slugified: `#user-content-ps-xx`
-
-### Sc: x£₤€₽￥$¢£¤¥֏x
-            
-* UCD category: Symbol (Currency)
-* MD heading (spaced): `x £ ₤ € ₽ ￥ $ ¢ £ ¤ ¥ ֏ x`
-* Slugify rule: all dropped
-* Slugified: `#user-content-sc-xx`
-
-### Sm: x+<=>|→⇔∈℘⅀∀∃∄∆∇∉x
-            
-* UCD category: Symbol (Math)
-* MD heading (spaced): `x + < = > | → ⇔ ∈ ℘ ⅀ ∀ ∃ ∄ ∆ ∇ ∉ x`
-* Slugify rule: all dropped
-* Slugified: `#user-content-sm-xx`
-
-### So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚🌈🏳x
-            
-* UCD category: Symbol (Other)
-* MD heading (spaced): `x © ™ ↘ ⇨ ⏻ ► ⚙ ✔ ✘ 𝄞 👍 😁 😩 🚚 🌈 🏳 x`
-* Slugify rule: all dropped
-* Slugified: `#user-content-so-xx`
-
-### Xa: xMarkdown highlighting: _Italic_ and **bold** and `code` in headingx
-            
-* UCD category: Markdown highlighting (no UCD cat.)
-* MD heading (spaced): `x M a r k d o w n   h i g h l i g h t i n g :   _ I t a l i c _   a n d   * * b o l d * *   a n d   ` c o d e `   i n   h e a d i n g x`
-* Slugify rule: remove format markers
-* Slugified: `#user-content-xa-xmarkdown-highlighting-italic-and-bold-and-code-in-headingx`
-
-### Xb: xMarkdown image link: ![Image text](images/DocGisItemsWpt/EditDetails.png "heading image") or ![Reference image text][refimg]x
-            
-* UCD category: Markdown image link (no UCD cat.)
-* MD heading (spaced): `x M a r k d o w n   i m a g e   l i n k :   ! [ I m a g e   t e x t ] ( i m a g e s / D o c G i s I t e m s W p t / E d i t D e t a i l s . p n g   " h e a d i n g   i m a g e " )   o r   ! [ R e f e r e n c e   i m a g e   t e x t ] [ r e f i m g ] x`
-* Slugify rule: drop image link completely
-* Slugified: `#user-content-xb-xmarkdown-image-link--or-x`
-
-### Xc: xURL in heading: http://www.gdal.org/x
-            
-* UCD category: URL in heading (no UCD cat.)
-* MD heading (spaced): `x U R L   i n   h e a d i n g :   h t t p : / / w w w . g d a l . o r g / x`
-* Slugify rule: use slugify rules for characters
-* Slugified: `#user-content-xc-xurl-in-heading-httpwwwgdalorgx`
-
-### Xd: xMarkdown link: [Link text](http://www.gdal.org/ "GDAL link") or [Reference link text][gdal] x
-            
-* UCD category: Markdown link (no UCD cat.)
-* MD heading (spaced): `x M a r k d o w n   l i n k :   [ L i n k   t e x t ] ( h t t p : / / w w w . g d a l . o r g /   " G D A L   l i n k " )   o r   [ R e f e r e n c e   l i n k   t e x t ] [ g d a l ]   x`
-* Slugify rule: keep link text only
-* Slugified: `#user-content-xd-xmarkdown-link-link-text-or-reference-link-text-x`
-
-### Xg: x:smile: :heart_eyes: :wink: :expressionless: :scream: :rage: :pensive:x
-            
-* UCD category: Emoji shortcode (no UCD cat.)
-* MD heading (spaced): `x : s m i l e :   : h e a r t _ e y e s :   : w i n k :   : e x p r e s s i o n l e s s :   : s c r e a m :   : r a g e :   : p e n s i v e : x`
-* Slugify rule: use slugify rules for characters
-* Slugified: `#user-content-xg-xsmile-heart_eyes-wink-expressionless-scream-rage-pensivex`
-
-### Zs: x  x
-            
-* UCD category: Space, Separator
-* MD heading (spaced): `x     x`
-* Slugify rule: replace by hyphen
-* Slugified: `#user-content-zs-x--x`
-
-
-
-## Links to heading examples
-
-* [Ll: Lowercase letter][Ll]
-* [Lo: Other letter][Lo]
-* [Lt: Titlecase letter][Lt]
-* [Lu: Uppercase letter][Lu]
-* [Nd: Decimal digit][Nd]
-* [Nl: Number (letter)][Nl]
-* [No: Number (Other)][No]
-* [Pc: Punctuation (connector)][Pc]
-* [Pd: Punctuation (Dash)][Pd]
-* [Pe: Punctuation, (Close)][Pe]
-* [Pf: Punctuation (Final quote)][Pf]
-* [Pi: Punctuation (Initial quote)][Pi]
-* [Po: Punctuation (Other)][Po]
-* [Ps: Punctuation (Open)][Ps]
-* [Sc: Symbol (Currency)][Sc]
-* [Sm: Symbol (Math)][Sm]
-* [So: Symbol (Other)][So]
-* [Xa: Markdown highlighting (no UCD cat.)][Xa]
-* [Xb: Markdown image link (no UCD cat.)][Xb]
-* [Xc: URL in heading (no UCD cat.)][Xc]
-* [Xd: Markdown link (no UCD cat.)][Xd]
-* [Xg: Emoji shortcode (no UCD cat.)][Xg]
-* [Zs: Space, Separator][Zs]
-
-
-[Ll]: #user-content-ll-xabcßàäçèìřглнёաենրւևx
-[Lo]: #user-content-lo-xºשׂאשሙሌ度ǂǃٮٯx
-[Lt]: #user-content-lt-xᾏǅǈǋx
-[Lu]: #user-content-lu-xaÁÄÇČЯԵΩ𝔊x
-[Nd]: #user-content-nd-x01234𝟓𝟘0٠١٢٣٤٥٦x
-[Nl]: #user-content-nl-xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx
-[No]: #user-content-no-xx
-[Pc]: #user-content-pc-x__x
-[Pd]: #user-content-pd-x-x
-[Pe]: #user-content-pe-xx
-[Pf]: #user-content-pf-xx
-[Pi]: #user-content-pi-xx
-[Po]: #user-content-po-xx
-[Ps]: #user-content-ps-xx
-[Sc]: #user-content-sc-xx
-[Sm]: #user-content-sm-xx
-[So]: #user-content-so-xx
-[Xa]: #user-content-xa-xmarkdown-highlighting-italic-and-bold-and-code-in-headingx
-[Xb]: #user-content-xb-xmarkdown-image-link--or-x
-[Xc]: #user-content-xc-xurl-in-heading-httpwwwgdalorgx
-[Xd]: #user-content-xd-xmarkdown-link-link-text-or-reference-link-text-x
-[Xg]: #user-content-xg-xsmile-heart_eyes-wink-expressionless-scream-rage-pensivex
-[Zs]: #user-content-zs-x--x
