@@ -152,3 +152,207 @@ Some information about Unicode can be found in the following links:
 * Characters in a category: https://unicodeplus.com/category
 
 
+### Ll: xabcßàäçèìřглнёաենրւևx
+            
+* UCD category: Lowercase letter
+* MD heading (spaced): `x a b c ß à ä ç è ì ř г л н ё ա ե ն ր ւ և x`
+* Slugify rule: no change
+* Slugified: `#user-content-ll-xabcßàäçèìřглнёաենրւևx`
+
+### Lo: xºשׂאשሙሌ度ǂǃٮٯx
+            
+* UCD category: Other letter
+* MD heading (spaced): `x º שׂ א ש ሙ ሌ 度 ǂ ǃ ٮ ٯ x`
+* Slugify rule: no change
+* Slugified: `#user-content-lo-xºשׂאשሙሌ度ǂǃٮٯx`
+
+### Lt: xᾏǅǈǋx
+            
+* UCD category: Titlecase letter
+* MD heading (spaced): `x ᾏ ǅ ǈ ǋ x`
+* Slugify rule: no change
+* Slugified: `#user-content-lt-xᾏǅǈǋx`
+
+### Lu: xAÁÄÇČЯԵΩ𝔊x
+            
+* UCD category: Uppercase letter
+* MD heading (spaced): `x A Á Ä Ç Č Я Ե Ω 𝔊 x`
+* Slugify rule: ASCII to lower
+* Slugified: `#user-content-lu-xaÁÄÇČЯԵΩ𝔊x`
+
+### Nd: x01234𝟓𝟘0٠١٢٣٤٥٦x
+            
+* UCD category: Decimal digit
+* MD heading (spaced): `x 0 1 2 3 4 𝟓 𝟘 0 ٠ ١ ٢ ٣ ٤ ٥ ٦ x`
+* Slugify rule: no change
+* Slugified: `#user-content-nd-x01234𝟓𝟘0٠١٢٣٤٥٦x`
+
+### Nl: xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx
+            
+* UCD category: Number (letter)
+* MD heading (spaced): `x Ⅷ ⅲ ⅷ Ⅰ Ⅱ Ⅲ Ⅳ Ⅴ Ⅵ Ⅶ x`
+* Slugify rule: no change
+* Slugified: `#user-content-nl-xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx`
+
+### No: x²³¾፲₄⑥⑵¼½¾⁰⁴⁵⁶⁷⁸⁹x
+            
+* UCD category: Number (Other)
+* MD heading (spaced): `x ² ³ ¾ ፲ ₄ ⑥ ⑵ ¼ ½ ¾ ⁰ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ x`
+* Slugify rule: all dropped
+* Slugified: `#user-content-no-xx`
+
+### Pc: x__x
+            
+* UCD category: Punctuation (connector)
+* MD heading (spaced): `x _ _ x`
+* Slugify rule: no change
+* Slugified: `#user-content-pc-x__x`
+
+### Pd: x-־᐀᠆‐‑x
+            
+* UCD category: Punctuation (Dash)
+* MD heading (spaced): `x - ־ ᐀ ᠆ ‐ ‑ x`
+* Slugify rule: all but hyphen dropped
+* Slugified: `#user-content-pd-x-x`
+
+### Pe: x)])]}⌉⌋〉❩❫❭❯❱❳❵⟧⟩⟫x
+            
+* UCD category: Punctuation, (Close)
+* MD heading (spaced): `x ) ] ) ] } ⌉ ⌋ 〉 ❩ ❫ ❭ ❯ ❱ ❳ ❵ ⟧ ⟩ ⟫ x`
+* Slugify rule: all dropped
+* Slugified: `#user-content-pe-xx`
+
+### Pf: x»’”⸡x
+            
+* UCD category: Punctuation (Final quote)
+* MD heading (spaced): `x » ’ ” ⸡ x`
+* Slugify rule: all dropped
+* Slugified: `#user-content-pf-xx`
+
+### Pi: x««‘‛“‟‹x
+            
+* UCD category: Punctuation (Initial quote)
+* MD heading (spaced): `x « « ‘ ‛ “ ‟ ‹ x`
+* Slugify rule: all dropped
+* Slugified: `#user-content-pi-xx`
+
+### Po: x!"#%&',./:;?@\¡¿**!"#%x
+            
+* UCD category: Punctuation (Other)
+* MD heading (spaced): `x ! " # % & ' , . / : ; ? @ \ ¡ ¿ * * ! " # % x`
+* Slugify rule: all dropped
+* Slugified: `#user-content-po-xx`
+
+### Ps: x([([{⌈⌊〈❨❪❬❮❰❲❴⟦⟨⟪⟬⟮⦃⦅x
+            
+* UCD category: Punctuation (Open)
+* MD heading (spaced): `x ( [ ( [ { ⌈ ⌊ 〈 ❨ ❪ ❬ ❮ ❰ ❲ ❴ ⟦ ⟨ ⟪ ⟬ ⟮ ⦃ ⦅ x`
+* Slugify rule: all dropped
+* Slugified: `#user-content-ps-xx`
+
+### Sc: x£₤€₽￥$¢£¤¥֏x
+            
+* UCD category: Symbol (Currency)
+* MD heading (spaced): `x £ ₤ € ₽ ￥ $ ¢ £ ¤ ¥ ֏ x`
+* Slugify rule: all dropped
+* Slugified: `#user-content-sc-xx`
+
+### Sm: x+<=>|→⇔∈℘⅀∀∃∄∆∇∉x
+            
+* UCD category: Symbol (Math)
+* MD heading (spaced): `x + < = > | → ⇔ ∈ ℘ ⅀ ∀ ∃ ∄ ∆ ∇ ∉ x`
+* Slugify rule: all dropped
+* Slugified: `#user-content-sm-xx`
+
+### So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚🌈🏳x
+            
+* UCD category: Symbol (Other)
+* MD heading (spaced): `x © ™ ↘ ⇨ ⏻ ► ⚙ ✔ ✘ 𝄞 👍 😁 😩 🚚 🌈 🏳 x`
+* Slugify rule: all dropped
+* Slugified: `#user-content-so-xx`
+
+### Xa: xMarkdown highlighting: _Italic_ and **bold** and `code` in headingx
+            
+* UCD category: Markdown highlighting (no UCD cat.)
+* MD heading (spaced): `x M a r k d o w n   h i g h l i g h t i n g :   _ I t a l i c _   a n d   * * b o l d * *   a n d   ` c o d e `   i n   h e a d i n g x`
+* Slugify rule: remove format markers
+* Slugified: `#user-content-xa-xmarkdown-highlighting-italic-and-bold-and-code-in-headingx`
+
+### Xb: xMarkdown image link: ![Image text](images/DocGisItemsWpt/EditDetails.png "heading image") or ![Reference image text][refimg]x
+            
+* UCD category: Markdown image link (no UCD cat.)
+* MD heading (spaced): `x M a r k d o w n   i m a g e   l i n k :   ! [ I m a g e   t e x t ] ( i m a g e s / D o c G i s I t e m s W p t / E d i t D e t a i l s . p n g   " h e a d i n g   i m a g e " )   o r   ! [ R e f e r e n c e   i m a g e   t e x t ] [ r e f i m g ] x`
+* Slugify rule: completely drop image link
+* Slugified: `#user-content-xb-xmarkdown-image-link--or-x`
+
+### Xc: xURL in heading: http://www.gdal.org/x
+            
+* UCD category: URL in heading (no UCD cat.)
+* MD heading (spaced): `x U R L   i n   h e a d i n g :   h t t p : / / w w w . g d a l . o r g / x`
+* Slugify rule: use slugify rules for characters
+* Slugified: `#user-content-xc-xurl-in-heading-httpwwwgdalorgx`
+
+### Xd: xMarkdown link: [Link text](http://www.gdal.org/ "GDAL link") or [Reference link text][gdal] x
+            
+* UCD category: Markdown link (no UCD cat.)
+* MD heading (spaced): `x M a r k d o w n   l i n k :   [ L i n k   t e x t ] ( h t t p : / / w w w . g d a l . o r g /   " G D A L   l i n k " )   o r   [ R e f e r e n c e   l i n k   t e x t ] [ g d a l ]   x`
+* Slugify rule: keep link text only
+* Slugified: `#user-content-xd-xmarkdown-link-link-text-or-reference-link-text-x`
+
+### Zs: x  x
+            
+* UCD category: Space, Separator
+* MD heading (spaced): `x     x`
+* Slugify rule: replace by hyphen
+* Slugified: `#user-content-zs-x--x`
+
+
+
+## Links to heading examples
+
+* [Ll: Lowercase letter][Ll]
+* [Lo: Other letter][Lo]
+* [Lt: Titlecase letter][Lt]
+* [Lu: Uppercase letter][Lu]
+* [Nd: Decimal digit][Nd]
+* [Nl: Number (letter)][Nl]
+* [No: Number (Other)][No]
+* [Pc: Punctuation (connector)][Pc]
+* [Pd: Punctuation (Dash)][Pd]
+* [Pe: Punctuation, (Close)][Pe]
+* [Pf: Punctuation (Final quote)][Pf]
+* [Pi: Punctuation (Initial quote)][Pi]
+* [Po: Punctuation (Other)][Po]
+* [Ps: Punctuation (Open)][Ps]
+* [Sc: Symbol (Currency)][Sc]
+* [Sm: Symbol (Math)][Sm]
+* [So: Symbol (Other)][So]
+* [Xa: Markdown highlighting (no UCD cat.)][Xa]
+* [Xb: Markdown image link (no UCD cat.)][Xb]
+* [Xc: URL in heading (no UCD cat.)][Xc]
+* [Xd: Markdown link (no UCD cat.)][Xd]
+* [Zs: Space, Separator][Zs]
+
+
+[Ll]: #user-content-ll-xabcßàäçèìřглнёաենրւևx
+[Lo]: #user-content-lo-xºשׂאשሙሌ度ǂǃٮٯx
+[Lt]: #user-content-lt-xᾏǅǈǋx
+[Lu]: #user-content-lu-xaÁÄÇČЯԵΩ𝔊x
+[Nd]: #user-content-nd-x01234𝟓𝟘0٠١٢٣٤٥٦x
+[Nl]: #user-content-nl-xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx
+[No]: #user-content-no-xx
+[Pc]: #user-content-pc-x__x
+[Pd]: #user-content-pd-x-x
+[Pe]: #user-content-pe-xx
+[Pf]: #user-content-pf-xx
+[Pi]: #user-content-pi-xx
+[Po]: #user-content-po-xx
+[Ps]: #user-content-ps-xx
+[Sc]: #user-content-sc-xx
+[Sm]: #user-content-sm-xx
+[So]: #user-content-so-xx
+[Xa]: #user-content-xa-xmarkdown-highlighting-italic-and-bold-and-code-in-headingx
+[Xb]: #user-content-xb-xmarkdown-image-link--or-x
+[Xc]: #user-content-xc-xurl-in-heading-httpwwwgdalorgx
+[Xd]: #user-content-xd-xmarkdown-link-link-text-or-reference-link-text-x
+[Zs]: #user-content-zs-x--x
