@@ -24,13 +24,13 @@
 
 ## Purpose
 
-Markdown-formatted Wiki pages consist of sections and subsections. Each section starts with a heading which in the QMS Wiki must be in the [atx format][atx_format], i.e. start with one or several consecutive "`#`" markers. 
+[Markdown-formatted Github Wiki][gfm] pages consist of sections and subsections. Each section starts with a heading which in the QMS Wiki must be in the [ATX format][atx_format], i.e. start with a sequence of "`#`" markers. 
 
-This page describes a set of rules for building correct Github-compatible links to headings (so-called slugify rules) for QMS Wiki pages. Slightly different rule sets may result in correct Github-compatible links, too.
+This page describes a set of rules for building correct Github-compatible links to headings (so-called *slugify rules*) for QMS Wiki pages. Slightly different rule sets may result in correct Github-compatible links, too.
 
 Slugify rules found on the Internet are typically formulated for headings consisting of ASCII characters only (English text). Such rules are not sufficient for handling headings in the QMS Wiki. The main reasons for this are non-ASCII characters and special Markdown formatting in headings.
 
-**Attention:** There are various renderers for Markdown pages (Firefox, Chrome, VSCode, Github API, ...). The slugifying rules for these renderers differ considerably as soon as non-ASCII characters are involved!
+**Attention:** There are various renderers for Markdown pages (Firefox, Chrome, VSCode, Github API, ...). The slugifying rules used in these renderers differ considerably as soon as non-ASCII characters are involved!
 
 
 
@@ -47,14 +47,14 @@ In the QMS Wiki the following rules for headings should be observed:
 * The "`#`" marker should not be at the end of a heading.
 * Special formatting, emojis, and images should be avoided in headings.
 
-As mentioned above, not all QMS Wiki pages comply to these restrictions. 
+**Remark:** Not all QMS Wiki pages comply with these restrictions. 
 
 ## General slugify procedure
 
-* Preprocess heading to remove properly special Markdown formatting (including the "`#`" markers).
-* Remove leading and trailing spaces from the cleaned heading.
-* Slugify each character of the cleaned heading. The necessary rules mainly depend on the Unicode category of a character.
-* Postprocess slugified heading by adding a necessary prefix.
+1. Preprocess heading to handle properly special Markdown formatting (including the "`#`" markers).
+1. Remove leading and trailing spaces from the cleaned heading.
+1. Slugify each character of the cleaned heading. The necessary rules depend on the [Unicode category][ucd_classes] of the character.
+1. Postprocess slugified heading by adding a necessary prefix.
 
 ## Preprocessing rules
 
@@ -73,16 +73,17 @@ The following table describes how characters belonging to frequently used Unicod
 **Remarks:** 
 
 * The meaning of the Unicode category abbreviations can be found [here][ucd_classes] and [here][ucd_classes1].
+* In some cases the Unicode name of the character is shown to avoid ambiguity.
 * *ASCII* in the following table means any character in the range between "`A`" and "`Z`".
 
 
 | Unicode categories | Rule | Example |
 |---------------|------|---------|
 | No, Pe, Pf, Pi, Po, Ps, Sc, Sm, So | drop character                           | 🚚 ⟹ , & ⟹ , |
-| Ll, Lo, Lt, Nd, Nl, Pc,            | character not changed                    | a ⟹ a, 3 ⟹ 3, ٣ ⟹ ٣, Ⅷ ⟹ Ⅷ |
+| Ll, Lo, Lt, Nd, Nl, Pc,            | character not changed                    | a ⟹ a, 3 ⟹ 3, ٣ ⟹ ٣, Ⅷ ⟹ Ⅷ (ROMAN NUMERAL EIGHT), _ ⟹ _ (LOW LINE),  ǅ ⟹ ǅ (LATIN CAPITAL LETTER D WITH SMALL LETTER Z WITH CARON)|
 | Lu                                 | if ASCII, then to lower else not changed | A ⟹ a, Ž ⟹ Ž, Я ⟹ Я |
-| Pd                                 | all but hyphen dropped                   | _ ⟹ _ |
-| Zs                                 | convert to hyphen                        | space ⟹ - |
+| Pd                                 | all but hyphen dropped                   | - ⟹ - (HYPHEN-MINUS)|
+| Zs                                 | convert to hyphen                        | space ⟹ - (HYPHEN-MINUS) |
 
 
 
@@ -103,7 +104,7 @@ Emojis can be part of a heading. Some of them can be inserted with the help of e
 
 Emoji shortcode lists for Github can be found [here][emojis1] and [here][emojis2].
 
-If an emoji shortcode is part of a heading, then each character of this shortcode is slugified as described in section ["Slugify rules for characters"][rules]
+If an emoji shortcode is part of a heading, then each character of this shortcode is slugified as described in section ["Slugify rules for characters"][rules].
 
 Some emoji-related links:
 
@@ -111,11 +112,13 @@ Some emoji-related links:
 * Complete list of Github markdown emoji markup: https://gist.github.com/rxaviers/7360908
 
 
+[gdal]:         http://www.gdal.org/ "GDAL reference link"
 
 [ucd_classes]:  http://www.unicode.org/reports/tr44/#General_Category_Values               "Description of Unicode categories"
 [ucd_classes1]: http://www.unicode.org/notes/tn36/#Data                                    "Description of Unicode categories"
 
 [atx_format]:   https://google.github.io/styleguide/docguide/style.html#atx-style-headings "Atx heading format"
+[gfm]:          https://github.github.com/gfm                                              "GitHub Flavored Markdown Spec"
 
 [emojis1]:      https://api.github.com/emojis                                              "Emoji shortcodes"
 [emojis2]:      https://emojipedia.org/github                                              "Emoji shortcodes"
@@ -290,12 +293,12 @@ Some information about Unicode can be found in the following links:
 * Slugify rule: use slugify rules for characters
 * Slugified: `user-content-xc-xurl-in-heading-httpwwwgdalorgx`
 
-### Xd: xMarkdown link: [Link text](http://www.gdal.org/ "GDAL link")x
+### Xd: xMarkdown link: [Link text](http://www.gdal.org/ "GDAL link"), [Reference link text][gdal] x
             
 * UCD category: Markdown link (no UCD cat.)
-* MD heading (spaced): `x M a r k d o w n   l i n k :   [ L i n k   t e x t ] ( h t t p : / / w w w . g d a l . o r g /   " G D A L   l i n k " ) x`
+* MD heading (spaced): `x M a r k d o w n   l i n k :   [ L i n k   t e x t ] ( h t t p : / / w w w . g d a l . o r g /   " G D A L   l i n k " ) ,   [ R e f e r e n c e   l i n k   t e x t ] [ g d a l ]   x`
 * Slugify rule: keep link text only
-* Slugified: `user-content-xd-xmarkdown-link-link-textx`
+* Slugified: `user-content-xd-xmarkdown-link-link-text-reference-link-textgdal-x`
 
 ### Xg: x:smile: :heart_eyes: :wink: :expressionless: :scream: :rage: :pensive:x
             
@@ -360,6 +363,6 @@ Some information about Unicode can be found in the following links:
 [Xa]: #user-content-xa-xmarkdown-highlighting-italic-and-bold-and-code-in-headingx
 [Xb]: #user-content-xb-xmarkdown-image-link-x
 [Xc]: #user-content-xc-xurl-in-heading-httpwwwgdalorgx
-[Xd]: #user-content-xd-xmarkdown-link-link-textx
+[Xd]: #user-content-xd-xmarkdown-link-link-text-reference-link-textgdal-x
 [Xg]: #user-content-xg-xsmile-heart_eyes-wink-expressionless-scream-rage-pensivex
 [Zs]: #user-content-zs-x--x
