@@ -298,7 +298,7 @@ Some information about Unicode can be found in the following links:
 * UCD category: Markdown link (no UCD cat.)
 * MD heading (spaced): `x M a r k d o w n   l i n k :   [ L i n k   t e x t ] ( h t t p : / / w w w . g d a l . o r g /   " G D A L   l i n k " ) ,   [ R e f e r e n c e   l i n k   t e x t ] [ g d a l ]   x`
 * Slugify rule: keep link text only
-* Slugified: `user-content-xd-xmarkdown-link-link-text-reference-link-textgdal-x`
+* Slugified: `user-content-xd-xmarkdown-link-link-text-reference-link-text-x`
 
 ### Xg: x:smile: :heart_eyes: :wink: :expressionless: :scream: :rage: :pensive:x
             
@@ -363,6 +363,6 @@ Some information about Unicode can be found in the following links:
 [Xa]: #user-content-xa-xmarkdown-highlighting-italic-and-bold-and-code-in-headingx
 [Xb]: #user-content-xb-xmarkdown-image-link-x
 [Xc]: #user-content-xc-xurl-in-heading-httpwwwgdalorgx
-[Xd]: #user-content-xd-xmarkdown-link-link-text-reference-link-textgdal-x
+[Xd]: #user-content-xd-xmarkdown-link-link-text-reference-link-text-x
 [Xg]: #user-content-xg-xsmile-heart_eyes-wink-expressionless-scream-rage-pensivex
 [Zs]: #user-content-zs-x--x
