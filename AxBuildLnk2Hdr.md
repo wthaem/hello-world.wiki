@@ -61,7 +61,7 @@ In the QMS Wiki the following rules for headings should be observed:
 * *Bold, italic, code in heading:* Remove Markdown format markers "`**, *, _`".
 * *Multiple spaces in heading:* Replace several consecutive spaces by one.
 * *URL in heading:* Use [slugify rules for characters][rules].
-* *Link in heading:* Replace "`[text1](text2)`" with "`text1`".
+* *Link in heading:* Replace "`[text1](text2)`" or "`[text1][ref]`" with "`text1`".
 * *Image link in heading:* Remove '`![text1](text2 "text3")`'.
 
 
@@ -112,7 +112,8 @@ Some emoji-related links:
 * Complete list of Github markdown emoji markup: https://gist.github.com/rxaviers/7360908
 
 
-[gdal]:         http://www.gdal.org/ "GDAL reference link"
+[gdal]:         http://www.gdal.org/ "GDAL referenced link"
+[refimg]:       images/DocGisItemsWpt/EditDetails.png "referenced heading image"
 
 [ucd_classes]:  http://www.unicode.org/reports/tr44/#General_Category_Values               "Description of Unicode categories"
 [ucd_classes1]: http://www.unicode.org/notes/tn36/#Data                                    "Description of Unicode categories"
@@ -279,12 +280,12 @@ Some information about Unicode can be found in the following links:
 * Slugify rule: remove format markers
 * Slugified: `user-content-xa-xmarkdown-highlighting-italic-and-bold-and-code-in-headingx`
 
-### Xb: xMarkdown image link: ![Image text](images/DocGisItemsWpt/EditDetails.png "heading image")x
+### Xb: xMarkdown image link: ![Image text](images/DocGisItemsWpt/EditDetails.png "heading image") or ![Reference image text][refimg]x
             
 * UCD category: Markdown image link (no UCD cat.)
-* MD heading (spaced): `x M a r k d o w n   i m a g e   l i n k :   ! [ I m a g e   t e x t ] ( i m a g e s / D o c G i s I t e m s W p t / E d i t D e t a i l s . p n g   " h e a d i n g   i m a g e " ) x`
+* MD heading (spaced): `x M a r k d o w n   i m a g e   l i n k :   ! [ I m a g e   t e x t ] ( i m a g e s / D o c G i s I t e m s W p t / E d i t D e t a i l s . p n g   " h e a d i n g   i m a g e " )   o r   ! [ R e f e r e n c e   i m a g e   t e x t ] [ r e f i m g ] x`
 * Slugify rule: drop imagage link completely
-* Slugified: `user-content-xb-xmarkdown-image-link-x`
+* Slugified: `user-content-xb-xmarkdown-image-link--or-x`
 
 ### Xc: xURL in heading: http://www.gdal.org/x
             
@@ -293,12 +294,12 @@ Some information about Unicode can be found in the following links:
 * Slugify rule: use slugify rules for characters
 * Slugified: `user-content-xc-xurl-in-heading-httpwwwgdalorgx`
 
-### Xd: xMarkdown link: [Link text](http://www.gdal.org/ "GDAL link"), [Reference link text][gdal] x
+### Xd: xMarkdown link: [Link text](http://www.gdal.org/ "GDAL link") or [Reference link text][gdal] x
             
 * UCD category: Markdown link (no UCD cat.)
-* MD heading (spaced): `x M a r k d o w n   l i n k :   [ L i n k   t e x t ] ( h t t p : / / w w w . g d a l . o r g /   " G D A L   l i n k " ) ,   [ R e f e r e n c e   l i n k   t e x t ] [ g d a l ]   x`
+* MD heading (spaced): `x M a r k d o w n   l i n k :   [ L i n k   t e x t ] ( h t t p : / / w w w . g d a l . o r g /   " G D A L   l i n k " )   o r   [ R e f e r e n c e   l i n k   t e x t ] [ g d a l ]   x`
 * Slugify rule: keep link text only
-* Slugified: `user-content-xd-xmarkdown-link-link-text-reference-link-text-x`
+* Slugified: `user-content-xd-xmarkdown-link-link-text-or-reference-link-text-x`
 
 ### Xg: x:smile: :heart_eyes: :wink: :expressionless: :scream: :rage: :pensive:x
             
@@ -361,8 +362,8 @@ Some information about Unicode can be found in the following links:
 [Sm]: #user-content-sm-xx
 [So]: #user-content-so-xx
 [Xa]: #user-content-xa-xmarkdown-highlighting-italic-and-bold-and-code-in-headingx
-[Xb]: #user-content-xb-xmarkdown-image-link-x
+[Xb]: #user-content-xb-xmarkdown-image-link--or-x
 [Xc]: #user-content-xc-xurl-in-heading-httpwwwgdalorgx
-[Xd]: #user-content-xd-xmarkdown-link-link-text-reference-link-text-x
+[Xd]: #user-content-xd-xmarkdown-link-link-text-or-reference-link-text-x
 [Xg]: #user-content-xg-xsmile-heart_eyes-wink-expressionless-scream-rage-pensivex
 [Zs]: #user-content-zs-x--x
