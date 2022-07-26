@@ -102,7 +102,7 @@ The following table describes how characters belonging to frequently used Unicod
 
 ## Emojis
 
-Emojis can be part of a heading. Here are a few examples: 😍, 🚚, 🌈, 🏳, 🏳️‍🌈, 🇩🇪, 🏴󠁧󠁢󠁷󠁬󠁳󠁿.
+Emojis can be part of a heading. Here are a few examples: 😍, 🚚, 🌈, 🏳, 🏳️‍🌈, 🇩🇪.
 
 
 Some of them can also be inserted with the help of [emoji shortcodes][emojis1], i.e. text strings with a leading and a trailing colon. *Example:* instead of the "`😍`" emoji the shortcode `:heart_eyes:` (:heart_eyes:) can be used. **Such a use of emoji shortcuts is not supported in QMS Wiki pages**. **Reason:** QMS Wiki pages are used in the QMS offline help, too. The Markdown-to-HTML converter used for the generation of offline HTML pages is not yet capable of handling emoji shortcodes.
@@ -122,7 +122,6 @@ These emojis are defined by several code points:
 
 * 🏳️‍🌈: WAVING WHITE FLAG + VARIATION SELECTOR-16 + ZERO WIDTH JOINER + RAINBOW, categories: So + Mn + Cf + So
 * 🇩🇪: Regional Indicator Symbol Letter D + Regional Indicator Symbol Letter E, categories: So + So
-* 🏴󠁧󠁢󠁷󠁬󠁳󠁿: WAVING BLACK FLAG + TAG LATIN SMALL LETTER G + TAG LATIN SMALL LETTER B + TAG LATIN SMALL LETTER W + TAG LATIN SMALL LETTER L + TAG LATIN SMALL LETTER S + CANCEL TAG, categories: So + Cf + Cf + Cf + Cf + Cf + Cf
 
 
 The described properties of emojis (and Unicode characters in general) can be found, e.g., on the [Internet][ucdplus].
