@@ -104,6 +104,9 @@ The following table describes how characters belonging to frequently used Unicod
 Emojis in form of Unicode characters can be part of a heading. Some of them can also be inserted with the help of [emoji shortcodes][emojis1], i.e. text strings with a leading and a trailing colon. *Example:* instead of the "`😍`" emoji Unicode character the shortcode `:heart_eyes:` (:heart_eyes:) can be used. **Such a use of emoji shortcuts is not supported in the QMS Wiki pages**. **Reason:** QMS Wiki pages are used in the QMS offline help, too. The Markdown-to-HTML converter used for the generation of offline HTML pages is not yet capable of handling emoji shortcodes.
 
 
+U+1F1EC U+1F1E7  🇩🇪 🇬🇧 🏴󠁧󠁢󠁳󠁣󠁴󠁿
+
+
 [emojicheatsheet]: https://github.com/ikatyang/emoji-cheat-sheet#smileys--emotion
 [emojilist]:       https://gist.github.com/rxaviers/7360908
 
