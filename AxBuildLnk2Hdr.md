@@ -102,32 +102,31 @@ The following table describes how characters belonging to frequently used Unicod
 
 ## Emojis
 
-Emojis can be part of a heading. Here are a few examples: 😍, 🚚, 🌈, 🏳, 🏳️‍🌈, 🇩🇪.
-
+Emojis can be part of a heading. Here are a few examples: 😍, 🚚, 🌈, 🏳, 🇪, 🏳️‍🌈, 🇩🇪.
 
 Some of them can also be inserted with the help of [emoji shortcodes][emojis1], i.e. text strings with a leading and a trailing colon. *Example:* instead of the "`😍`" emoji the shortcode `:heart_eyes:` (:heart_eyes:) can be used. **Such a use of emoji shortcuts is not supported in QMS Wiki pages**. **Reason:** QMS Wiki pages are used in the QMS offline help, too. The Markdown-to-HTML converter used for the generation of offline HTML pages is not yet capable of handling emoji shortcodes.
 
-Emojis are defined by one or several unicode characters (code points).
+Emojis are defined by one or several Unicode characters (code points). In the following the notion *code point* is preferred, because not all Unicode characters mentioned are visible ones.
 
 These emojis are defined by one code point:
 
-* 😍: Smiling Face With Heart-Shaped Eyes, category: So
-* 🚚: Delivery Truck, category: So
-* 🌈: Rainbow, category: So
+* 😍: SMILING FACE WITH HEART-SHAPED EYES, category: So
+* 🚚: DELIVERY TRUCK, category: So
+* 🌈: RAINBOW, category: So
 * 🏳: WAVING WHITE FLAG, category: So 
-* 🇪: Regional Indicator Symbol Letter E, category: So
+* 🇪: REGIONAL INDICATOR SYMBOL LETTER E, category: So
 
 
 These emojis are defined by several code points:
 
 * 🏳️‍🌈: WAVING WHITE FLAG + VARIATION SELECTOR-16 + ZERO WIDTH JOINER + RAINBOW, categories: So + Mn + Cf + So
-* 🇩🇪: Regional Indicator Symbol Letter D + Regional Indicator Symbol Letter E, categories: So + So
-
+* 🇩🇪: REGIONAL INDICATOR SYMBOL LETTER D + REGIONAL INDICATOR SYMBOL LETTER E, categories: So + So
 
 The described properties of emojis (and Unicode characters in general) can be found, e.g., on the [Internet][ucdplus].
 
 An emoji in a heading is slugified by slugifying each of the code points (characters) of which it is composed. Finding the code points is somewhat awkward. This is another reason why emojis should not be used in headings. 
 
+***add emoji examples***
 
 [emojicheatsheet]: https://github.com/ikatyang/emoji-cheat-sheet#smileys--emotion
 [emojilist]:       https://gist.github.com/rxaviers/7360908
@@ -326,6 +325,20 @@ Some information about Unicode can be found in the following links:
 * Slugify rule: keep link text only
 * Slugified: `#user-content-xd-xmarkdown-link-link-text-or-reference-link-text-x`
 
+### Xe: xSingle UCD character emojis: 😍🚚🌈🏳🇪x
+            
+* UCD category: Single UCD character emojis
+* MD heading (spaced): `x S i n g l e   U C D   c h a r a c t e r   e m o j i s :   😍 🚚 🌈 🏳 🇪 x`
+* Slugify rule: use slugify rules for characters
+* Slugified: `#user-content-xe-xsingle-ucd-character-emojis-x`
+
+### Xf: xMultiple UCD character emojis: 🏳️‍🌈🇩🇪x
+            
+* UCD category: Multiple UCD character emojis
+* MD heading (spaced): `x M u l t i p l e   U C D   c h a r a c t e r   e m o j i s :   🏳 ️ ‍ 🌈 🇩 🇪 x`
+* Slugify rule: use slugify rules for characters
+* Slugified: `#user-content-xf-xmultiple-ucd-character-emojis-️x`
+
 ### Zs: x  x
             
 * UCD category: Space, Separator
@@ -358,6 +371,8 @@ Some information about Unicode can be found in the following links:
 * [Xb: Markdown image link (no UCD cat.)][Xb]
 * [Xc: URL in heading (no UCD cat.)][Xc]
 * [Xd: Markdown link (no UCD cat.)][Xd]
+* [Xe: Single UCD character emojis][Xe]
+* [Xf: Multiple UCD character emojis][Xf]
 * [Zs: Space, Separator][Zs]
 
 
@@ -382,4 +397,6 @@ Some information about Unicode can be found in the following links:
 [Xb]: #user-content-xb-xmarkdown-image-link--or-x
 [Xc]: #user-content-xc-xurl-in-heading-httpwwwgdalorgx
 [Xd]: #user-content-xd-xmarkdown-link-link-text-or-reference-link-text-x
+[Xe]: #user-content-xe-xsingle-ucd-character-emojis-x
+[Xf]: #user-content-xf-xmultiple-ucd-character-emojis-️x
 [Zs]: #user-content-zs-x--x
