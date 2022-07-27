@@ -186,175 +186,175 @@ Some information about Unicode can be found in the following links:
 * UCD category: Lowercase letter
 * MD heading (spaced): `x a b c ß à ä ç è ì ř г л н ё ա ե ն ր ւ և x`
 * Slugify rule: no change
-* Slugified: `#user-content-ll-xabcßàäçèìřглнёաենրւևx 
-* %-escaped: #user-content-ll-xabc%C3%9F%C3%A0%C3%A4%C3%A7%C3%A8%C3%AC%C5%99%D0%B3%D0%BB%D0%BD%D1%91%D5%A1%D5%A5%D5%B6%D6%80%D6%82%D6%87x`
+* Slugified: `#user-content-ll-xabcßàäçèìřглнёաենրւևx` 
+* %-escaped: `#user-content-ll-xabc%C3%9F%C3%A0%C3%A4%C3%A7%C3%A8%C3%AC%C5%99%D0%B3%D0%BB%D0%BD%D1%91%D5%A1%D5%A5%D5%B6%D6%80%D6%82%D6%87x`
 
 ### Lo: xºשׂאשሙሌ度ǂǃٮٯx
             
 * UCD category: Other letter
 * MD heading (spaced): `x º שׂ א ש ሙ ሌ 度 ǂ ǃ ٮ ٯ x`
 * Slugify rule: no change
-* Slugified: `#user-content-lo-xºשׂאשሙሌ度ǂǃٮٯx 
-* %-escaped: #user-content-lo-x%C2%BA%EF%AC%AB%D7%90%D7%A9%E1%88%99%E1%88%8C%E5%BA%A6%C7%82%C7%83%D9%AE%D9%AFx`
+* Slugified: `#user-content-lo-xºשׂאשሙሌ度ǂǃٮٯx` 
+* %-escaped: `#user-content-lo-x%C2%BA%EF%AC%AB%D7%90%D7%A9%E1%88%99%E1%88%8C%E5%BA%A6%C7%82%C7%83%D9%AE%D9%AFx`
 
 ### Lt: xᾏǅǈǋx
             
 * UCD category: Titlecase letter
 * MD heading (spaced): `x ᾏ ǅ ǈ ǋ x`
 * Slugify rule: no change
-* Slugified: `#user-content-lt-xᾏǅǈǋx 
-* %-escaped: #user-content-lt-x%E1%BE%8F%C7%85%C7%88%C7%8Bx`
+* Slugified: `#user-content-lt-xᾏǅǈǋx` 
+* %-escaped: `#user-content-lt-x%E1%BE%8F%C7%85%C7%88%C7%8Bx`
 
 ### Lu: xAÁÄÇČЯԵΩ𝔊x
             
 * UCD category: Uppercase letter
 * MD heading (spaced): `x A Á Ä Ç Č Я Ե Ω 𝔊 x`
 * Slugify rule: ASCII to lower
-* Slugified: `#user-content-lu-xaÁÄÇČЯԵΩ𝔊x 
-* %-escaped: #user-content-lu-xa%C3%81%C3%84%C3%87%C4%8C%D0%AF%D4%B5%E2%84%A6%F0%9D%94%8Ax`
+* Slugified: `#user-content-lu-xaÁÄÇČЯԵΩ𝔊x` 
+* %-escaped: `#user-content-lu-xa%C3%81%C3%84%C3%87%C4%8C%D0%AF%D4%B5%E2%84%A6%F0%9D%94%8Ax`
 
 ### Nd: x01234𝟓𝟘0٠١٢٣٤٥٦x
             
 * UCD category: Decimal digit
 * MD heading (spaced): `x 0 1 2 3 4 𝟓 𝟘 0 ٠ ١ ٢ ٣ ٤ ٥ ٦ x`
 * Slugify rule: no change
-* Slugified: `#user-content-nd-x01234𝟓𝟘0٠١٢٣٤٥٦x 
-* %-escaped: #user-content-nd-x01234%F0%9D%9F%93%F0%9D%9F%980%D9%A0%D9%A1%D9%A2%D9%A3%D9%A4%D9%A5%D9%A6x`
+* Slugified: `#user-content-nd-x01234𝟓𝟘0٠١٢٣٤٥٦x` 
+* %-escaped: `#user-content-nd-x01234%F0%9D%9F%93%F0%9D%9F%980%D9%A0%D9%A1%D9%A2%D9%A3%D9%A4%D9%A5%D9%A6x`
 
 ### Nl: xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx
             
 * UCD category: Number (letter)
 * MD heading (spaced): `x Ⅷ ⅲ ⅷ Ⅰ Ⅱ Ⅲ Ⅳ Ⅴ Ⅵ Ⅶ x`
 * Slugify rule: no change
-* Slugified: `#user-content-nl-xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx 
-* %-escaped: #user-content-nl-x%E2%85%A7%E2%85%B2%E2%85%B7%E2%85%A0%E2%85%A1%E2%85%A2%E2%85%A3%E2%85%A4%E2%85%A5%E2%85%A6x`
+* Slugified: `#user-content-nl-xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx` 
+* %-escaped: `#user-content-nl-x%E2%85%A7%E2%85%B2%E2%85%B7%E2%85%A0%E2%85%A1%E2%85%A2%E2%85%A3%E2%85%A4%E2%85%A5%E2%85%A6x`
 
 ### No: x²³¾፲₄⑥⑵¼½¾⁰⁴⁵⁶⁷⁸⁹x
             
 * UCD category: Number (Other)
 * MD heading (spaced): `x ² ³ ¾ ፲ ₄ ⑥ ⑵ ¼ ½ ¾ ⁰ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ x`
 * Slugify rule: all dropped
-* Slugified: `#user-content-no-xx `
+* Slugified: `#user-content-no-xx` 
 
 ### Pc: x__x
             
 * UCD category: Punctuation (connector)
 * MD heading (spaced): `x _ _ x`
 * Slugify rule: no change
-* Slugified: `#user-content-pc-x__x `
+* Slugified: `#user-content-pc-x__x` 
 
 ### Pd: x-־᐀᠆‐‑x
             
 * UCD category: Punctuation (Dash)
 * MD heading (spaced): `x - ־ ᐀ ᠆ ‐ ‑ x`
 * Slugify rule: all but hyphen dropped
-* Slugified: `#user-content-pd-x-x `
+* Slugified: `#user-content-pd-x-x` 
 
 ### Pe: x)])]}⌉⌋〉❩❫❭❯❱❳❵⟧⟩⟫x
             
 * UCD category: Punctuation, (Close)
 * MD heading (spaced): `x ) ] ) ] } ⌉ ⌋ 〉 ❩ ❫ ❭ ❯ ❱ ❳ ❵ ⟧ ⟩ ⟫ x`
 * Slugify rule: all dropped
-* Slugified: `#user-content-pe-xx `
+* Slugified: `#user-content-pe-xx` 
 
 ### Pf: x»’”⸡x
             
 * UCD category: Punctuation (Final quote)
 * MD heading (spaced): `x » ’ ” ⸡ x`
 * Slugify rule: all dropped
-* Slugified: `#user-content-pf-xx `
+* Slugified: `#user-content-pf-xx` 
 
 ### Pi: x««‘‛“‟‹x
             
 * UCD category: Punctuation (Initial quote)
 * MD heading (spaced): `x « « ‘ ‛ “ ‟ ‹ x`
 * Slugify rule: all dropped
-* Slugified: `#user-content-pi-xx `
+* Slugified: `#user-content-pi-xx` 
 
 ### Po: x!"#%&',./:;?@\¡¿**!"#%x
             
 * UCD category: Punctuation (Other)
 * MD heading (spaced): `x ! " # % & ' , . / : ; ? @ \ ¡ ¿ * * ! " # % x`
 * Slugify rule: all dropped
-* Slugified: `#user-content-po-xx `
+* Slugified: `#user-content-po-xx` 
 
 ### Ps: x([([{⌈⌊〈❨❪❬❮❰❲❴⟦⟨⟪⟬⟮⦃⦅x
             
 * UCD category: Punctuation (Open)
 * MD heading (spaced): `x ( [ ( [ { ⌈ ⌊ 〈 ❨ ❪ ❬ ❮ ❰ ❲ ❴ ⟦ ⟨ ⟪ ⟬ ⟮ ⦃ ⦅ x`
 * Slugify rule: all dropped
-* Slugified: `#user-content-ps-xx `
+* Slugified: `#user-content-ps-xx` 
 
 ### Sc: x£₤€₽￥$¢£¤¥֏x
             
 * UCD category: Symbol (Currency)
 * MD heading (spaced): `x £ ₤ € ₽ ￥ $ ¢ £ ¤ ¥ ֏ x`
 * Slugify rule: all dropped
-* Slugified: `#user-content-sc-xx `
+* Slugified: `#user-content-sc-xx` 
 
 ### Sm: x+<=>|→⇔∈℘⅀∀∃∄∆∇∉x
             
 * UCD category: Symbol (Math)
 * MD heading (spaced): `x + < = > | → ⇔ ∈ ℘ ⅀ ∀ ∃ ∄ ∆ ∇ ∉ x`
 * Slugify rule: all dropped
-* Slugified: `#user-content-sm-xx `
+* Slugified: `#user-content-sm-xx` 
 
 ### So: x©™↘⇨⏻►⚙✔✘𝄞👍😁😩🚚🌈🏳x
             
 * UCD category: Symbol (Other)
 * MD heading (spaced): `x © ™ ↘ ⇨ ⏻ ► ⚙ ✔ ✘ 𝄞 👍 😁 😩 🚚 🌈 🏳 x`
 * Slugify rule: all dropped
-* Slugified: `#user-content-so-xx `
+* Slugified: `#user-content-so-xx` 
 
 ### Xa: xMarkdown highlighting: _Italic_ and **bold** and `code` in headingx
             
 * UCD category: Markdown highlighting (no UCD cat.)
 * MD heading (spaced): `x M a r k d o w n   h i g h l i g h t i n g :   _ I t a l i c _   a n d   * * b o l d * *   a n d   ` c o d e `   i n   h e a d i n g x`
 * Slugify rule: remove format markers
-* Slugified: `#user-content-xa-xmarkdown-highlighting-italic-and-bold-and-code-in-headingx `
+* Slugified: `#user-content-xa-xmarkdown-highlighting-italic-and-bold-and-code-in-headingx` 
 
 ### Xb: xMarkdown image link: ![Image text](images/DocGisItemsWpt/EditDetails.png "heading image") or ![Reference image text][refimg]x
             
 * UCD category: Markdown image link (no UCD cat.)
 * MD heading (spaced): `x M a r k d o w n   i m a g e   l i n k :   ! [ I m a g e   t e x t ] ( i m a g e s / D o c G i s I t e m s W p t / E d i t D e t a i l s . p n g   " h e a d i n g   i m a g e " )   o r   ! [ R e f e r e n c e   i m a g e   t e x t ] [ r e f i m g ] x`
 * Slugify rule: completely drop image link
-* Slugified: `#user-content-xb-xmarkdown-image-link--or-x `
+* Slugified: `#user-content-xb-xmarkdown-image-link--or-x` 
 
 ### Xc: xURL in heading: http://www.gdal.org/x
             
 * UCD category: URL in heading (no UCD cat.)
 * MD heading (spaced): `x U R L   i n   h e a d i n g :   h t t p : / / w w w . g d a l . o r g / x`
 * Slugify rule: use slugify rules for characters
-* Slugified: `#user-content-xc-xurl-in-heading-httpwwwgdalorgx `
+* Slugified: `#user-content-xc-xurl-in-heading-httpwwwgdalorgx` 
 
 ### Xd: xMarkdown link: [Link text](http://www.gdal.org/ "GDAL link") or [Reference link text][gdal] x
             
 * UCD category: Markdown link (no UCD cat.)
 * MD heading (spaced): `x M a r k d o w n   l i n k :   [ L i n k   t e x t ] ( h t t p : / / w w w . g d a l . o r g /   " G D A L   l i n k " )   o r   [ R e f e r e n c e   l i n k   t e x t ] [ g d a l ]   x`
 * Slugify rule: keep link text only
-* Slugified: `#user-content-xd-xmarkdown-link-link-text-or-reference-link-text-x `
+* Slugified: `#user-content-xd-xmarkdown-link-link-text-or-reference-link-text-x` 
 
 ### Xe: xSingle UCD character emojis: 😍🚚🌈🏳🇪x
             
 * UCD category: Single UCD character emojis
 * MD heading (spaced): `x S i n g l e   U C D   c h a r a c t e r   e m o j i s :   😍 🚚 🌈 🏳 🇪 x`
 * Slugify rule: use slugify rules for characters
-* Slugified: `#user-content-xe-xsingle-ucd-character-emojis-x `
+* Slugified: `#user-content-xe-xsingle-ucd-character-emojis-x` 
 
 ### Xf: xMultiple UCD character emojis: 🏳️‍🌈🇩🇪x
             
 * UCD category: Multiple UCD character emojis
 * MD heading (spaced): `x M u l t i p l e   U C D   c h a r a c t e r   e m o j i s :   🏳 ️ ‍ 🌈 🇩 🇪 x`
 * Slugify rule: use slugify rules for characters
-* Slugified: `#user-content-xf-xmultiple-ucd-character-emojis-️x 
-* %-escaped: #user-content-xf-xmultiple-ucd-character-emojis-%EF%B8%8Fx`
+* Slugified: `#user-content-xf-xmultiple-ucd-character-emojis-️x` 
+* %-escaped: `#user-content-xf-xmultiple-ucd-character-emojis-%EF%B8%8Fx`
 
 ### Zs: x  x
             
 * UCD category: Space, Separator
 * MD heading (spaced): `x     x`
 * Slugify rule: replace by hyphen
-* Slugified: `#user-content-zs-x--x `
+* Slugified: `#user-content-zs-x--x` 
 
 
 
