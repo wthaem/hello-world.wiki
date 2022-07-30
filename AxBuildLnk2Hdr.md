@@ -22,6 +22,8 @@
 
 # Building links to Markdown headings
 
+*The offline version of this page differs slightly from the QMS Wiki version!*
+
 ## Purpose
 
 [Markdown-formatted Github Wiki][gfm] pages consist of sections and subsections. Each section starts with a heading which in the QMS Wiki must be in the [ATX format][atx_format], i.e. start with a sequence of "`#`" markers. 
@@ -191,7 +193,7 @@ Some information about Unicode can be found in the following links:
 
 ### Lo: xºשׂאשሙሌ度ǂǃٮٯx
             
-* UCD category: Other letter
+* UCD category: Other letter (without upper-/lowercase variant)
 * MD heading (spaced): `x º שׂ א ש ሙ ሌ 度 ǂ ǃ ٮ ٯ x`
 * Slugify rule: no change
 * Slugified: `#user-content-lo-xºשׂאשሙሌ度ǂǃٮٯx` 
@@ -223,16 +225,16 @@ Some information about Unicode can be found in the following links:
 
 ### Nl: xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx
             
-* UCD category: Number (letter)
+* UCD category: Number (Letter)
 * MD heading (spaced): `x Ⅷ ⅲ ⅷ Ⅰ Ⅱ Ⅲ Ⅳ Ⅴ Ⅵ Ⅶ x`
 * Slugify rule: no change
 * Slugified: `#user-content-nl-xⅧⅲⅷⅠⅡⅢⅣⅤⅥⅦx` 
 * %-escaped: `#user-content-nl-x%E2%85%A7%E2%85%B2%E2%85%B7%E2%85%A0%E2%85%A1%E2%85%A2%E2%85%A3%E2%85%A4%E2%85%A5%E2%85%A6x`
 
-### No: x²³¾፲₄⑥⑵¼½¾⁰⁴⁵⁶⁷⁸⁹x
+### No: x⁰²³⁴፲₄⑥⑵¼½¾⁰⁴x
             
 * UCD category: Number (Other)
-* MD heading (spaced): `x ² ³ ¾ ፲ ₄ ⑥ ⑵ ¼ ½ ¾ ⁰ ⁴ ⁵ ⁶ ⁷ ⁸ ⁹ x`
+* MD heading (spaced): `x ⁰ ² ³ ⁴ ፲ ₄ ⑥ ⑵ ¼ ½ ¾ ⁰ ⁴ x`
 * Slugify rule: all dropped
 * Slugified: `#user-content-no-xx` 
 
@@ -271,17 +273,17 @@ Some information about Unicode can be found in the following links:
 * Slugify rule: all dropped
 * Slugified: `#user-content-pi-xx` 
 
-### Po: x!"#%&',./:;?@\¡¿**!"#%x
+### Po: x!"#%&',./:;?@\¡¿*x
             
 * UCD category: Punctuation (Other)
-* MD heading (spaced): `x ! " # % & ' , . / : ; ? @ \ ¡ ¿ * * ! " # % x`
+* MD heading (spaced): `x ! " # % & ' , . / : ; ? @ \ ¡ ¿ * x`
 * Slugify rule: all dropped
 * Slugified: `#user-content-po-xx` 
 
-### Ps: x([([{⌈⌊〈❨❪❬❮❰❲❴⟦⟨⟪⟬⟮⦃⦅x
+### Ps: x([([{⌈⌊〈❨❪❬❮❰❲❴⟦⟨⟪x
             
 * UCD category: Punctuation (Open)
-* MD heading (spaced): `x ( [ ( [ { ⌈ ⌊ 〈 ❨ ❪ ❬ ❮ ❰ ❲ ❴ ⟦ ⟨ ⟪ ⟬ ⟮ ⦃ ⦅ x`
+* MD heading (spaced): `x ( [ ( [ { ⌈ ⌊ 〈 ❨ ❪ ❬ ❮ ❰ ❲ ❴ ⟦ ⟨ ⟪ x`
 * Slugify rule: all dropped
 * Slugified: `#user-content-ps-xx` 
 
@@ -361,11 +363,11 @@ Some information about Unicode can be found in the following links:
 ## Links to heading examples
 
 * [Ll: Lowercase letter][Ll]
-* [Lo: Other letter][Lo]
+* [Lo: Other letter (without upper-/lowercase variant)][Lo]
 * [Lt: Titlecase letter][Lt]
 * [Lu: Uppercase letter][Lu]
 * [Nd: Decimal digit][Nd]
-* [Nl: Number (letter)][Nl]
+* [Nl: Number (Letter)][Nl]
 * [No: Number (Other)][No]
 * [Pc: Punctuation (connector)][Pc]
 * [Pd: Punctuation (Dash)][Pd]
