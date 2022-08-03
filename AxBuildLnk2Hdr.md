@@ -28,7 +28,7 @@
 
 [Markdown-formatted Github Wiki][gfm] pages consist of sections and subsections. Each section starts with a heading which in the QMS Wiki must be in the [ATX format][atx_format], i.e. start with a sequence of "`#`" markers. 
 
-This page describes a set of rules for building correct Github-compatible links to headings (so-called *slugify rules*) for QMS Wiki pages. Slightly different rule sets may result in correct Github-compatible links, too.
+This page describes a set of rules for building correct Github-compatible Markdown links to headings (so-called *slugify rules*) for QMS Wiki pages. Slightly different rule sets may result in correct Github-compatible links, too.
 
 Slugify rules found on the Internet are typically formulated for headings consisting of ASCII characters only (English text). Such rules are not sufficient for handling headings in the QMS Wiki. The main reasons for this are non-ASCII characters and special Markdown formatting in headings.
 
@@ -41,11 +41,11 @@ Slugify rules found on the Internet are typically formulated for headings consis
 In the QMS Wiki the following rules for headings should be observed:
 
 * There should be exactly one heading on the top level (with exactly one "`#`").
-* Headings (and slugified headings) should be unique on a Wiki page.
-* There should be a newline before and after the heading.
-* The first character in a heading should be a "`#`".
-* The "`#`" markers should not be interrupted by spaces.
-* The "`#`" markers should be followed by at least one space.
+* Headings (and slugified headings) must be unique on a Wiki page.
+* There must be a newline before and after the heading.
+* The first character in a heading must be a "`#`".
+* The "`#`" markers must not be interrupted by spaces.
+* The "`#`" markers must be followed by at least one space.
 * The "`#`" markers should not be at the end of a heading.
 * Special formatting, emojis as Unicode characters, and images should be avoided in headings.
 * [Emoji shortcodes][emojis3] are not allowed in QMS Wiki pages and, thus, not in headings. For more information compare section [Emojis][].
@@ -107,7 +107,7 @@ The following table describes how characters belonging to frequently used Unicod
 
 Emojis can be part of a heading. Here are a few examples: 😍, 🚚, 🌈, 🏳, 🇪, 🏳️‍🌈, 🇩🇪.
 
-Some of them can also be inserted with the help of [emoji shortcodes][emojis1], i.e. text strings with a leading and a trailing colon. *Example:* instead of the "`😍`" emoji the shortcode `:heart_eyes:` (:heart_eyes:) can be used. **Such use of emoji shortcuts is not supported on QMS Wiki pages**. **Reason:** QMS Wiki pages are used in the QMS offline help, too. The Markdown-to-HTML converter used for the generation of offline HTML pages is not yet capable of handling emoji shortcodes.
+Some of them could also be inserted with the help of [emoji shortcodes][emojis1], i.e. text strings with a leading and a trailing colon. *Example:* instead of the "`😍`" emoji the shortcode `:heart_eyes:` (:heart_eyes:) can be used. **Such use of emoji shortcuts is not supported on QMS Wiki pages**. **Reason:** QMS Wiki pages are used in the QMS offline help, too. The Markdown-to-HTML converter used for the generation of offline HTML pages is not yet capable of handling emoji shortcodes.
 
 Emojis are defined by one or several Unicode characters (code points). In the following, the notion *code point* is preferred because not all Unicode characters mentioned are visible ones.
 
@@ -129,7 +129,7 @@ The described properties of emojis (and Unicode characters in general) can be fo
 
 An emoji in a heading is slugified by slugifying each of the code points (characters) of which it is composed. Finding the code points is somewhat awkward. This is another reason why emojis should not be used in headings. 
 
-**Hint:** As mentioned [above][rules], Unicode characters belonging to category "`Mn`" are not changed when slugified. Thus, the invisible character "`VARIATION SELECTOR-16`" belonging to code point "`U+FE0F`" is slugified to itself, and because it is not an ASCII character it must be URL-escaped in a link resulting in "`%EF%B8%8F`" (compare HTML source code of [example "`Xf`"][Xf], too).
+**Hint:** As mentioned [above][rules], Unicode characters belonging to category "`Mn`" are not changed when slugified. Thus, the invisible character "`VARIATION SELECTOR-16`" belonging to code point "`U+FE0F`" is slugified to itself, and because it is not an ASCII character it must be URL-escaped in a link resulting in "`%EF%B8%8F`" (compare HTML source code of [example "`Xf`"][Xf]).
 
 
 [emojicheatsheet]: https://github.com/ikatyang/emoji-cheat-sheet#smileys--emotion
