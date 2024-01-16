@@ -16,6 +16,12 @@ ori: abcßàäçèìřглнёաենրւև
 
 lnk: abcßàäçèìřглнёաենրւև
 
+## Lm: aɦbʁcɛd
+
+ori: aɦbʁcɛd
+
+lnk: aɦbʁcɛd
+
 ## Lo: ºשׂאשሙሌ度水的ǂǃٮٯዲ
 
 ori: ºשׂאשሙሌ度水的ǂǃٮٯዲ
@@ -151,6 +157,7 @@ lnk:
 
 * [Cf](#user-content-cf-)
 * [Ll](#user-content-ll-abcßàäçèìřглнёաենրւև)
+* [Lm](#user-content-lm-aɦbʁcɛd)
 * [Lo](#user-content-lo-ºשׂאשሙሌ度水的ǂǃٮٯዲ)
 * [Lt](#user-content-lt-ᾇǆǉǌῳ)
 * [Lu](#user-content-lu-aáäçčяեω𝔊𝑃𝕆𝕏𝚽)
