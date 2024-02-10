@@ -140,6 +140,11 @@
     Link: user-content-xz--abcßàäçèìřглнёաենրւև-ᶼᵆʰʱʲʳʴʵʶʷʸ-ºשׂאשሙሌ度水的ǂǃٮٯዲ-ᾇǆǉǌῳ-aáäçčяեω𝔊𝑃𝕆𝕏𝚽-কী-҈҉᪾⃝⃞⃟⃠⃢⃣⃤꙰꙱꙲-ַׂ️️̀́âãàáâã-01234𝟓𝟘0٠١٢٣٤٥٦-ⅷⅲⅷⅰⅱⅲⅳⅴⅵⅶ--__‿⁀⁔︳︴﹍﹎﹏＿--------------ⓟⓕⓜ🄶🅖🆁---️️ååkkωωשׂאַשׂאַשx-a-markdown-heading
 
 
+## Xw: Markdown highlighting: _Italic_ and **bold** and `code` in header. Markdown image link in header: ![Image text](images/DocGisItemsWpt/EditDetails.png "header image"). URL in header: http://www.gdal.org. Markdown link in header: [Link text](http://www.gdal.org/ "GDAL link").
+
+    Link: user-content-xw-markdown-highlighting-italic-and-bold-and-code-in-header-markdown-image-link-in-header--url-in-header-httpwwwgdalorg-markdown-link-in-header-link-text
+
+
 ***TOC:***
 
 * [Cf](#user-content-cf-)
@@ -169,6 +174,7 @@
 * [Xx](#user-content-xx-️️ååkkωωשׂאַשׂאַשx)
 * [Xy](#user-content-xy-a-markdown-heading)
 * [Xz](#user-content-xz--abcßàäçèìřглнёաենրւև-ᶼᵆʰʱʲʳʴʵʶʷʸ-ºשׂאשሙሌ度水的ǂǃٮٯዲ-ᾇǆǉǌῳ-aáäçčяեω𝔊𝑃𝕆𝕏𝚽-কী-҈҉᪾⃝⃞⃟⃠⃢⃣⃤꙰꙱꙲-ַׂ️️̀́âãàáâã-01234𝟓𝟘0٠١٢٣٤٥٦-ⅷⅲⅷⅰⅱⅲⅳⅴⅵⅶ--__‿⁀⁔︳︴﹍﹎﹏＿--------------ⓟⓕⓜ🄶🅖🆁---️️ååkkωωשׂאַשׂאַשx-a-markdown-heading)
+* [Xw](#user-content-xw-markdown-highlighting-italic-and-bold-and-code-in-header-markdown-image-link-in-header--url-in-header-httpwwwgdalorg-markdown-link-in-header-link-text)
 
 ***TOC without user-content:***
 
@@ -199,3 +205,4 @@
 * [Xx](#xx-️️ååkkωωשׂאַשׂאַשx)
 * [Xy](#xy-a-markdown-heading)
 * [Xz](#xz--abcßàäçèìřглнёաենրւև-ᶼᵆʰʱʲʳʴʵʶʷʸ-ºשׂאשሙሌ度水的ǂǃٮٯዲ-ᾇǆǉǌῳ-aáäçčяեω𝔊𝑃𝕆𝕏𝚽-কী-҈҉᪾⃝⃞⃟⃠⃢⃣⃤꙰꙱꙲-ַׂ️️̀́âãàáâã-01234𝟓𝟘0٠١٢٣٤٥٦-ⅷⅲⅷⅰⅱⅲⅳⅴⅵⅶ--__‿⁀⁔︳︴﹍﹎﹏＿--------------ⓟⓕⓜ🄶🅖🆁---️️ååkkωωשׂאַשׂאַשx-a-markdown-heading)
+* [Xw](#xw-markdown-highlighting-italic-and-bold-and-code-in-header-markdown-image-link-in-header--url-in-header-httpwwwgdalorg-markdown-link-in-header-link-text)
