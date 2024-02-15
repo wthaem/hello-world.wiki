@@ -311,7 +311,7 @@
     Word chars:     Markdownhighlighting_Italic_andboldandcodeinheaderMarkdownimagelinkinheaderImagetextimagesDocGisItemsWptEditDetailspngheaderimageURLinheaderhttpwwwgdalorgMarkdownlinkinheaderLinktexthttpwwwgdalorgGDALlink
 
 
-    Non-word chars:  :   ****  ``  .     : ![ ](//. " ").   : ://...    : [ ](://../ " ").
+    Non-word chars: None
 
 ***TOC:***
 
